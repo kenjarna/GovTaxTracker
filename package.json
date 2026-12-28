@@ -13,7 +13,8 @@
     "contracts": "node scripts/publication.mjs check",
     "snapshot": "node scripts/publication.mjs",
     "test:producer": "vitest run scripts/publication.test.mjs",
-    "test:web": "vitest run src"
+    "test:web": "vitest run src",
+    "discover": "node tooling/discover.mjs"
   },
   "dependencies": {
     "@tanstack/react-table": "^8.21.3",

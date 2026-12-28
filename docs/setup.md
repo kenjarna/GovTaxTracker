@@ -57,4 +57,32 @@ To retry, run Website checks from the Actions tab on main. For a rollback, rever
 
 ## Independent checks
 
-Use `npm run test:web` for UI fixture tests and `npm run test:producer` for publication tests. Both run offline after installation. See the [manual snapshot procedure](adr/0002-publication.md) before staging any data. Local snapshots are ignored by Git and excluded from the production build.
+Use `npm run test:web` for UI fixture tests and `npm run test:producer` for publication tests. Both run offline after installation. See the [manual snapshot procedure](#manual-publication-and-recovery) before staging any data. Local snapshots are ignored by Git and excluded from the production build.
+
+## Manual publication and recovery
+
+Use Node 24 at the repository root after npm ci. Work only with reviewed files in a trusted local directory. No live refresh is part of these steps.
+
+1. For the current fixture, rebuild with `python3 scripts/prepare.py` and check the source digests as in the checks above. For approved changes, edit the human-reviewed scope, dates and provenance in the fixture. Run `node scripts/fixture.mjs > /tmp/candidate.json`. Review the diff against packages/contracts/v1/manifest.json before accepting regenerated counts and hashes. Never redirect output into the input. Do not regenerate digests to conceal an unexplained mismatch.
+2. Run `npm run contracts`, `npm run test:producer` and `npm run test:web`. To validate a separate candidate, use `npm run snapshot -- check /tmp/candidate.json site/data`. Use the same file and directory for publication.
+3. Record the previous release ID from .publication/current.json if present. Run `npm run snapshot -- publish` for the checked-in fixture or `npm run snapshot -- publish /tmp/candidate.json site/data` for an approved candidate. The printed ID is the hash of the exact manifest bytes.
+4. Readers load current.json once, then resolve manifest.json and its listed files under releases/&lt;release ID&gt;/. Never combine files from two snapshots. A failed validation leaves the previous pointer intact. For recovery run `npm run snapshot -- rollback PREVIOUS_ID`. This revalidates the prior manifest and every listed file before activation.
+
+Use one operator at a time on a filesystem supporting atomic rename. Validated bytes are staged in .publication on the same filesystem, renamed into an immutable release directory, then activated by replacing the pointer. Repeated publishes of identical content reuse a verified release. An interrupted run may leave unreferenced files. Do not prune releases until #30 defines retention. This protocol addresses atomic visibility on a local filesystem. It provides no distributed locking or power-loss durability guarantee.
+
+The ignored .publication directory only contains staged data. Existing static JSON fixtures, PDFs and archive downloads remain in site/data. Until #32, the browser and GitHub Pages continue consuming the reviewed files in Git. Production promotion requires separate review of the loader, immutable hosting paths, cache behavior, rollback and source links.
+
+## Repository discovery
+
+After npm ci, run these from the repository root in a Git checkout.
+
+```sh
+npm run discover -- src/model.ts
+npm run discover -- indianapolis --depth 2
+npm run discover -- '#35'
+npm run --silent discover -- site/data/indy.json --json
+```
+
+The first query lists importers including tests and applicable instructions. The second follows Indianapolis reports to the JSON files. The third finds mentions in docs/status.md, including possible PR references. It does not check GitHub status. The last emits machine-readable edges and guide paths to stdout.
+
+The index reads working copies of tracked files, including newly staged paths. It follows literal relative imports and re-exports in src, scripts and tooling, plus v1 manifest entries. Each edge cites a line or JSON pointer. Depth counts hops in either direction from 1 through 5. Computed fetch paths, Python dependencies and test coverage require manual verification. No graph is saved.

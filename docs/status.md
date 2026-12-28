@@ -2,11 +2,9 @@
 
 Last reviewed 2026-12-28 · Indianapolis prototype merged in [#6](https://github.com/kenjarna/GovTaxTracker/pull/6). React migration merged in [#14](https://github.com/kenjarna/GovTaxTracker/pull/14). [Public preview](https://kenjarna.github.io/GovTaxTracker/) published from dd294c1. **Issue [#18](https://github.com/kenjarna/GovTaxTracker/issues/18)** adds automatic publication after checks pass on main.
 
-## Architecture review
+## Developer tooling
 
-- [#33](https://github.com/kenjarna/GovTaxTracker/issues/33) and [#34](https://github.com/kenjarna/GovTaxTracker/issues/34) · Review [repository boundaries and proposed milestones](adr/0001-repository.md) before moving files or reassigning work.
-- [#40](https://github.com/kenjarna/GovTaxTracker/issues/40) · [Local publication and rollback](adr/0002-publication.md) are ready to test. The live app still consumes committed data.
-- Next dependency is the typed jurisdiction registry (#22). Keep report periods and geographic coverage separate.
+Offline discovery and scoped agent instructions (#35) cover the current checkout. Local publication and rollback (#40) use the versioned manifest. The live app still consumes committed data.
 
 ## React and TypeScript migration
 - [#16](https://github.com/kenjarna/GovTaxTracker/issues/16) Retire the iOS scaffold and exclude local development artifacts.
