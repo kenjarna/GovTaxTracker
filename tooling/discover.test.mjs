@@ -34,7 +34,7 @@ it("connects reports to their files with manifest evidence", () => {
   );
   expect(edges).toContainEqual(
     expect.objectContaining({
-      to: "site/data/indy.json",
+      to: "data/published/indy.json",
       evidence: expect.stringContaining("#/reports/"),
     }),
   );

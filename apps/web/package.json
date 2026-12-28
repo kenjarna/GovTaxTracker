@@ -6,7 +6,7 @@
     "dev": "vite",
     "preview": "vite preview",
     "build": "tsc --noEmit && vite build",
-    "test": "vitest run src"
+    "test": "vitest run"
   },
   "dependencies": {
     "@tanstack/react-table": "^8.21.3",

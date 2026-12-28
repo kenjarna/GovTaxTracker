@@ -1,6 +1,7 @@
 # Changelog
 
 ## Unreleased
+- Separated original downloads, published JSON and page previews while preserving public URLs.
 - Separated offline data processing into services/data while retaining existing CLI commands.
 - Moved the React app to the apps/web workspace and preserved root npm commands.
 - Added offline repository discovery, scoped agent instructions, a versioned Indianapolis data contract, and local validation, publication and rollback commands.

@@ -5,7 +5,7 @@ import { join } from "node:path";
 import { validate } from "./publication.mjs";
 import manifest from "../../../packages/contracts/v1/manifest.json" with { type: "json" };
 
-const dir = "site/data";
+const dir = "data/published";
 for (const report of manifest.reports) {
   const bytes = readFileSync(join(dir, report.file));
   report.count = JSON.parse(bytes).length;

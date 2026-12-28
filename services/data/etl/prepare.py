@@ -4,9 +4,9 @@ import json
 from decimal import Decimal
 from pathlib import Path
 
-data = Path(__file__).resolve().parents[3] / "site/data"
+data = Path(__file__).resolve().parents[3] / "data"
 rows = []
-with (data / "funds-2025.txt").open(encoding="cp1252", errors="replace") as source:
+with (data / "raw" / "funds-2025.txt").open(encoding="cp1252", errors="replace") as source:
     for r in csv.DictReader(source, delimiter="|", quoting=csv.QUOTE_NONE):
         if r["sboa_id"] != "49-029.00":
             continue
@@ -21,6 +21,6 @@ with (data / "funds-2025.txt").open(encoding="cp1252", errors="replace") as sour
 
 assert len(rows) == 861
 assert sum(r["cents"] for r in rows) == 254286200839
-(data / "indy.json").write_text(json.dumps(rows, indent=2) + "\n")
+(data / "published" / "indy.json").write_text(json.dumps(rows, indent=2) + "\n")
 print({(r['category'],r['code']) for r in rows if 'Transfer' in r['item']})
 print(min(r['cents'] for r in rows))

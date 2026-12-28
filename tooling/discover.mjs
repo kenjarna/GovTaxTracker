@@ -62,7 +62,7 @@ function index() {
     const proof = manifest + "#/reports/" + i;
     add(manifest, "lists", id, proof);
     add(r.jurisdictionId, "has report", id, proof);
-    add(id, "uses", "site/data/" + r.file, proof);
+    add(id, "uses", "data/published/" + r.file, proof);
   });
   const status = "docs/status.md";
   readFileSync(status, "utf8")
