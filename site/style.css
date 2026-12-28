@@ -103,3 +103,34 @@ dialog.preview{max-width:min(94%,720px)}
   .summary .action{grid-area:1/2/4/3}
   .summary strong,.summary>span:first-of-type{width:auto;text-align:left;padding:0}
 }
+
+html:has(.reader[open]){overflow:hidden}
+.reader{width:min(94vw,1040px);height:94dvh;max-width:none;max-height:none;padding:0;border:0;overflow:hidden}
+.reader[open]{display:flex;flex-direction:column}
+.reader::backdrop{background:#0e203bc4}
+.reader-title,.tools,.tools div{display:flex;align-items:center;justify-content:space-between}
+.reader-title{padding:14px 22px;gap:8px}
+.reader-title button{font-size:26px}
+.tools{background:#f6f9ff;border-block:1px solid #dce4f0;padding:5px 16px;flex-wrap:wrap;font-size:14px;font-weight:600}
+.tools div{gap:7px}
+.tools a{padding:8px}
+.reader button{background:transparent;border:none;padding:0;width:40px;height:40px;font-size:23px;color:#204da4}
+.reader button:enabled:hover,.reader button[aria-pressed=true]{background:#dceaff}
+.tools output{font-variant-numeric:tabular-nums}
+.sheets{flex:1;position:relative;overflow:auto;overscroll-behavior:contain;background:#dce4ef;padding:16px}
+.sheets>div{width:var(--width,100%);margin:0 auto 16px;background:white;box-shadow:0 2px 8px #182f5326}
+.sheets canvas{display:block;width:100%}
+.reader.expanded{width:100vw;height:100dvh;border-radius:0}
+@media(max-width:720px){
+  .reader{width:100vw;height:100dvh;border-radius:0}
+  .reader-title{padding:8px 12px}
+  .reader-title h3{font-size:17px}
+  .tools{padding:3px 6px;font-size:13px}
+  .tools div{gap:1px}
+  .tools div:last-child{width:100%;justify-content:center;gap:16px}
+  #expand{display:none}
+  .sheets{padding-inline:6px}
+}
+/* Allow the last sheet to align with the top even when zoomed out. */
+.sheets{container-type:size}
+.sheets>div:last-child{min-height:calc(100cqh - 16px)}

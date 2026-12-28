@@ -31,3 +31,9 @@ python scripts/smoke.py
 ```
 
 The test expects the server on port 8000 and writes temporary screenshots to /tmp. It checks both viewport sizes, exact transfer totals, paging, search, an amendment and the bytes of all seven downloads.
+
+## PDF reader
+
+The static site serves Mozilla PDF.js 5.4.624 locally under site/vendor/pdfjs. The two minified modules come from the build directory of the pdfjs-dist npm package. Keep both modules and the bundled Apache 2.0 license together when updating. No npm install is needed to run the site. Rendering targets the two scanned PDFs. For accessible document tools or unsupported browsers, choose New tab or Download.
+
+To test, search Contracts for Schmidt and click the document icon. Check page navigation, zoom, expanded desktop layout and Escape. The same two results should remain. The phone layout fills the viewport automatically.

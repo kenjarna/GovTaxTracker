@@ -1,3 +1,4 @@
+import {readPDF} from './reader.js'
 const $ = selector => document.querySelector(selector)
 const main = $('#main')
 const dialog = $('dialog')
@@ -60,7 +61,7 @@ function contractRow(r, amendment){
   const number = r.file.replace('.pdf','')
   const label = escapeText(r.vendor)+' '+number
   const reader = file
-    ? `<a class="action" href="data/${file}.pdf" target="_blank" rel="noopener" title="Read PDF in a new tab" aria-label="Read PDF for ${label} in a new tab">${icon(documentIcon)}</a>`
+    ? `<a class="action" href="data/${file}.pdf" target="_blank" rel="noopener" title="Read PDF here" aria-label="Read PDF for ${label} here">${icon(documentIcon)}</a>`
     : `<button class="action" disabled title="PDF unavailable" aria-label="No PDF to read for ${label}">${icon(documentIcon)}</button>`
   const action = file
     ? `<a class="action" href="data/${file}.pdf" download title="Download PDF" aria-label="Download PDF for ${label}">${icon(download)}</a>`
@@ -99,7 +100,7 @@ function explorer(isContract,category){
     rows.sort((a,b)=>sort.selectedIndex===2 ? name(a).localeCompare(name(b)) :
       (amount(b)-amount(a))*(sort.selectedIndex===1?-1:1))
     $('#count').textContent = rows.length+' records'+(isContract?'':' · '+money(sum(rows)))
-    if (isContract) $('#count').textContent += ' · Select the document icon to read a PDF in a new tab. Gray icons mean the PDF is unavailable.'
+    if (isContract) $('#count').textContent += ' · Select the document icon to read a PDF here. Gray icons mean the PDF is unavailable.'
     const slice = rows.slice(index,index+10)
     $('#results').innerHTML = slice.map(r=>isContract ? contractRow(r, amendment) :
       `<button class="row"><b>${escapeText(r.item)}<sub>${r.code}</sub></b>
@@ -127,7 +128,7 @@ function details(r){
   if(file){
     $('article h2').insertAdjacentHTML('afterend',`
       <div class="line"><b>${file}.pdf · Page 1</b><a href="data/${file}.pdf" download>Download PDF ↓</a></div>
-      <a href="data/${file}.pdf" target="_blank" rel="noopener"><img src="data/${file}.jpg" alt="First page of ${file}. Open full PDF in a new tab"></a>`)
+      <a href="data/${file}.pdf" target="_blank" rel="noopener"><img src="data/${file}.jpg" alt="First page of ${file}. Open full PDF here"></a>`)
   } else if(r.vendor){
     $('article h2').insertAdjacentHTML('afterend','<p>This PDF is unavailable in the local archive.</p>')
   }
@@ -151,7 +152,14 @@ function sources(){
     <a download href="data/${file}">Download ${file.split('.').pop().toUpperCase()} ↓</a></section>`).join('')+
     '<h2>How we count</h2><p>The overview groups 2025 disbursements by accounting category and excludes outgoing transfers (D704) by default to avoid counting funds twice. Shares use the displayed total before rounding. Personnel means personal services, and capital investments means capital outlays.</p><p>Contract links open the Gateway search. Select Indianapolis Consolidated City and match the vendor and signing date. Filings can revise earlier estimates. We keep these separate from 2025 spending and do not add them together.</p>')
 }
+document.addEventListener('click', event => {
+  const link = event.target.closest('.filing a[target], article a[target]')
+  if (!link || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return
+  event.preventDefault()
+  readPDF(link)
+})
 function route(){
+  document.querySelector('.reader')?.close()
   const [key,id]=location.hash.slice(1).split('/')
   dialog.close()
   document.querySelectorAll('nav a').forEach(a=>a.classList.toggle('active',a.hash==='#'+(key||'overview')))

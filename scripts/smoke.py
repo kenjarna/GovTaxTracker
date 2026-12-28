@@ -46,12 +46,33 @@ with sync_playwright() as pw:
         readers = page.locator('.filing a[target="_blank"]')
         assert readers.count() == 2
         for link, filename in zip(readers.all(), ['22751-A1.pdf', '22751.pdf']):
+            link.scroll_into_view_if_needed()
+            scroll = page.evaluate('scrollY')
+            link.click()
+            page.wait_for_selector('.sheets canvas[width]')
+            total = 7 if 'A1' in filename else 20
+            assert page.inner_text('#position') == f'Page 1 of {total}'
+            page.click('#forward')
+            assert page.inner_text('#position') == f'Page 2 of {total}'
+            page.click('#more')
+            assert page.inner_text('#scale') == '125%'
+            page.click('#less')
+            page.click('#back')
+            if width > 720:
+                page.click('#expand')
+                page.wait_for_selector('.reader.expanded')
+                page.click('#expand')
+            assert page.locator('.reader a[download]').get_attribute('href') == base+'data/'+filename
             with page.expect_popup() as popup:
-                link.click()
+                page.click('.reader a[target]')
             tab = popup.value
             tab.wait_for_url(base + 'data/' + filename)
             assert tab.evaluate('document.contentType') == 'application/pdf'
             tab.close()
+            page.keyboard.press('Escape')
+            page.wait_for_selector('.reader', state='detached')
+            assert page.evaluate('scrollY') == scroll
+            assert page.input_value('input') == 'Schmidt'
         check()
         for link in page.locator('.filing a[download]').all():
             with page.expect_download() as event:
