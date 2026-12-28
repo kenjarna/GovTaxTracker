@@ -132,24 +132,6 @@ export function Explorer({
               ))
             )}
           </select>
-          <select
-            aria-label="Sort"
-            value={sort}
-            onChange={(e) => setSort(e.target.value)}
-          >
-            <option value="amount:desc">Highest amount</option>
-            <option value="amount:asc">Lowest amount</option>
-            {headings.slice(0, 2).map(({ id, label }) => (
-              <optgroup key={id} label={label}>
-                <option value={id + ":asc"}>
-                  {id === "signed" ? "Oldest first" : label + " A–Z"}
-                </option>
-                <option value={id + ":desc"}>
-                  {id === "signed" ? "Newest first" : label + " Z–A"}
-                </option>
-              </optgroup>
-            ))}
-          </select>
         </div>
         <p id="count" aria-live="polite">
           {matches.length} {matches.length === 1 ? "record" : "records"} ·{" "}

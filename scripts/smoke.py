@@ -36,28 +36,26 @@ with sync_playwright() as pw:
         assert '861 records' in page.inner_text('#count')
         page.click('#next')
         page.get_by_text('Page 2 of 87',exact=True).wait_for()
-        page.select_option('select:last-of-type', index=1)
+        assert page.locator('.filters select').count() == 1
+        page.locator('.sort-heading').last.click()
         page.get_by_text('Page 1 of 87',exact=True).wait_for()
         assert '$0.71' in page.locator('#results strong').first.inner_text()
         check()
-        if width > 810:
-            for i, key in enumerate(['name','fund','amount']):
-                heading = page.locator('.sort-heading').nth(i)
-                heading.click()
-                assert page.input_value('select:last-of-type') == key + ':asc'
-                heading.press('Enter')
-                assert page.input_value('select:last-of-type') == key + ':desc'
+        for heading in page.locator('.sort-heading').all():
+            heading.click()
+            assert 'sorted ascending' in heading.get_attribute('aria-label')
+            heading.press('Enter')
+            assert 'sorted descending' in heading.get_attribute('aria-label')
         page.click('a[href="#contracts"]')
         page.wait_for_selector('input[placeholder*="vendor"]')
         page.wait_for_selector('.filing button:disabled')
-        for order, date in [('asc','09/15/2026'), ('desc','12/16/2026')]:
-            if width > 810:
-                page.locator('.sort-heading').nth(1).click()
-            else:
-                page.select_option('select:last-of-type', 'signed:'+order)
+        assert page.locator('.filters select').count() == 1
+        for date in ['09/15/2026', '12/16/2026']:
+            page.locator('.sort-heading').nth(1).click()
             assert date in page.locator('.summary').first.inner_text()
         page.screenshot(path=f'/tmp/sorting{width}.png')
-        page.select_option('select:last-of-type','amount:desc')
+        page.locator('.sort-heading').last.click()
+        page.locator('.sort-heading').last.click()
         page.click('.summary')
         assert 'unavailable' in page.inner_text('article')
         page.keyboard.press('Escape')
