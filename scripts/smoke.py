@@ -1,0 +1,49 @@
+"""Run against a local static server on port 8000."""
+from pathlib import Path
+from playwright.sync_api import sync_playwright
+
+base = 'http://127.0.0.1:8000/'
+with sync_playwright() as pw:
+    browser = pw.chromium.launch(executable_path='/usr/bin/chromium', args=['--no-sandbox'])
+    for width in (1366, 375):
+        page = browser.new_page(viewport=dict(width=width, height=920))
+        requests, errors = [], []
+        page.on('request', lambda req: requests.append(req.url))
+        page.on('pageerror', lambda err: errors.append(err))
+
+        def check():
+            assert not page.evaluate('document.documentElement.scrollWidth > innerWidth')
+            assert all(url.startswith(base) for url in requests)
+            assert not errors, errors
+
+        page.goto(base)
+        page.wait_for_selector('.ring')
+        page.screenshot(path=f'/tmp/overview{width}.png')
+        assert page.inner_text('.ring strong') == '$1.795B'
+        check()
+        page.check('input')
+        assert page.inner_text('.ring strong') == '$2.543B'
+        page.click('.legend:last-child')
+        assert '$748,267,299.87' in page.inner_text('#count')
+        page.select_option('select:first-of-type', index=0)
+        assert '861 records' in page.inner_text('#count')
+        page.click('#next')
+        check()
+        page.click('a[href="#contracts"]')
+        page.fill('input','Schmidt')
+        assert '2 records' in page.inner_text('#count')
+        page.click('#results button:first-child')
+        assert '22.4%' in page.inner_text('article')
+        page.keyboard.press('Escape')
+        check()
+        page.click('nav a[href="#sources"]')
+        page.wait_for_selector('.source')
+        links = page.locator('main a[download]').all()
+        assert len(links)==7
+        for link in links:
+            with page.expect_download() as event:
+                link.click()
+            assert event.value.path().read_bytes()==(Path('site')/link.get_attribute('href')).read_bytes()
+        check()
+        page.close()
+    browser.close()
