@@ -19,6 +19,7 @@ From the repository root in a second terminal, use GNU sha256sum on Linux or sha
 (cd site/data && sha256sum -c SHA256SUMS)
 python3 scripts/prepare.py
 git diff --exit-code -- site/data/indy.json
+npm run contracts
 npm test
 npm run build
 npm run preview -- --strictPort
@@ -53,3 +54,7 @@ Share https://kenjarna.github.io/GovTaxTracker/ with anyone. The preview is publ
 Pages serves the root of the gh-pages branch. Leave that setting in place. The Website checks workflow tests the production build under /GovTaxTracker/. On main it copies the verified artifact into gh-pages, explicitly requests a Pages build and verifies the public revision and homepage. PRs cannot publish. Do not edit gh-pages manually.
 
 To retry, run Website checks from the Actions tab on main. For a rollback, revert the offending change through a PR. Publishing does not refresh the underlying Gateway snapshot.
+
+## Independent checks
+
+Use `npm run test:web` for UI fixture tests and `npm run test:producer` for publication tests. Both run offline after installation. See the [manual snapshot procedure](adr/0002-publication.md) before staging any data. Local snapshots are ignored by Git and excluded from the production build.

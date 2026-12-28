@@ -37,3 +37,6 @@ __pycache__/
 Thumbs.db
 xcuserdata/
 DerivedData/
+
+# Locally staged publication releases
+/.publication/

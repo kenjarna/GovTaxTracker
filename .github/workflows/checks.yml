@@ -11,6 +11,13 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v6
+        with:
+          fetch-depth: 2
+      - name: Protect released schema versions
+        if: github.event_name == 'pull_request'
+        run: |
+          # GitHub checks out a synthetic merge commit. Its first parent is the PR base.
+          git diff --exit-code --no-renames --diff-filter=MDT HEAD^1 HEAD -- 'packages/contracts/**/*.schema.json'
       - run: |
           (cd site/data && sha256sum -c SHA256SUMS)
           python3 scripts/prepare.py
@@ -20,6 +27,7 @@ jobs:
           node-version: 24
           cache: npm
       - run: npm ci
+      - run: npm run contracts
       - run: npm test
       - run: npm run build
       - name: Install browser test driver
