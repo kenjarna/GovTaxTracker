@@ -1,6 +1,7 @@
 const $ = selector => document.querySelector(selector)
 const main = $('#main')
 const dialog = $('dialog')
+dialog.onclose = () => { document.querySelector("article").replaceChildren() }
 $('#close').onclick = () => dialog.close()
 const money = cents => (cents / 100).toLocaleString('en-US', {style:'currency', currency:'USD'})
 const compact = cents => cents >= 1e11 ? '$'+(cents/1e11).toFixed(3)+'B' : '$'+(cents/1e8).toFixed(1)+'M'

@@ -1,0 +1,24 @@
+# Project status
+
+Last reviewed 2026-12-28 · Indianapolis web prototype · Initial implementation prepared for review. No production deployment.
+
+## Resume here
+
+1. Check [open pull requests](https://github.com/kenjarna/GovTaxTracker/pulls) and [milestone progress](https://github.com/kenjarna/GovTaxTracker/milestones). GitHub tracks merge and issue closure.
+2. Follow [setup](setup.md). Open Overview, toggle transfers and select a category. Search Contracts for Schmidt and compare the PDFs.
+3. Review phone and desktop layouts before expanding coverage.
+
+## Implemented in the first branch
+
+- [#1](https://github.com/kenjarna/GovTaxTracker/issues/1) Local files and verified 861-row city extract.
+- [#2](https://github.com/kenjarna/GovTaxTracker/issues/2) Overview, spending, filings, record details and source library.
+- [#3](https://github.com/kenjarna/GovTaxTracker/issues/3) Documentation, browser tests and CI.
+
+Local checks passed at widths of 375 and 1366 pixels. The Sources screen serves the archived files directly.
+
+## Next milestone
+
+- [#4](https://github.com/kenjarna/GovTaxTracker/issues/4) Find evidence for actual payments. No contract-to-payment relationship has been established.
+- [#5](https://github.com/kenjarna/GovTaxTracker/issues/5) Review coverage and plan snapshot refreshes. No automated ingestion.
+
+Revenue, department comparisons, historical charts, hosting and native apps remain outside the pilot.
