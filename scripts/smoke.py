@@ -3,6 +3,14 @@ import os
 from pathlib import Path
 from playwright.sync_api import sync_playwright
 
+def expected_download(link):
+    href = link.get_attribute('href')
+    name = Path(href).name
+    assert href == f'data/{name}'
+    folder = 'published' if name.endswith('.json') else 'raw'
+    return (Path('data') / folder / name).read_bytes()
+
+
 base = os.getenv('SITE_URL', 'http://localhost:4173/')
 with sync_playwright() as pw:
     browser = pw.chromium.launch(executable_path=os.getenv('BROWSER_PATH') or (
@@ -121,7 +129,7 @@ with sync_playwright() as pw:
         for link in page.locator('.filing a[download]').all():
             with page.expect_download() as event:
                 link.click()
-            assert event.value.path().read_bytes() == (Path('site')/link.get_attribute('href')).read_bytes()
+            assert event.value.path().read_bytes() == expected_download(link)
         assert page.locator('.filing a[download]').count() == 2
         page.screenshot(path=f'/tmp/contracts{width}.png')
         page.locator('.summary .action').first.click()
@@ -147,7 +155,7 @@ with sync_playwright() as pw:
         for link in links:
             with page.expect_download() as event:
                 link.click()
-            assert event.value.path().read_bytes()==(Path('site')/link.get_attribute('href')).read_bytes()
+            assert event.value.path().read_bytes()==expected_download(link)
         check()
         page.close()
     browser.close()
