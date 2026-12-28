@@ -1,2 +1,2 @@
-# Data and checks
-Edit scripts/ only. Use saved inputs and temporary publication directories. Run npm run test:producer and npm run contracts. Verify regeneration against tracked JSON. Do not refresh sources or promote data.
+# Shared commands
+Keep scripts/ limited to compatible entry points and independent browser checks. Put producer logic in services/data/. Verify wrappers from the repository root and run browser checks against a local build.

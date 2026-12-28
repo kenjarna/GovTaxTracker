@@ -4,10 +4,11 @@ import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { createHash } from "node:crypto";
 import { publish, validate } from "./publication.mjs";
-import fixture from "../packages/contracts/v1/manifest.json";
+import fixture from "../../../packages/contracts/v1/manifest.json";
 
-const dir = "site/data";
-const manifest = "packages/contracts/v1/manifest.json";
+const repo = join(import.meta.dirname, "../../..");
+const dir = join(repo, "site/data");
+const manifest = join(repo, "packages/contracts/v1/manifest.json");
 let root;
 afterEach(() => {
   if (root) rmSync(root, { recursive: true, force: true });

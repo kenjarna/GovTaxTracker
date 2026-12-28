@@ -53,7 +53,7 @@ function index() {
   const add = (from, relation, to, evidence) =>
     edges.push({ from, relation, to, evidence });
   for (const file of files) {
-    if (/^(apps\/web|tooling|scripts)\/.*\.(tsx?|m?js)$/.test(file))
+    if (/^(apps\/web|services\/data|tooling|scripts)\/.*\.(tsx?|m?js)$/.test(file))
       imports(file, readFileSync(file, "utf8"), files, add);
   }
   const manifest = "packages/contracts/v1/manifest.json";

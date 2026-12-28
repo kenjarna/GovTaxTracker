@@ -1,6 +1,7 @@
 # Changelog
 
 ## Unreleased
+- Separated offline data processing into services/data while retaining existing CLI commands.
 - Moved the React app to the apps/web workspace and preserved root npm commands.
 - Added offline repository discovery, scoped agent instructions, a versioned Indianapolis data contract, and local validation, publication and rollback commands.
 - Published a public GitHub Pages preview and added automatic publication of verified main builds.

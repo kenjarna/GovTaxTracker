@@ -53,3 +53,24 @@ it("finds workspace guidance and model consumers after relocation", () => {
     expect.objectContaining({ from: "apps/web/src/model.test.ts" }),
   );
 });
+
+it("links the publication CLI and producer tests to the data workspace", () => {
+  const { guides, edges } = JSON.parse(
+    execFileSync(
+      process.execPath,
+      [
+        "tooling/discover.mjs",
+        "services/data/publication/publication.mjs",
+        "--json",
+      ],
+      { encoding: "utf8" },
+    ),
+  );
+  expect(guides).toContain("services/data/AGENTS.md");
+  expect(edges.map(({ from }) => from)).toEqual(
+    expect.arrayContaining([
+      "scripts/publication.mjs",
+      "services/data/publication/publication.test.mjs",
+    ]),
+  );
+});
