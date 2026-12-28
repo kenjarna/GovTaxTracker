@@ -24,7 +24,7 @@ npm run dev
 
 Open the local URL Vite prints. Run `npm test` for Vitest and `npm run build` for TypeScript checks and a static production build in `dist/`. No database, API keys or Gateway calls are required.
 
-React Router preserves hash links like `#contracts`. React components and typed financial calculations live in `apps/web/src/`. TanStack Table handles filtering, sorting and pagination. The PDF reader loads its local decoder assets on demand. Vite copies the public files in `site/` into the build.
+React Router preserves hash links like `#contracts`. React components and typed financial calculations live in `apps/web/src/`. TanStack Table handles filtering, sorting and pagination. The PDF reader loads its local decoder assets on demand. Vite combines `site/` assets with reviewed downloads from `data/`. See [snapshot provenance](docs/sources.md).
 
 ## Data
 

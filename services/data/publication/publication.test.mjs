@@ -7,7 +7,7 @@ import { publish, validate } from "./publication.mjs";
 import fixture from "../../../packages/contracts/v1/manifest.json";
 
 const repo = join(import.meta.dirname, "../../..");
-const dir = join(repo, "site/data");
+const dir = join(repo, "data/published");
 const manifest = join(repo, "packages/contracts/v1/manifest.json");
 let root;
 afterEach(() => {

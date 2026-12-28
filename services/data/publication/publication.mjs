@@ -113,7 +113,7 @@ export function main() {
     ,
     mode = "check",
     input = "packages/contracts/v1/manifest.json",
-    dir = "site/data",
+    dir = "data/published",
   ] = process.argv;
   try {
     console.log(publish(mode, input, dir, ".publication"));

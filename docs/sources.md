@@ -1,6 +1,6 @@
 # Snapshot provenance
 
-The December 2026 pilot reuses the existing research downloads. Source files live under site/data. SHA256SUMS covers the two raw text files, dictionary, PDFs and curated contract listing. Preserve their bytes. The generated city extract is checked by rebuilding it.
+The December 2026 pilot reuses the existing research downloads. Original downloads live under `data/raw/`. The curated contract list and generated city extract live under `data/published/`. Derived JPEGs live under `data/previews/`. SHA256SUMS covers the two raw text files, dictionary, PDFs and curated contract listing. Preserve their bytes. The generated city extract is checked by rebuilding it.
 
 ## [Gateway downloads](https://gateway.ifionline.org/public/download.aspx)
 
