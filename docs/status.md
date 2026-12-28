@@ -5,7 +5,7 @@ Last reviewed 2026-12-28 · Indianapolis web prototype · Initial implementation
 ## Resume here
 
 1. Check [open pull requests](https://github.com/kenjarna/GovTaxTracker/pulls) and [milestone progress](https://github.com/kenjarna/GovTaxTracker/milestones). GitHub tracks merge and issue closure.
-2. Follow [setup](setup.md). Open Overview, toggle transfers and select a category. Search Contracts for Schmidt and compare the PDFs.
+2. [Watch the quick demo](demos/pr-6.gif) or follow [setup](setup.md). Open Overview, toggle transfers and select a category. Search Contracts for Schmidt and compare the PDFs.
 3. Review phone and desktop layouts before expanding coverage.
 
 ## Implemented in the first branch
