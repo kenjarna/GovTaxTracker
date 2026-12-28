@@ -1,6 +1,6 @@
 # Project status
 
-Last reviewed 2026-12-28 · Indianapolis prototype merged in [#6](https://github.com/kenjarna/GovTaxTracker/pull/6). React migration merged in [#14](https://github.com/kenjarna/GovTaxTracker/pull/14). No production deployment.
+Last reviewed 2026-12-28 · Indianapolis prototype merged in [#6](https://github.com/kenjarna/GovTaxTracker/pull/6). React migration merged in [#14](https://github.com/kenjarna/GovTaxTracker/pull/14). [Public preview](https://kenjarna.github.io/GovTaxTracker/) published from dd294c1. **Issue [#18](https://github.com/kenjarna/GovTaxTracker/issues/18)** adds automatic publication after checks pass on main.
 
 ## React and TypeScript migration
 - [#16](https://github.com/kenjarna/GovTaxTracker/issues/16) Retire the iOS scaffold and exclude local development artifacts.

@@ -1,6 +1,7 @@
 # Changelog
 
 ## Unreleased
+- Published a public GitHub Pages preview and added automatic publication of verified main builds.
 - Removed the retired iOS project and expanded ignore rules for local settings, caches and review media.
 
 ## React migration (PR #14)

@@ -45,3 +45,11 @@ To test, search Contracts for Schmidt and click the document icon. Check page na
 ## Review screenshots
 
 For pull requests, download the pr-review artifact from the Website checks run. It contains desktop and mobile screenshots for 14 days. Attach walkthroughs directly to the PR or link the artifact. Keep demo files out of Git.
+
+## GitHub Pages
+
+Share https://kenjarna.github.io/GovTaxTracker/ with anyone. The preview is public and includes all files in site/, including downloadable records. Only put public material there.
+
+Pages serves the root of the gh-pages branch. Leave that setting in place. The Website checks workflow tests the production build under /GovTaxTracker/. On main it copies the verified artifact into gh-pages, explicitly requests a Pages build and verifies the public revision and homepage. PRs cannot publish. Do not edit gh-pages manually.
+
+To retry, run Website checks from the Actions tab on main. For a rollback, revert the offending change through a PR. Publishing does not refresh the underlying Gateway snapshot.
