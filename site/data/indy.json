@@ -1,0 +1,6890 @@
+[
+  {
+    "category": "Personal Services",
+    "item": "Salaries and Wages",
+    "fund": "CONSOLIDATED COUNTY GENERAL",
+    "number": "15001",
+    "code": "D101",
+    "cents": 2650370997
+  },
+  {
+    "category": "Personal Services",
+    "item": "Other Personal Services",
+    "fund": "CONSOLIDATED COUNTY GENERAL",
+    "number": "15001",
+    "code": "D106",
+    "cents": 2343069
+  },
+  {
+    "category": "Supplies",
+    "item": "Office Supplies",
+    "fund": "CONSOLIDATED COUNTY GENERAL",
+    "number": "15001",
+    "code": "D201",
+    "cents": 4318505
+  },
+  {
+    "category": "Supplies",
+    "item": "Operating Supplies",
+    "fund": "CONSOLIDATED COUNTY GENERAL",
+    "number": "15001",
+    "code": "D202",
+    "cents": 60285703
+  },
+  {
+    "category": "Supplies",
+    "item": "Repair and Maintenance Supplies",
+    "fund": "CONSOLIDATED COUNTY GENERAL",
+    "number": "15001",
+    "code": "D203",
+    "cents": 29840
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Professional Services",
+    "fund": "CONSOLIDATED COUNTY GENERAL",
+    "number": "15001",
+    "code": "D301",
+    "cents": 2520566195
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Communication and Transportation",
+    "fund": "CONSOLIDATED COUNTY GENERAL",
+    "number": "15001",
+    "code": "D302",
+    "cents": 45168632
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Printing and Advertising",
+    "fund": "CONSOLIDATED COUNTY GENERAL",
+    "number": "15001",
+    "code": "D303",
+    "cents": 12257582
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Insurance",
+    "fund": "CONSOLIDATED COUNTY GENERAL",
+    "number": "15001",
+    "code": "D304",
+    "cents": 11712018
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Utility Services",
+    "fund": "CONSOLIDATED COUNTY GENERAL",
+    "number": "15001",
+    "code": "D305",
+    "cents": 22906544
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Repairs and Maintenance",
+    "fund": "CONSOLIDATED COUNTY GENERAL",
+    "number": "15001",
+    "code": "D306",
+    "cents": 19585050
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Rentals",
+    "fund": "CONSOLIDATED COUNTY GENERAL",
+    "number": "15001",
+    "code": "D307",
+    "cents": 365147077
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "CONSOLIDATED COUNTY GENERAL",
+    "number": "15001",
+    "code": "D312",
+    "cents": 930723493
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Improvements Other Than Buildings",
+    "fund": "CONSOLIDATED COUNTY GENERAL",
+    "number": "15001",
+    "code": "D504",
+    "cents": 3230636
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Other Capital Outlays",
+    "fund": "CONSOLIDATED COUNTY GENERAL",
+    "number": "15001",
+    "code": "D508",
+    "cents": 580029
+  },
+  {
+    "category": "Other Disbursements",
+    "item": "Transfer Out - Transferred To Another Fund",
+    "fund": "CONSOLIDATED COUNTY GENERAL",
+    "number": "15001",
+    "code": "D704",
+    "cents": 24785596948
+  },
+  {
+    "category": "Personal Services",
+    "item": "Salaries and Wages",
+    "fund": "FLEET SERVICES",
+    "number": "15002",
+    "code": "D101",
+    "cents": 873531546
+  },
+  {
+    "category": "Personal Services",
+    "item": "Other Personal Services",
+    "fund": "FLEET SERVICES",
+    "number": "15002",
+    "code": "D106",
+    "cents": 666700
+  },
+  {
+    "category": "Supplies",
+    "item": "Office Supplies",
+    "fund": "FLEET SERVICES",
+    "number": "15002",
+    "code": "D201",
+    "cents": 2011348
+  },
+  {
+    "category": "Supplies",
+    "item": "Operating Supplies",
+    "fund": "FLEET SERVICES",
+    "number": "15002",
+    "code": "D202",
+    "cents": 30051665
+  },
+  {
+    "category": "Supplies",
+    "item": "Repair and Maintenance Supplies",
+    "fund": "FLEET SERVICES",
+    "number": "15002",
+    "code": "D203",
+    "cents": 1681018202
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Professional Services",
+    "fund": "FLEET SERVICES",
+    "number": "15002",
+    "code": "D301",
+    "cents": 32799023
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Printing and Advertising",
+    "fund": "FLEET SERVICES",
+    "number": "15002",
+    "code": "D303",
+    "cents": 858781
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Insurance",
+    "fund": "FLEET SERVICES",
+    "number": "15002",
+    "code": "D304",
+    "cents": 426638
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Utility Services",
+    "fund": "FLEET SERVICES",
+    "number": "15002",
+    "code": "D305",
+    "cents": 3340043
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Repairs and Maintenance",
+    "fund": "FLEET SERVICES",
+    "number": "15002",
+    "code": "D306",
+    "cents": 996815157
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Rentals",
+    "fund": "FLEET SERVICES",
+    "number": "15002",
+    "code": "D307",
+    "cents": 119986292
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Improvements Other Than Buildings",
+    "fund": "FLEET SERVICES",
+    "number": "15002",
+    "code": "D504",
+    "cents": 2706462
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Machinery, Equipment, and Vehicles",
+    "fund": "FLEET SERVICES",
+    "number": "15002",
+    "code": "D505",
+    "cents": 57375869
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Other Capital Outlays",
+    "fund": "FLEET SERVICES",
+    "number": "15002",
+    "code": "D508",
+    "cents": 27257163
+  },
+  {
+    "category": "Personal Services",
+    "item": "Salaries and Wages",
+    "fund": "DMD GENERAL",
+    "number": "15003",
+    "code": "D101",
+    "cents": 338894037
+  },
+  {
+    "category": "Personal Services",
+    "item": "Other Personal Services",
+    "fund": "DMD GENERAL",
+    "number": "15003",
+    "code": "D106",
+    "cents": 459352
+  },
+  {
+    "category": "Supplies",
+    "item": "Office Supplies",
+    "fund": "DMD GENERAL",
+    "number": "15003",
+    "code": "D201",
+    "cents": 399799
+  },
+  {
+    "category": "Supplies",
+    "item": "Operating Supplies",
+    "fund": "DMD GENERAL",
+    "number": "15003",
+    "code": "D202",
+    "cents": 763711
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Professional Services",
+    "fund": "DMD GENERAL",
+    "number": "15003",
+    "code": "D301",
+    "cents": 22914120
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Communication and Transportation",
+    "fund": "DMD GENERAL",
+    "number": "15003",
+    "code": "D302",
+    "cents": 895108
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Printing and Advertising",
+    "fund": "DMD GENERAL",
+    "number": "15003",
+    "code": "D303",
+    "cents": 3460498
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Insurance",
+    "fund": "DMD GENERAL",
+    "number": "15003",
+    "code": "D304",
+    "cents": 61214
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Utility Services",
+    "fund": "DMD GENERAL",
+    "number": "15003",
+    "code": "D305",
+    "cents": 40350340
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Repairs and Maintenance",
+    "fund": "DMD GENERAL",
+    "number": "15003",
+    "code": "D306",
+    "cents": 30000
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Rentals",
+    "fund": "DMD GENERAL",
+    "number": "15003",
+    "code": "D307",
+    "cents": 46390124
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Land",
+    "fund": "DMD GENERAL",
+    "number": "15003",
+    "code": "D501",
+    "cents": 4000
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Improvements Other Than Buildings",
+    "fund": "DMD GENERAL",
+    "number": "15003",
+    "code": "D504",
+    "cents": 110948
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Other Capital Outlays",
+    "fund": "DMD GENERAL",
+    "number": "15003",
+    "code": "D508",
+    "cents": 51495
+  },
+  {
+    "category": "Personal Services",
+    "item": "Salaries and Wages",
+    "fund": "UNSAFE BUILDING",
+    "number": "15004",
+    "code": "D101",
+    "cents": 212811616
+  },
+  {
+    "category": "Personal Services",
+    "item": "Other Personal Services",
+    "fund": "UNSAFE BUILDING",
+    "number": "15004",
+    "code": "D106",
+    "cents": 140527
+  },
+  {
+    "category": "Supplies",
+    "item": "Office Supplies",
+    "fund": "UNSAFE BUILDING",
+    "number": "15004",
+    "code": "D201",
+    "cents": 341433
+  },
+  {
+    "category": "Supplies",
+    "item": "Operating Supplies",
+    "fund": "UNSAFE BUILDING",
+    "number": "15004",
+    "code": "D202",
+    "cents": 230998
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Professional Services",
+    "fund": "UNSAFE BUILDING",
+    "number": "15004",
+    "code": "D301",
+    "cents": 22022512
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Communication and Transportation",
+    "fund": "UNSAFE BUILDING",
+    "number": "15004",
+    "code": "D302",
+    "cents": 244164
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Printing and Advertising",
+    "fund": "UNSAFE BUILDING",
+    "number": "15004",
+    "code": "D303",
+    "cents": 67443
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Utility Services",
+    "fund": "UNSAFE BUILDING",
+    "number": "15004",
+    "code": "D305",
+    "cents": 1827470
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Rentals",
+    "fund": "UNSAFE BUILDING",
+    "number": "15004",
+    "code": "D307",
+    "cents": 3697985
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "UNSAFE BUILDING",
+    "number": "15004",
+    "code": "D312",
+    "cents": 54344326
+  },
+  {
+    "category": "Personal Services",
+    "item": "Salaries and Wages",
+    "fund": "DPW GENERAL",
+    "number": "15005",
+    "code": "D101",
+    "cents": 636317584
+  },
+  {
+    "category": "Personal Services",
+    "item": "Other Personal Services",
+    "fund": "DPW GENERAL",
+    "number": "15005",
+    "code": "D106",
+    "cents": 479327
+  },
+  {
+    "category": "Supplies",
+    "item": "Office Supplies",
+    "fund": "DPW GENERAL",
+    "number": "15005",
+    "code": "D201",
+    "cents": 516454
+  },
+  {
+    "category": "Supplies",
+    "item": "Operating Supplies",
+    "fund": "DPW GENERAL",
+    "number": "15005",
+    "code": "D202",
+    "cents": 1516880
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Professional Services",
+    "fund": "DPW GENERAL",
+    "number": "15005",
+    "code": "D301",
+    "cents": 43712747
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Communication and Transportation",
+    "fund": "DPW GENERAL",
+    "number": "15005",
+    "code": "D302",
+    "cents": 2457646
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Printing and Advertising",
+    "fund": "DPW GENERAL",
+    "number": "15005",
+    "code": "D303",
+    "cents": 2595731
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Insurance",
+    "fund": "DPW GENERAL",
+    "number": "15005",
+    "code": "D304",
+    "cents": 18329073
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Utility Services",
+    "fund": "DPW GENERAL",
+    "number": "15005",
+    "code": "D305",
+    "cents": 14621218
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Repairs and Maintenance",
+    "fund": "DPW GENERAL",
+    "number": "15005",
+    "code": "D306",
+    "cents": 703575
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Rentals",
+    "fund": "DPW GENERAL",
+    "number": "15005",
+    "code": "D307",
+    "cents": 72135269
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Improvements Other Than Buildings",
+    "fund": "DPW GENERAL",
+    "number": "15005",
+    "code": "D504",
+    "cents": 1460496
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Machinery, Equipment, and Vehicles",
+    "fund": "DPW GENERAL",
+    "number": "15005",
+    "code": "D505",
+    "cents": 3951648
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Other Capital Outlays",
+    "fund": "DPW GENERAL",
+    "number": "15005",
+    "code": "D508",
+    "cents": 224558
+  },
+  {
+    "category": "Personal Services",
+    "item": "Salaries and Wages",
+    "fund": "HISTORIC PRESERVATION",
+    "number": "15007",
+    "code": "D101",
+    "cents": 12654606
+  },
+  {
+    "category": "Personal Services",
+    "item": "Other Personal Services",
+    "fund": "HISTORIC PRESERVATION",
+    "number": "15007",
+    "code": "D106",
+    "cents": 7956
+  },
+  {
+    "category": "Supplies",
+    "item": "Operating Supplies",
+    "fund": "HISTORIC PRESERVATION",
+    "number": "15007",
+    "code": "D202",
+    "cents": 38320
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Communication and Transportation",
+    "fund": "HISTORIC PRESERVATION",
+    "number": "15007",
+    "code": "D302",
+    "cents": 272263
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Printing and Advertising",
+    "fund": "HISTORIC PRESERVATION",
+    "number": "15007",
+    "code": "D303",
+    "cents": 375257
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Insurance",
+    "fund": "HISTORIC PRESERVATION",
+    "number": "15007",
+    "code": "D304",
+    "cents": 1382130
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Utility Services",
+    "fund": "HISTORIC PRESERVATION",
+    "number": "15007",
+    "code": "D305",
+    "cents": 102888
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Rentals",
+    "fund": "HISTORIC PRESERVATION",
+    "number": "15007",
+    "code": "D307",
+    "cents": 830214
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "HISTORIC PRESERVATION",
+    "number": "15007",
+    "code": "D312",
+    "cents": 14388632
+  },
+  {
+    "category": "Other Disbursements",
+    "item": "Transfer Out - Transferred To Another Fund",
+    "fund": "CITY RAINY DAY FUND",
+    "number": "15008",
+    "code": "D704",
+    "cents": 3508345200
+  },
+  {
+    "category": "Personal Services",
+    "item": "Salaries and Wages",
+    "fund": "PERMITS",
+    "number": "15009",
+    "code": "D101",
+    "cents": 1146121365
+  },
+  {
+    "category": "Personal Services",
+    "item": "Other Personal Services",
+    "fund": "PERMITS",
+    "number": "15009",
+    "code": "D106",
+    "cents": 853874
+  },
+  {
+    "category": "Supplies",
+    "item": "Office Supplies",
+    "fund": "PERMITS",
+    "number": "15009",
+    "code": "D201",
+    "cents": 1399925
+  },
+  {
+    "category": "Supplies",
+    "item": "Operating Supplies",
+    "fund": "PERMITS",
+    "number": "15009",
+    "code": "D202",
+    "cents": 2739348
+  },
+  {
+    "category": "Supplies",
+    "item": "Repair and Maintenance Supplies",
+    "fund": "PERMITS",
+    "number": "15009",
+    "code": "D203",
+    "cents": 120567
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Professional Services",
+    "fund": "PERMITS",
+    "number": "15009",
+    "code": "D301",
+    "cents": 189828858
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Communication and Transportation",
+    "fund": "PERMITS",
+    "number": "15009",
+    "code": "D302",
+    "cents": 700095
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Printing and Advertising",
+    "fund": "PERMITS",
+    "number": "15009",
+    "code": "D303",
+    "cents": 2257261
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Insurance",
+    "fund": "PERMITS",
+    "number": "15009",
+    "code": "D304",
+    "cents": 128037
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Utility Services",
+    "fund": "PERMITS",
+    "number": "15009",
+    "code": "D305",
+    "cents": 19979116
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Repairs and Maintenance",
+    "fund": "PERMITS",
+    "number": "15009",
+    "code": "D306",
+    "cents": 39430250
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Rentals",
+    "fund": "PERMITS",
+    "number": "15009",
+    "code": "D307",
+    "cents": 72848156
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "PERMITS",
+    "number": "15009",
+    "code": "D312",
+    "cents": 595753224
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Improvements Other Than Buildings",
+    "fund": "PERMITS",
+    "number": "15009",
+    "code": "D504",
+    "cents": 900201
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Other Capital Outlays",
+    "fund": "PERMITS",
+    "number": "15009",
+    "code": "D508",
+    "cents": 1195958
+  },
+  {
+    "category": "Other Disbursements",
+    "item": "Transfer Out - Transferred To Another Fund",
+    "fund": "PERMITS",
+    "number": "15009",
+    "code": "D704",
+    "cents": 317926300
+  },
+  {
+    "category": "Personal Services",
+    "item": "Salaries and Wages",
+    "fund": "JUNK VEHICLE FUND",
+    "number": "15010",
+    "code": "D101",
+    "cents": 8287494
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Repairs and Maintenance",
+    "fund": "AIR POLLUTION TITLE V",
+    "number": "15011",
+    "code": "D306",
+    "cents": 209300
+  },
+  {
+    "category": "Personal Services",
+    "item": "Salaries and Wages",
+    "fund": "HOUSING TRUST FUND",
+    "number": "15014",
+    "code": "D101",
+    "cents": 33728845
+  },
+  {
+    "category": "Personal Services",
+    "item": "Other Personal Services",
+    "fund": "HOUSING TRUST FUND",
+    "number": "15014",
+    "code": "D106",
+    "cents": 19361
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Utility Services",
+    "fund": "HOUSING TRUST FUND",
+    "number": "15014",
+    "code": "D305",
+    "cents": 120110
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Rentals",
+    "fund": "HOUSING TRUST FUND",
+    "number": "15014",
+    "code": "D307",
+    "cents": 2327858
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "HOUSING TRUST FUND",
+    "number": "15014",
+    "code": "D312",
+    "cents": 32348180
+  },
+  {
+    "category": "Personal Services",
+    "item": "Salaries and Wages",
+    "fund": "GROUNDWATER PROTECTION FUND",
+    "number": "15015",
+    "code": "D101",
+    "cents": 7496604
+  },
+  {
+    "category": "Personal Services",
+    "item": "Other Personal Services",
+    "fund": "GROUNDWATER PROTECTION FUND",
+    "number": "15015",
+    "code": "D106",
+    "cents": 3396
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Professional Services",
+    "fund": "GROUNDWATER PROTECTION FUND",
+    "number": "15015",
+    "code": "D301",
+    "cents": 16567905
+  },
+  {
+    "category": "Personal Services",
+    "item": "Salaries and Wages",
+    "fund": "UTILITY MONITORING FUND",
+    "number": "15018",
+    "code": "D101",
+    "cents": 6000000
+  },
+  {
+    "category": "Other Disbursements",
+    "item": "Transfer Out - Transferred To Another Fund",
+    "fund": "FISCAL STABILITY FUND",
+    "number": "15020",
+    "code": "D704",
+    "cents": 584654042
+  },
+  {
+    "category": "Personal Services",
+    "item": "Salaries and Wages",
+    "fund": "CHARTER SCHOOL",
+    "number": "15026",
+    "code": "D101",
+    "cents": 89273533
+  },
+  {
+    "category": "Personal Services",
+    "item": "Other Personal Services",
+    "fund": "CHARTER SCHOOL",
+    "number": "15026",
+    "code": "D106",
+    "cents": 55757
+  },
+  {
+    "category": "Supplies",
+    "item": "Office Supplies",
+    "fund": "CHARTER SCHOOL",
+    "number": "15026",
+    "code": "D201",
+    "cents": 14412
+  },
+  {
+    "category": "Supplies",
+    "item": "Operating Supplies",
+    "fund": "CHARTER SCHOOL",
+    "number": "15026",
+    "code": "D202",
+    "cents": 6761
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Professional Services",
+    "fund": "CHARTER SCHOOL",
+    "number": "15026",
+    "code": "D301",
+    "cents": 19013049
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Communication and Transportation",
+    "fund": "CHARTER SCHOOL",
+    "number": "15026",
+    "code": "D302",
+    "cents": 934511
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Printing and Advertising",
+    "fund": "CHARTER SCHOOL",
+    "number": "15026",
+    "code": "D303",
+    "cents": 24505
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Utility Services",
+    "fund": "CHARTER SCHOOL",
+    "number": "15026",
+    "code": "D305",
+    "cents": 142992
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Rentals",
+    "fund": "CHARTER SCHOOL",
+    "number": "15026",
+    "code": "D307",
+    "cents": 8468374
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "CHARTER SCHOOL",
+    "number": "15026",
+    "code": "D312",
+    "cents": 9771150
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "CITY COMMUNITY JUSTICE CAMPUS",
+    "number": "15027",
+    "code": "D312",
+    "cents": 60913764
+  },
+  {
+    "category": "Other Disbursements",
+    "item": "Transfer Out - Transferred To Another Fund",
+    "fund": "CITY COMMUNITY JUSTICE CAMPUS",
+    "number": "15027",
+    "code": "D704",
+    "cents": 14103700
+  },
+  {
+    "category": "Personal Services",
+    "item": "Salaries and Wages",
+    "fund": "MULTIMODAL TRANSPORTATION FUND",
+    "number": "15028",
+    "code": "D101",
+    "cents": 29836138
+  },
+  {
+    "category": "Personal Services",
+    "item": "Other Personal Services",
+    "fund": "MULTIMODAL TRANSPORTATION FUND",
+    "number": "15028",
+    "code": "D106",
+    "cents": 26551
+  },
+  {
+    "category": "Supplies",
+    "item": "Office Supplies",
+    "fund": "MULTIMODAL TRANSPORTATION FUND",
+    "number": "15028",
+    "code": "D201",
+    "cents": 31291
+  },
+  {
+    "category": "Supplies",
+    "item": "Operating Supplies",
+    "fund": "MULTIMODAL TRANSPORTATION FUND",
+    "number": "15028",
+    "code": "D202",
+    "cents": 12393690
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Professional Services",
+    "fund": "MULTIMODAL TRANSPORTATION FUND",
+    "number": "15028",
+    "code": "D301",
+    "cents": 46134
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "MULTIMODAL TRANSPORTATION FUND",
+    "number": "15028",
+    "code": "D312",
+    "cents": 30207040
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Infrastructure",
+    "fund": "MULTIMODAL TRANSPORTATION FUND",
+    "number": "15028",
+    "code": "D502",
+    "cents": 1924786
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Improvements Other Than Buildings",
+    "fund": "MULTIMODAL TRANSPORTATION FUND",
+    "number": "15028",
+    "code": "D504",
+    "cents": 24998535
+  },
+  {
+    "category": "Supplies",
+    "item": "Operating Supplies",
+    "fund": "NON-GOVERNMENTAL GRANTS",
+    "number": "15029",
+    "code": "D202",
+    "cents": 205313
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Professional Services",
+    "fund": "NON-GOVERNMENTAL GRANTS",
+    "number": "15029",
+    "code": "D301",
+    "cents": 54822824
+  },
+  {
+    "category": "Personal Services",
+    "item": "Salaries and Wages",
+    "fund": "TRANSPORTATION GENERAL",
+    "number": "15151",
+    "code": "D101",
+    "cents": 2881480337
+  },
+  {
+    "category": "Personal Services",
+    "item": "Other Personal Services",
+    "fund": "TRANSPORTATION GENERAL",
+    "number": "15151",
+    "code": "D106",
+    "cents": 2008184
+  },
+  {
+    "category": "Supplies",
+    "item": "Office Supplies",
+    "fund": "TRANSPORTATION GENERAL",
+    "number": "15151",
+    "code": "D201",
+    "cents": 1377772
+  },
+  {
+    "category": "Supplies",
+    "item": "Operating Supplies",
+    "fund": "TRANSPORTATION GENERAL",
+    "number": "15151",
+    "code": "D202",
+    "cents": 655003133
+  },
+  {
+    "category": "Supplies",
+    "item": "Repair and Maintenance Supplies",
+    "fund": "TRANSPORTATION GENERAL",
+    "number": "15151",
+    "code": "D203",
+    "cents": 19200909
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Professional Services",
+    "fund": "TRANSPORTATION GENERAL",
+    "number": "15151",
+    "code": "D301",
+    "cents": 119340498
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Communication and Transportation",
+    "fund": "TRANSPORTATION GENERAL",
+    "number": "15151",
+    "code": "D302",
+    "cents": 2541205
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Printing and Advertising",
+    "fund": "TRANSPORTATION GENERAL",
+    "number": "15151",
+    "code": "D303",
+    "cents": 1573538
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Insurance",
+    "fund": "TRANSPORTATION GENERAL",
+    "number": "15151",
+    "code": "D304",
+    "cents": 678089
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Utility Services",
+    "fund": "TRANSPORTATION GENERAL",
+    "number": "15151",
+    "code": "D305",
+    "cents": 41504709
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Repairs and Maintenance",
+    "fund": "TRANSPORTATION GENERAL",
+    "number": "15151",
+    "code": "D306",
+    "cents": 189102055
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "TRANSPORTATION GENERAL",
+    "number": "15151",
+    "code": "D312",
+    "cents": 1266057331
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Infrastructure",
+    "fund": "TRANSPORTATION GENERAL",
+    "number": "15151",
+    "code": "D502",
+    "cents": 116065883
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Buildings",
+    "fund": "TRANSPORTATION GENERAL",
+    "number": "15151",
+    "code": "D503",
+    "cents": 4997000
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Improvements Other Than Buildings",
+    "fund": "TRANSPORTATION GENERAL",
+    "number": "15151",
+    "code": "D504",
+    "cents": 12003779
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Machinery, Equipment, and Vehicles",
+    "fund": "TRANSPORTATION GENERAL",
+    "number": "15151",
+    "code": "D505",
+    "cents": 5896186
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Other Capital Outlays",
+    "fund": "TRANSPORTATION GENERAL",
+    "number": "15151",
+    "code": "D508",
+    "cents": 15822083
+  },
+  {
+    "category": "Other Disbursements",
+    "item": "Transfer Out - Transferred To Another Fund",
+    "fund": "TRANSPORTATION GENERAL",
+    "number": "15151",
+    "code": "D704",
+    "cents": 4275545361
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Professional Services",
+    "fund": "MOTOR VEHICLE HIGHWAY",
+    "number": "15152",
+    "code": "D301",
+    "cents": 1278550
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Professional Services",
+    "fund": "LOCAL ROAD AND STREET",
+    "number": "15153",
+    "code": "D301",
+    "cents": 3580310
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Utility Services",
+    "fund": "LOCAL ROAD AND STREET",
+    "number": "15153",
+    "code": "D305",
+    "cents": 706343364
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Repairs and Maintenance",
+    "fund": "LOCAL ROAD AND STREET",
+    "number": "15153",
+    "code": "D306",
+    "cents": 34045770
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "LOCAL ROAD AND STREET",
+    "number": "15153",
+    "code": "D312",
+    "cents": 70655449
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Infrastructure",
+    "fund": "LOCAL ROAD AND STREET",
+    "number": "15153",
+    "code": "D502",
+    "cents": 5571637
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Professional Services",
+    "fund": "MOTORVEHICLE HIGHWY-RESTRICTED",
+    "number": "15156",
+    "code": "D301",
+    "cents": 2115721
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Infrastructure",
+    "fund": "MOTORVEHICLE HIGHWY-RESTRICTED",
+    "number": "15156",
+    "code": "D502",
+    "cents": 17398664
+  },
+  {
+    "category": "Personal Services",
+    "item": "Salaries and Wages",
+    "fund": "PARKS GENERAL",
+    "number": "15201",
+    "code": "D101",
+    "cents": 2068256167
+  },
+  {
+    "category": "Personal Services",
+    "item": "Other Personal Services",
+    "fund": "PARKS GENERAL",
+    "number": "15201",
+    "code": "D106",
+    "cents": 1869942
+  },
+  {
+    "category": "Supplies",
+    "item": "Office Supplies",
+    "fund": "PARKS GENERAL",
+    "number": "15201",
+    "code": "D201",
+    "cents": 1786705
+  },
+  {
+    "category": "Supplies",
+    "item": "Operating Supplies",
+    "fund": "PARKS GENERAL",
+    "number": "15201",
+    "code": "D202",
+    "cents": 117419626
+  },
+  {
+    "category": "Supplies",
+    "item": "Repair and Maintenance Supplies",
+    "fund": "PARKS GENERAL",
+    "number": "15201",
+    "code": "D203",
+    "cents": 3932277
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Professional Services",
+    "fund": "PARKS GENERAL",
+    "number": "15201",
+    "code": "D301",
+    "cents": 137731321
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Communication and Transportation",
+    "fund": "PARKS GENERAL",
+    "number": "15201",
+    "code": "D302",
+    "cents": 9760222
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Printing and Advertising",
+    "fund": "PARKS GENERAL",
+    "number": "15201",
+    "code": "D303",
+    "cents": 23968454
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Insurance",
+    "fund": "PARKS GENERAL",
+    "number": "15201",
+    "code": "D304",
+    "cents": 19883800
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Utility Services",
+    "fund": "PARKS GENERAL",
+    "number": "15201",
+    "code": "D305",
+    "cents": 336954137
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Repairs and Maintenance",
+    "fund": "PARKS GENERAL",
+    "number": "15201",
+    "code": "D306",
+    "cents": 224516604
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Rentals",
+    "fund": "PARKS GENERAL",
+    "number": "15201",
+    "code": "D307",
+    "cents": 62364873
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "PARKS GENERAL",
+    "number": "15201",
+    "code": "D312",
+    "cents": 381849397
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Land",
+    "fund": "PARKS GENERAL",
+    "number": "15201",
+    "code": "D501",
+    "cents": 445627
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Improvements Other Than Buildings",
+    "fund": "PARKS GENERAL",
+    "number": "15201",
+    "code": "D504",
+    "cents": 13529998
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Machinery, Equipment, and Vehicles",
+    "fund": "PARKS GENERAL",
+    "number": "15201",
+    "code": "D505",
+    "cents": 8471500
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Other Capital Outlays",
+    "fund": "PARKS GENERAL",
+    "number": "15201",
+    "code": "D508",
+    "cents": 37708327
+  },
+  {
+    "category": "Personal Services",
+    "item": "Salaries and Wages",
+    "fund": "GOLF",
+    "number": "15204",
+    "code": "D101",
+    "cents": 9715474
+  },
+  {
+    "category": "Personal Services",
+    "item": "Other Personal Services",
+    "fund": "GOLF",
+    "number": "15204",
+    "code": "D106",
+    "cents": 4802
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Professional Services",
+    "fund": "GOLF",
+    "number": "15204",
+    "code": "D301",
+    "cents": 148050
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "GOLF",
+    "number": "15204",
+    "code": "D312",
+    "cents": 6945
+  },
+  {
+    "category": "Personal Services",
+    "item": "Salaries and Wages",
+    "fund": "OTHER LOCAL GRANTS (NON-LILLY)",
+    "number": "15209",
+    "code": "D101",
+    "cents": 583363
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Machinery, Equipment, and Vehicles",
+    "fund": "OTHER LOCAL GRANTS (NON-LILLY)",
+    "number": "15209",
+    "code": "D505",
+    "cents": 3264900
+  },
+  {
+    "category": "Personal Services",
+    "item": "Salaries and Wages",
+    "fund": "REDEVELOPMENT GENERAL",
+    "number": "15301",
+    "code": "D101",
+    "cents": 60245379
+  },
+  {
+    "category": "Personal Services",
+    "item": "Other Personal Services",
+    "fund": "REDEVELOPMENT GENERAL",
+    "number": "15301",
+    "code": "D106",
+    "cents": 37130
+  },
+  {
+    "category": "Supplies",
+    "item": "Office Supplies",
+    "fund": "REDEVELOPMENT GENERAL",
+    "number": "15301",
+    "code": "D201",
+    "cents": 47480
+  },
+  {
+    "category": "Supplies",
+    "item": "Operating Supplies",
+    "fund": "REDEVELOPMENT GENERAL",
+    "number": "15301",
+    "code": "D202",
+    "cents": 17503
+  },
+  {
+    "category": "Supplies",
+    "item": "Repair and Maintenance Supplies",
+    "fund": "REDEVELOPMENT GENERAL",
+    "number": "15301",
+    "code": "D203",
+    "cents": 13337
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Professional Services",
+    "fund": "REDEVELOPMENT GENERAL",
+    "number": "15301",
+    "code": "D301",
+    "cents": 8485927
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Communication and Transportation",
+    "fund": "REDEVELOPMENT GENERAL",
+    "number": "15301",
+    "code": "D302",
+    "cents": 289368
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Printing and Advertising",
+    "fund": "REDEVELOPMENT GENERAL",
+    "number": "15301",
+    "code": "D303",
+    "cents": 3045453
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Insurance",
+    "fund": "REDEVELOPMENT GENERAL",
+    "number": "15301",
+    "code": "D304",
+    "cents": 33652644
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Utility Services",
+    "fund": "REDEVELOPMENT GENERAL",
+    "number": "15301",
+    "code": "D305",
+    "cents": 97179923
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Repairs and Maintenance",
+    "fund": "REDEVELOPMENT GENERAL",
+    "number": "15301",
+    "code": "D306",
+    "cents": 3870909
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Rentals",
+    "fund": "REDEVELOPMENT GENERAL",
+    "number": "15301",
+    "code": "D307",
+    "cents": 13312646
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "REDEVELOPMENT GENERAL",
+    "number": "15301",
+    "code": "D312",
+    "cents": 171006842
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Land",
+    "fund": "REDEVELOPMENT GENERAL",
+    "number": "15301",
+    "code": "D501",
+    "cents": 18812201
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Machinery, Equipment, and Vehicles",
+    "fund": "REDEVELOPMENT GENERAL",
+    "number": "15301",
+    "code": "D505",
+    "cents": 2690100
+  },
+  {
+    "category": "Other Disbursements",
+    "item": "Transfer Out - Transferred To Another Fund",
+    "fund": "UNWA TIF",
+    "number": "15306",
+    "code": "D704",
+    "cents": 198500000
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Professional Services",
+    "fund": "INDUSTRIAL DEVELOPMENT (CRED)",
+    "number": "15312",
+    "code": "D301",
+    "cents": 578480
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "INDUSTRIAL DEVELOPMENT (CRED)",
+    "number": "15312",
+    "code": "D312",
+    "cents": 27175809
+  },
+  {
+    "category": "Other Disbursements",
+    "item": "Transfer Out - Transferred To Another Fund",
+    "fund": "INDUSTRIAL DEVELOPMENT (CRED)",
+    "number": "15312",
+    "code": "D704",
+    "cents": 65000000
+  },
+  {
+    "category": "Personal Services",
+    "item": "Salaries and Wages",
+    "fund": "BROWNFIELD REDEVELOPMENT",
+    "number": "15317",
+    "code": "D101",
+    "cents": 13775104
+  },
+  {
+    "category": "Personal Services",
+    "item": "Other Personal Services",
+    "fund": "BROWNFIELD REDEVELOPMENT",
+    "number": "15317",
+    "code": "D106",
+    "cents": 10609
+  },
+  {
+    "category": "Supplies",
+    "item": "Operating Supplies",
+    "fund": "BROWNFIELD REDEVELOPMENT",
+    "number": "15317",
+    "code": "D202",
+    "cents": 14572
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Professional Services",
+    "fund": "BROWNFIELD REDEVELOPMENT",
+    "number": "15317",
+    "code": "D301",
+    "cents": 31934273
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Communication and Transportation",
+    "fund": "BROWNFIELD REDEVELOPMENT",
+    "number": "15317",
+    "code": "D302",
+    "cents": 7800
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Insurance",
+    "fund": "BROWNFIELD REDEVELOPMENT",
+    "number": "15317",
+    "code": "D304",
+    "cents": 1252733
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Utility Services",
+    "fund": "BROWNFIELD REDEVELOPMENT",
+    "number": "15317",
+    "code": "D305",
+    "cents": 96031
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Rentals",
+    "fund": "BROWNFIELD REDEVELOPMENT",
+    "number": "15317",
+    "code": "D307",
+    "cents": 2013904
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "BROWNFIELD REDEVELOPMENT",
+    "number": "15317",
+    "code": "D312",
+    "cents": 16859090
+  },
+  {
+    "category": "Other Disbursements",
+    "item": "Transfer Out - Transferred To Another Fund",
+    "fund": "CENTRAL STATE TIF",
+    "number": "15320",
+    "code": "D704",
+    "cents": 14688494
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Professional Services",
+    "fund": "LAND BANK-SEC.231-605",
+    "number": "15325",
+    "code": "D301",
+    "cents": 162500
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Repairs and Maintenance",
+    "fund": "LAND BANK-SEC.231-605",
+    "number": "15325",
+    "code": "D306",
+    "cents": 44783127
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "LAND BANK-SEC.231-605",
+    "number": "15325",
+    "code": "D312",
+    "cents": 36793456
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Land",
+    "fund": "LAND BANK-SEC.231-605",
+    "number": "15325",
+    "code": "D501",
+    "cents": 2999964
+  },
+  {
+    "category": "Personal Services",
+    "item": "Salaries and Wages",
+    "fund": "SOLID WASTE COLLECTION GENERAL",
+    "number": "15351",
+    "code": "D101",
+    "cents": 940057998
+  },
+  {
+    "category": "Personal Services",
+    "item": "Other Personal Services",
+    "fund": "SOLID WASTE COLLECTION GENERAL",
+    "number": "15351",
+    "code": "D106",
+    "cents": 666582
+  },
+  {
+    "category": "Supplies",
+    "item": "Office Supplies",
+    "fund": "SOLID WASTE COLLECTION GENERAL",
+    "number": "15351",
+    "code": "D201",
+    "cents": 347356
+  },
+  {
+    "category": "Supplies",
+    "item": "Operating Supplies",
+    "fund": "SOLID WASTE COLLECTION GENERAL",
+    "number": "15351",
+    "code": "D202",
+    "cents": 7560045
+  },
+  {
+    "category": "Supplies",
+    "item": "Repair and Maintenance Supplies",
+    "fund": "SOLID WASTE COLLECTION GENERAL",
+    "number": "15351",
+    "code": "D203",
+    "cents": 108086
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Professional Services",
+    "fund": "SOLID WASTE COLLECTION GENERAL",
+    "number": "15351",
+    "code": "D301",
+    "cents": 253797637
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Printing and Advertising",
+    "fund": "SOLID WASTE COLLECTION GENERAL",
+    "number": "15351",
+    "code": "D303",
+    "cents": 1332200
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Utility Services",
+    "fund": "SOLID WASTE COLLECTION GENERAL",
+    "number": "15351",
+    "code": "D305",
+    "cents": 49920854
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Repairs and Maintenance",
+    "fund": "SOLID WASTE COLLECTION GENERAL",
+    "number": "15351",
+    "code": "D306",
+    "cents": 1794632
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Rentals",
+    "fund": "SOLID WASTE COLLECTION GENERAL",
+    "number": "15351",
+    "code": "D307",
+    "cents": 32700000
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "SOLID WASTE COLLECTION GENERAL",
+    "number": "15351",
+    "code": "D312",
+    "cents": 3246041906
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Other Capital Outlays",
+    "fund": "SOLID WASTE COLLECTION GENERAL",
+    "number": "15351",
+    "code": "D508",
+    "cents": 302172545
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Professional Services",
+    "fund": "SOLID WASTE DISPOSAL GENERAL",
+    "number": "15401",
+    "code": "D301",
+    "cents": 82011951
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "SOLID WASTE DISPOSAL GENERAL",
+    "number": "15401",
+    "code": "D312",
+    "cents": 830378681
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Other Capital Outlays",
+    "fund": "SOLID WASTE DISPOSAL GENERAL",
+    "number": "15401",
+    "code": "D508",
+    "cents": 19538112
+  },
+  {
+    "category": "Personal Services",
+    "item": "Salaries and Wages",
+    "fund": "FIRE GENERAL",
+    "number": "15551",
+    "code": "D101",
+    "cents": 18965027181
+  },
+  {
+    "category": "Personal Services",
+    "item": "Other Personal Services",
+    "fund": "FIRE GENERAL",
+    "number": "15551",
+    "code": "D106",
+    "cents": 7310100
+  },
+  {
+    "category": "Supplies",
+    "item": "Office Supplies",
+    "fund": "FIRE GENERAL",
+    "number": "15551",
+    "code": "D201",
+    "cents": 5522696
+  },
+  {
+    "category": "Supplies",
+    "item": "Operating Supplies",
+    "fund": "FIRE GENERAL",
+    "number": "15551",
+    "code": "D202",
+    "cents": 254229119
+  },
+  {
+    "category": "Supplies",
+    "item": "Repair and Maintenance Supplies",
+    "fund": "FIRE GENERAL",
+    "number": "15551",
+    "code": "D203",
+    "cents": 18151592
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Professional Services",
+    "fund": "FIRE GENERAL",
+    "number": "15551",
+    "code": "D301",
+    "cents": 215104967
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Communication and Transportation",
+    "fund": "FIRE GENERAL",
+    "number": "15551",
+    "code": "D302",
+    "cents": 11883772
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Printing and Advertising",
+    "fund": "FIRE GENERAL",
+    "number": "15551",
+    "code": "D303",
+    "cents": 4536440
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Insurance",
+    "fund": "FIRE GENERAL",
+    "number": "15551",
+    "code": "D304",
+    "cents": 24904600
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Utility Services",
+    "fund": "FIRE GENERAL",
+    "number": "15551",
+    "code": "D305",
+    "cents": 155379175
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Repairs and Maintenance",
+    "fund": "FIRE GENERAL",
+    "number": "15551",
+    "code": "D306",
+    "cents": 139357485
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Rentals",
+    "fund": "FIRE GENERAL",
+    "number": "15551",
+    "code": "D307",
+    "cents": 18233800
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "FIRE GENERAL",
+    "number": "15551",
+    "code": "D312",
+    "cents": 1322407639
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Improvements Other Than Buildings",
+    "fund": "FIRE GENERAL",
+    "number": "15551",
+    "code": "D504",
+    "cents": 27829107
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Other Capital Outlays",
+    "fund": "FIRE GENERAL",
+    "number": "15551",
+    "code": "D508",
+    "cents": 350736130
+  },
+  {
+    "category": "Personal Services",
+    "item": "Salaries and Wages",
+    "fund": "IMPD GENERAL",
+    "number": "15601",
+    "code": "D101",
+    "cents": 24181420334
+  },
+  {
+    "category": "Personal Services",
+    "item": "Other Personal Services",
+    "fund": "IMPD GENERAL",
+    "number": "15601",
+    "code": "D106",
+    "cents": 9793768
+  },
+  {
+    "category": "Supplies",
+    "item": "Office Supplies",
+    "fund": "IMPD GENERAL",
+    "number": "15601",
+    "code": "D201",
+    "cents": 10047989
+  },
+  {
+    "category": "Supplies",
+    "item": "Operating Supplies",
+    "fund": "IMPD GENERAL",
+    "number": "15601",
+    "code": "D202",
+    "cents": 80456650
+  },
+  {
+    "category": "Supplies",
+    "item": "Repair and Maintenance Supplies",
+    "fund": "IMPD GENERAL",
+    "number": "15601",
+    "code": "D203",
+    "cents": 6748290
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Professional Services",
+    "fund": "IMPD GENERAL",
+    "number": "15601",
+    "code": "D301",
+    "cents": 675087309
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Communication and Transportation",
+    "fund": "IMPD GENERAL",
+    "number": "15601",
+    "code": "D302",
+    "cents": 4762210
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Printing and Advertising",
+    "fund": "IMPD GENERAL",
+    "number": "15601",
+    "code": "D303",
+    "cents": 12255583
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Insurance",
+    "fund": "IMPD GENERAL",
+    "number": "15601",
+    "code": "D304",
+    "cents": 60168000
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Utility Services",
+    "fund": "IMPD GENERAL",
+    "number": "15601",
+    "code": "D305",
+    "cents": 195999714
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Repairs and Maintenance",
+    "fund": "IMPD GENERAL",
+    "number": "15601",
+    "code": "D306",
+    "cents": 258868431
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Rentals",
+    "fund": "IMPD GENERAL",
+    "number": "15601",
+    "code": "D307",
+    "cents": 715005821
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "IMPD GENERAL",
+    "number": "15601",
+    "code": "D312",
+    "cents": 2628994514
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Improvements Other Than Buildings",
+    "fund": "IMPD GENERAL",
+    "number": "15601",
+    "code": "D504",
+    "cents": 516803
+  },
+  {
+    "category": "Other Disbursements",
+    "item": "Transfer Out - Transferred To Another Fund",
+    "fund": "IMPD GENERAL",
+    "number": "15601",
+    "code": "D704",
+    "cents": 169758518
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "LAW ENFORCEMENT CONTINUING ED",
+    "number": "15603",
+    "code": "D312",
+    "cents": 2256
+  },
+  {
+    "category": "Personal Services",
+    "item": "Salaries and Wages",
+    "fund": "GRANTS-IMPD GENERAL",
+    "number": "15604",
+    "code": "D101",
+    "cents": 154570919
+  },
+  {
+    "category": "Supplies",
+    "item": "Office Supplies",
+    "fund": "GRANTS-IMPD GENERAL",
+    "number": "15604",
+    "code": "D201",
+    "cents": 30000
+  },
+  {
+    "category": "Supplies",
+    "item": "Operating Supplies",
+    "fund": "GRANTS-IMPD GENERAL",
+    "number": "15604",
+    "code": "D202",
+    "cents": 1567569
+  },
+  {
+    "category": "Supplies",
+    "item": "Repair and Maintenance Supplies",
+    "fund": "GRANTS-IMPD GENERAL",
+    "number": "15604",
+    "code": "D203",
+    "cents": 712775
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Communication and Transportation",
+    "fund": "GRANTS-IMPD GENERAL",
+    "number": "15604",
+    "code": "D302",
+    "cents": 4105196
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Repairs and Maintenance",
+    "fund": "GRANTS-IMPD GENERAL",
+    "number": "15604",
+    "code": "D306",
+    "cents": 21000
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "GRANTS-IMPD GENERAL",
+    "number": "15604",
+    "code": "D312",
+    "cents": 67933944
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Machinery, Equipment, and Vehicles",
+    "fund": "GRANTS-IMPD GENERAL",
+    "number": "15604",
+    "code": "D505",
+    "cents": 17500000
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Other Capital Outlays",
+    "fund": "GRANTS-IMPD GENERAL",
+    "number": "15604",
+    "code": "D508",
+    "cents": 2050910
+  },
+  {
+    "category": "Other Disbursements",
+    "item": "Transfer Out - Transferred To Another Fund",
+    "fund": "GRANTS-IMPD GENERAL",
+    "number": "15604",
+    "code": "D704",
+    "cents": 4127840
+  },
+  {
+    "category": "Supplies",
+    "item": "Office Supplies",
+    "fund": "LAW ENFORCEMENT EQUIP & TRNG",
+    "number": "15605",
+    "code": "D201",
+    "cents": 56380
+  },
+  {
+    "category": "Supplies",
+    "item": "Operating Supplies",
+    "fund": "LAW ENFORCEMENT EQUIP & TRNG",
+    "number": "15605",
+    "code": "D202",
+    "cents": 1292215
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Professional Services",
+    "fund": "LAW ENFORCEMENT EQUIP & TRNG",
+    "number": "15605",
+    "code": "D301",
+    "cents": 450052
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Repairs and Maintenance",
+    "fund": "LAW ENFORCEMENT EQUIP & TRNG",
+    "number": "15605",
+    "code": "D306",
+    "cents": 18750
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "LAW ENFORCEMENT EQUIP & TRNG",
+    "number": "15605",
+    "code": "D312",
+    "cents": 20000
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Machinery, Equipment, and Vehicles",
+    "fund": "LAW ENFORCEMENT EQUIP & TRNG",
+    "number": "15605",
+    "code": "D505",
+    "cents": 11437010
+  },
+  {
+    "category": "Personal Services",
+    "item": "Salaries and Wages",
+    "fund": "IMPD RECRUIT SUB FUND",
+    "number": "15606",
+    "code": "D101",
+    "cents": 649519036
+  },
+  {
+    "category": "Personal Services",
+    "item": "Other Personal Services",
+    "fund": "IMPD RECRUIT SUB FUND",
+    "number": "15606",
+    "code": "D106",
+    "cents": 2236100
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "IMPD RECRUIT SUB FUND",
+    "number": "15606",
+    "code": "D312",
+    "cents": 22741283
+  },
+  {
+    "category": "Personal Services",
+    "item": "Salaries and Wages",
+    "fund": "STORM WATER MANAGEMENT",
+    "number": "15701",
+    "code": "D101",
+    "cents": 880666045
+  },
+  {
+    "category": "Personal Services",
+    "item": "Other Personal Services",
+    "fund": "STORM WATER MANAGEMENT",
+    "number": "15701",
+    "code": "D106",
+    "cents": 624338
+  },
+  {
+    "category": "Supplies",
+    "item": "Office Supplies",
+    "fund": "STORM WATER MANAGEMENT",
+    "number": "15701",
+    "code": "D201",
+    "cents": 104423
+  },
+  {
+    "category": "Supplies",
+    "item": "Operating Supplies",
+    "fund": "STORM WATER MANAGEMENT",
+    "number": "15701",
+    "code": "D202",
+    "cents": 5391731
+  },
+  {
+    "category": "Supplies",
+    "item": "Repair and Maintenance Supplies",
+    "fund": "STORM WATER MANAGEMENT",
+    "number": "15701",
+    "code": "D203",
+    "cents": 1433963
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Professional Services",
+    "fund": "STORM WATER MANAGEMENT",
+    "number": "15701",
+    "code": "D301",
+    "cents": 867241675
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Communication and Transportation",
+    "fund": "STORM WATER MANAGEMENT",
+    "number": "15701",
+    "code": "D302",
+    "cents": 1688
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Printing and Advertising",
+    "fund": "STORM WATER MANAGEMENT",
+    "number": "15701",
+    "code": "D303",
+    "cents": 135376
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Utility Services",
+    "fund": "STORM WATER MANAGEMENT",
+    "number": "15701",
+    "code": "D305",
+    "cents": 8505255
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Repairs and Maintenance",
+    "fund": "STORM WATER MANAGEMENT",
+    "number": "15701",
+    "code": "D306",
+    "cents": 158750795
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Rentals",
+    "fund": "STORM WATER MANAGEMENT",
+    "number": "15701",
+    "code": "D307",
+    "cents": 15559
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "STORM WATER MANAGEMENT",
+    "number": "15701",
+    "code": "D312",
+    "cents": 395914958
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Improvements Other Than Buildings",
+    "fund": "STORM WATER MANAGEMENT",
+    "number": "15701",
+    "code": "D504",
+    "cents": 4799215
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Machinery, Equipment, and Vehicles",
+    "fund": "STORM WATER MANAGEMENT",
+    "number": "15701",
+    "code": "D505",
+    "cents": 22870000
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Other Capital Outlays",
+    "fund": "STORM WATER MANAGEMENT",
+    "number": "15701",
+    "code": "D508",
+    "cents": 93991497
+  },
+  {
+    "category": "Other Disbursements",
+    "item": "Transfer Out - Transferred To Another Fund",
+    "fund": "STORM WATER MANAGEMENT",
+    "number": "15701",
+    "code": "D704",
+    "cents": 2368746350
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Professional Services",
+    "fund": "STORM WATER CAPITAL",
+    "number": "15702",
+    "code": "D301",
+    "cents": 1278550
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "STORM WATER CAPITAL",
+    "number": "15702",
+    "code": "D312",
+    "cents": 10053749
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Infrastructure",
+    "fund": "STORM WATER CAPITAL",
+    "number": "15702",
+    "code": "D502",
+    "cents": 239310389
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Improvements Other Than Buildings",
+    "fund": "STORM WATER CAPITAL",
+    "number": "15702",
+    "code": "D504",
+    "cents": 143831
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Machinery, Equipment, and Vehicles",
+    "fund": "STORM WATER CAPITAL",
+    "number": "15702",
+    "code": "D505",
+    "cents": 2134152
+  },
+  {
+    "category": "Personal Services",
+    "item": "Salaries and Wages",
+    "fund": "PARKING METER",
+    "number": "25001",
+    "code": "D101",
+    "cents": 98443472
+  },
+  {
+    "category": "Personal Services",
+    "item": "Other Personal Services",
+    "fund": "PARKING METER",
+    "number": "25001",
+    "code": "D106",
+    "cents": 82600
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Professional Services",
+    "fund": "PARKING METER",
+    "number": "25001",
+    "code": "D301",
+    "cents": 6187984
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Communication and Transportation",
+    "fund": "PARKING METER",
+    "number": "25001",
+    "code": "D302",
+    "cents": 83668
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Repairs and Maintenance",
+    "fund": "PARKING METER",
+    "number": "25001",
+    "code": "D306",
+    "cents": 43442400
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "PARKING METER",
+    "number": "25001",
+    "code": "D312",
+    "cents": 116856190
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Infrastructure",
+    "fund": "PARKING METER",
+    "number": "25001",
+    "code": "D502",
+    "cents": 229506561
+  },
+  {
+    "category": "Supplies",
+    "item": "Operating Supplies",
+    "fund": "STATE LAW ENFORCEMENT - IMPD",
+    "number": "25101",
+    "code": "D202",
+    "cents": 121392990
+  },
+  {
+    "category": "Supplies",
+    "item": "Repair and Maintenance Supplies",
+    "fund": "STATE LAW ENFORCEMENT - IMPD",
+    "number": "25101",
+    "code": "D203",
+    "cents": 1123403
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Improvements Other Than Buildings",
+    "fund": "STATE LAW ENFORCEMENT - IMPD",
+    "number": "25101",
+    "code": "D504",
+    "cents": 4482136
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "STATE LAW ENFORCEMENT - MDTF",
+    "number": "25102",
+    "code": "D312",
+    "cents": 4824349
+  },
+  {
+    "category": "Other Disbursements",
+    "item": "Transfer Out - Transferred To Another Fund",
+    "fund": "STATE LAW ENFORCEMENT - MDTF",
+    "number": "25102",
+    "code": "D704",
+    "cents": 17570045
+  },
+  {
+    "category": "Other Disbursements",
+    "item": "Transfer Out - Transferred To Another Fund",
+    "fund": "STATE LAW ENFORCEMENT - MCPO",
+    "number": "25104",
+    "code": "D704",
+    "cents": 96740659
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Professional Services",
+    "fund": "FEDERAL LAW ENFORCEMENT - IMPD",
+    "number": "25201",
+    "code": "D301",
+    "cents": 7668072
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Communication and Transportation",
+    "fund": "FEDERAL LAW ENFORCEMENT - IMPD",
+    "number": "25201",
+    "code": "D302",
+    "cents": 8589496
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Printing and Advertising",
+    "fund": "FEDERAL LAW ENFORCEMENT - IMPD",
+    "number": "25201",
+    "code": "D303",
+    "cents": 3400
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Utility Services",
+    "fund": "FEDERAL LAW ENFORCEMENT - IMPD",
+    "number": "25201",
+    "code": "D305",
+    "cents": 205200
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Repairs and Maintenance",
+    "fund": "FEDERAL LAW ENFORCEMENT - IMPD",
+    "number": "25201",
+    "code": "D306",
+    "cents": 368900
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Rentals",
+    "fund": "FEDERAL LAW ENFORCEMENT - IMPD",
+    "number": "25201",
+    "code": "D307",
+    "cents": 317371
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "FEDERAL LAW ENFORCEMENT - IMPD",
+    "number": "25201",
+    "code": "D312",
+    "cents": 9781586
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Improvements Other Than Buildings",
+    "fund": "FEDERAL LAW ENFORCEMENT - IMPD",
+    "number": "25201",
+    "code": "D504",
+    "cents": 135994
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Other Capital Outlays",
+    "fund": "FEDERAL LAW ENFORCEMENT - IMPD",
+    "number": "25201",
+    "code": "D508",
+    "cents": 37882229
+  },
+  {
+    "category": "Other Disbursements",
+    "item": "Transfer Out - Transferred To Another Fund",
+    "fund": "FEDERAL LAW ENFORCEMENT - MDTF",
+    "number": "25202",
+    "code": "D704",
+    "cents": 10787374
+  },
+  {
+    "category": "Other Disbursements",
+    "item": "Transfer Out - Transferred To Another Fund",
+    "fund": "FEDERAL LAW ENFORCEMENT - MCPO",
+    "number": "25204",
+    "code": "D704",
+    "cents": 1026376
+  },
+  {
+    "category": "Supplies",
+    "item": "Office Supplies",
+    "fund": "FED LAW ENFORCEMENT-IMPD-TREAS",
+    "number": "25210",
+    "code": "D201",
+    "cents": 108500
+  },
+  {
+    "category": "Supplies",
+    "item": "Operating Supplies",
+    "fund": "FED LAW ENFORCEMENT-IMPD-TREAS",
+    "number": "25210",
+    "code": "D202",
+    "cents": 15924319
+  },
+  {
+    "category": "Supplies",
+    "item": "Repair and Maintenance Supplies",
+    "fund": "FED LAW ENFORCEMENT-IMPD-TREAS",
+    "number": "25210",
+    "code": "D203",
+    "cents": 339409
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Professional Services",
+    "fund": "FED LAW ENFORCEMENT-IMPD-TREAS",
+    "number": "25210",
+    "code": "D301",
+    "cents": 5373895
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Communication and Transportation",
+    "fund": "FED LAW ENFORCEMENT-IMPD-TREAS",
+    "number": "25210",
+    "code": "D302",
+    "cents": 407511
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Printing and Advertising",
+    "fund": "FED LAW ENFORCEMENT-IMPD-TREAS",
+    "number": "25210",
+    "code": "D303",
+    "cents": 22625
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Utility Services",
+    "fund": "FED LAW ENFORCEMENT-IMPD-TREAS",
+    "number": "25210",
+    "code": "D305",
+    "cents": 5940
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Repairs and Maintenance",
+    "fund": "FED LAW ENFORCEMENT-IMPD-TREAS",
+    "number": "25210",
+    "code": "D306",
+    "cents": 262726
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Rentals",
+    "fund": "FED LAW ENFORCEMENT-IMPD-TREAS",
+    "number": "25210",
+    "code": "D307",
+    "cents": 70135
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "FED LAW ENFORCEMENT-IMPD-TREAS",
+    "number": "25210",
+    "code": "D312",
+    "cents": 6015797
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Improvements Other Than Buildings",
+    "fund": "FED LAW ENFORCEMENT-IMPD-TREAS",
+    "number": "25210",
+    "code": "D504",
+    "cents": 668473
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Machinery, Equipment, and Vehicles",
+    "fund": "FED LAW ENFORCEMENT-IMPD-TREAS",
+    "number": "25210",
+    "code": "D505",
+    "cents": 10544321
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Other Capital Outlays",
+    "fund": "FED LAW ENFORCEMENT-IMPD-TREAS",
+    "number": "25210",
+    "code": "D508",
+    "cents": 3572369
+  },
+  {
+    "category": "Other Disbursements",
+    "item": "Transfer Out - Transferred To Another Fund",
+    "fund": "FED LAW ENFORCEMENT-MDTF-TREAS",
+    "number": "25211",
+    "code": "D704",
+    "cents": 14095320
+  },
+  {
+    "category": "Other Disbursements",
+    "item": "Transfer Out - Transferred To Another Fund",
+    "fund": "FED LAW ENFORCEMENT-MCPO-TREAS",
+    "number": "25212",
+    "code": "D704",
+    "cents": 14833456
+  },
+  {
+    "category": "Other Disbursements",
+    "item": "Transfer Out - Transferred To Another Fund",
+    "fund": "PUBLIC SAFETY INCOME TAX",
+    "number": "25301",
+    "code": "D704",
+    "cents": 9530633279
+  },
+  {
+    "category": "Personal Services",
+    "item": "Salaries and Wages",
+    "fund": "DEPT OF HUD GRANTS",
+    "number": "25501",
+    "code": "D101",
+    "cents": 12071260
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "DEPT OF HUD GRANTS",
+    "number": "25501",
+    "code": "D312",
+    "cents": 225273300
+  },
+  {
+    "category": "Personal Services",
+    "item": "Salaries and Wages",
+    "fund": "COMM DEVELOPMENT BLOCK GRANT",
+    "number": "25502",
+    "code": "D101",
+    "cents": 92867550
+  },
+  {
+    "category": "Supplies",
+    "item": "Office Supplies",
+    "fund": "COMM DEVELOPMENT BLOCK GRANT",
+    "number": "25502",
+    "code": "D201",
+    "cents": 125269
+  },
+  {
+    "category": "Supplies",
+    "item": "Operating Supplies",
+    "fund": "COMM DEVELOPMENT BLOCK GRANT",
+    "number": "25502",
+    "code": "D202",
+    "cents": 158320
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Professional Services",
+    "fund": "COMM DEVELOPMENT BLOCK GRANT",
+    "number": "25502",
+    "code": "D301",
+    "cents": 6390610
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Communication and Transportation",
+    "fund": "COMM DEVELOPMENT BLOCK GRANT",
+    "number": "25502",
+    "code": "D302",
+    "cents": 1612882
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Printing and Advertising",
+    "fund": "COMM DEVELOPMENT BLOCK GRANT",
+    "number": "25502",
+    "code": "D303",
+    "cents": 1065436
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Insurance",
+    "fund": "COMM DEVELOPMENT BLOCK GRANT",
+    "number": "25502",
+    "code": "D304",
+    "cents": 91821
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Utility Services",
+    "fund": "COMM DEVELOPMENT BLOCK GRANT",
+    "number": "25502",
+    "code": "D305",
+    "cents": 727451
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Rentals",
+    "fund": "COMM DEVELOPMENT BLOCK GRANT",
+    "number": "25502",
+    "code": "D307",
+    "cents": 14609235
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "COMM DEVELOPMENT BLOCK GRANT",
+    "number": "25502",
+    "code": "D312",
+    "cents": 1009346140
+  },
+  {
+    "category": "Other Disbursements",
+    "item": "Transfer Out - Transferred To Another Fund",
+    "fund": "COMM DEVELOPMENT BLOCK GRANT",
+    "number": "25502",
+    "code": "D704",
+    "cents": 50464078
+  },
+  {
+    "category": "Personal Services",
+    "item": "Salaries and Wages",
+    "fund": "HOME",
+    "number": "25503",
+    "code": "D101",
+    "cents": 70538513
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "HOME",
+    "number": "25503",
+    "code": "D312",
+    "cents": 476031850
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "ENVIRONMENTAL PROT AGCY GRANTS",
+    "number": "25504",
+    "code": "D312",
+    "cents": 4428047
+  },
+  {
+    "category": "Personal Services",
+    "item": "Salaries and Wages",
+    "fund": "HUD-MC KINNEY FUND GRANTS",
+    "number": "25505",
+    "code": "D101",
+    "cents": 27197463
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "HUD-MC KINNEY FUND GRANTS",
+    "number": "25505",
+    "code": "D312",
+    "cents": 1147539961
+  },
+  {
+    "category": "Personal Services",
+    "item": "Salaries and Wages",
+    "fund": "OTHER FEDERAL GRANTS - DMD",
+    "number": "25507",
+    "code": "D101",
+    "cents": 3990267
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Professional Services",
+    "fund": "OTHER FEDERAL GRANTS - DMD",
+    "number": "25507",
+    "code": "D301",
+    "cents": 24147969
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Communication and Transportation",
+    "fund": "OTHER FEDERAL GRANTS - DMD",
+    "number": "25507",
+    "code": "D302",
+    "cents": 235202
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Printing and Advertising",
+    "fund": "OTHER FEDERAL GRANTS - DMD",
+    "number": "25507",
+    "code": "D303",
+    "cents": 49600
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "OTHER FEDERAL GRANTS - DMD",
+    "number": "25507",
+    "code": "D312",
+    "cents": 57311069
+  },
+  {
+    "category": "Personal Services",
+    "item": "Salaries and Wages",
+    "fund": "DEPARTMENT OF JUSTICE",
+    "number": "25531",
+    "code": "D101",
+    "cents": 36802644
+  },
+  {
+    "category": "Supplies",
+    "item": "Office Supplies",
+    "fund": "DEPARTMENT OF JUSTICE",
+    "number": "25531",
+    "code": "D201",
+    "cents": 95593
+  },
+  {
+    "category": "Supplies",
+    "item": "Operating Supplies",
+    "fund": "DEPARTMENT OF JUSTICE",
+    "number": "25531",
+    "code": "D202",
+    "cents": 3862043
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Professional Services",
+    "fund": "DEPARTMENT OF JUSTICE",
+    "number": "25531",
+    "code": "D301",
+    "cents": 206561727
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Communication and Transportation",
+    "fund": "DEPARTMENT OF JUSTICE",
+    "number": "25531",
+    "code": "D302",
+    "cents": 15432052
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Repairs and Maintenance",
+    "fund": "DEPARTMENT OF JUSTICE",
+    "number": "25531",
+    "code": "D306",
+    "cents": 63288
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Rentals",
+    "fund": "DEPARTMENT OF JUSTICE",
+    "number": "25531",
+    "code": "D307",
+    "cents": 30374
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "DEPARTMENT OF JUSTICE",
+    "number": "25531",
+    "code": "D312",
+    "cents": 175491890
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Improvements Other Than Buildings",
+    "fund": "DEPARTMENT OF JUSTICE",
+    "number": "25531",
+    "code": "D504",
+    "cents": 25671604
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Other Capital Outlays",
+    "fund": "DEPARTMENT OF JUSTICE",
+    "number": "25531",
+    "code": "D508",
+    "cents": 71091891
+  },
+  {
+    "category": "Other Disbursements",
+    "item": "Transfer Out - Transferred To Another Fund",
+    "fund": "DEPARTMENT OF JUSTICE",
+    "number": "25531",
+    "code": "D704",
+    "cents": 88439098
+  },
+  {
+    "category": "Personal Services",
+    "item": "Salaries and Wages",
+    "fund": "DEPT OF TRANS (DPS ONLY)",
+    "number": "25533",
+    "code": "D101",
+    "cents": 41547069
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "DEPT OF TRANS (DPS ONLY)",
+    "number": "25533",
+    "code": "D312",
+    "cents": 7370101
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Other Capital Outlays",
+    "fund": "DEPT OF TRANS (DPS ONLY)",
+    "number": "25533",
+    "code": "D508",
+    "cents": 934400
+  },
+  {
+    "category": "Other Disbursements",
+    "item": "Transfer Out - Transferred To Another Fund",
+    "fund": "DEPT OF TRANS (DPS ONLY)",
+    "number": "25533",
+    "code": "D704",
+    "cents": 4293891
+  },
+  {
+    "category": "Personal Services",
+    "item": "Salaries and Wages",
+    "fund": "OTHER FEDERAL GRANTS - DPS",
+    "number": "25539",
+    "code": "D101",
+    "cents": 1328462320
+  },
+  {
+    "category": "Supplies",
+    "item": "Office Supplies",
+    "fund": "OTHER FEDERAL GRANTS - DPS",
+    "number": "25539",
+    "code": "D201",
+    "cents": 1080675
+  },
+  {
+    "category": "Supplies",
+    "item": "Operating Supplies",
+    "fund": "OTHER FEDERAL GRANTS - DPS",
+    "number": "25539",
+    "code": "D202",
+    "cents": 19346323
+  },
+  {
+    "category": "Supplies",
+    "item": "Repair and Maintenance Supplies",
+    "fund": "OTHER FEDERAL GRANTS - DPS",
+    "number": "25539",
+    "code": "D203",
+    "cents": 2370134
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Professional Services",
+    "fund": "OTHER FEDERAL GRANTS - DPS",
+    "number": "25539",
+    "code": "D301",
+    "cents": 134943946
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Communication and Transportation",
+    "fund": "OTHER FEDERAL GRANTS - DPS",
+    "number": "25539",
+    "code": "D302",
+    "cents": 27884391
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Printing and Advertising",
+    "fund": "OTHER FEDERAL GRANTS - DPS",
+    "number": "25539",
+    "code": "D303",
+    "cents": 71831
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Insurance",
+    "fund": "OTHER FEDERAL GRANTS - DPS",
+    "number": "25539",
+    "code": "D304",
+    "cents": 574600
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Utility Services",
+    "fund": "OTHER FEDERAL GRANTS - DPS",
+    "number": "25539",
+    "code": "D305",
+    "cents": 4407980
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Repairs and Maintenance",
+    "fund": "OTHER FEDERAL GRANTS - DPS",
+    "number": "25539",
+    "code": "D306",
+    "cents": 7105546
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Rentals",
+    "fund": "OTHER FEDERAL GRANTS - DPS",
+    "number": "25539",
+    "code": "D307",
+    "cents": 17776730
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "OTHER FEDERAL GRANTS - DPS",
+    "number": "25539",
+    "code": "D312",
+    "cents": 255935585
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Improvements Other Than Buildings",
+    "fund": "OTHER FEDERAL GRANTS - DPS",
+    "number": "25539",
+    "code": "D504",
+    "cents": 6269371
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Machinery, Equipment, and Vehicles",
+    "fund": "OTHER FEDERAL GRANTS - DPS",
+    "number": "25539",
+    "code": "D505",
+    "cents": 17728399
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Other Capital Outlays",
+    "fund": "OTHER FEDERAL GRANTS - DPS",
+    "number": "25539",
+    "code": "D508",
+    "cents": 86922438
+  },
+  {
+    "category": "Other Disbursements",
+    "item": "Transfer Out - Transferred To Another Fund",
+    "fund": "OTHER FEDERAL GRANTS - DPS",
+    "number": "25539",
+    "code": "D704",
+    "cents": 55887354
+  },
+  {
+    "category": "Personal Services",
+    "item": "Salaries and Wages",
+    "fund": "OTHER FEDERAL GRANTS - DPR",
+    "number": "25559",
+    "code": "D101",
+    "cents": 21879237
+  },
+  {
+    "category": "Supplies",
+    "item": "Office Supplies",
+    "fund": "OTHER FEDERAL GRANTS - DPR",
+    "number": "25559",
+    "code": "D201",
+    "cents": 255064
+  },
+  {
+    "category": "Supplies",
+    "item": "Operating Supplies",
+    "fund": "OTHER FEDERAL GRANTS - DPR",
+    "number": "25559",
+    "code": "D202",
+    "cents": 4555905
+  },
+  {
+    "category": "Supplies",
+    "item": "Repair and Maintenance Supplies",
+    "fund": "OTHER FEDERAL GRANTS - DPR",
+    "number": "25559",
+    "code": "D203",
+    "cents": 60821
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Professional Services",
+    "fund": "OTHER FEDERAL GRANTS - DPR",
+    "number": "25559",
+    "code": "D301",
+    "cents": 78437963
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Communication and Transportation",
+    "fund": "OTHER FEDERAL GRANTS - DPR",
+    "number": "25559",
+    "code": "D302",
+    "cents": 3772550
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Printing and Advertising",
+    "fund": "OTHER FEDERAL GRANTS - DPR",
+    "number": "25559",
+    "code": "D303",
+    "cents": 15125
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Repairs and Maintenance",
+    "fund": "OTHER FEDERAL GRANTS - DPR",
+    "number": "25559",
+    "code": "D306",
+    "cents": 33500
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "OTHER FEDERAL GRANTS - DPR",
+    "number": "25559",
+    "code": "D312",
+    "cents": 15247506
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Infrastructure",
+    "fund": "OTHER FEDERAL GRANTS - DPR",
+    "number": "25559",
+    "code": "D502",
+    "cents": 75971221
+  },
+  {
+    "category": "Other Disbursements",
+    "item": "Transfer Out - Transferred To Another Fund",
+    "fund": "OTHER FEDERAL GRANTS - DPR",
+    "number": "25559",
+    "code": "D704",
+    "cents": 7074661
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Professional Services",
+    "fund": "DEPT OF TRANSPORTATION - DPW",
+    "number": "25561",
+    "code": "D301",
+    "cents": 8107401
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Infrastructure",
+    "fund": "FED AID HIGHWAY - DPW",
+    "number": "25562",
+    "code": "D502",
+    "cents": 53659718
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Professional Services",
+    "fund": "OTHER FEDERAL GRANTS - DPW",
+    "number": "25569",
+    "code": "D301",
+    "cents": 1775960
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Repairs and Maintenance",
+    "fund": "OTHER FEDERAL GRANTS - DPW",
+    "number": "25569",
+    "code": "D306",
+    "cents": 88950200
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Infrastructure",
+    "fund": "OTHER FEDERAL GRANTS - DPW",
+    "number": "25569",
+    "code": "D502",
+    "cents": 6125292
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Improvements Other Than Buildings",
+    "fund": "OTHER FEDERAL GRANTS - DPW",
+    "number": "25569",
+    "code": "D504",
+    "cents": 150204563
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Infrastructure",
+    "fund": "STATE OF INDIANA GRANTS - DPW",
+    "number": "25704",
+    "code": "D502",
+    "cents": 228017870
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Professional Services",
+    "fund": "OPIOID SETTLEMENT-IC 4-6-15-4",
+    "number": "25707",
+    "code": "D301",
+    "cents": 163079242
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "OPIOID SETTLEMENT-IC 4-6-15-4",
+    "number": "25707",
+    "code": "D312",
+    "cents": 432940661
+  },
+  {
+    "category": "Other Disbursements",
+    "item": "Transfer Out - Transferred To Another Fund",
+    "fund": "OPIOID SETTLEMENT-IC 4-6-15-4",
+    "number": "25707",
+    "code": "D704",
+    "cents": 566559382
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "STATE OF INDIANA GRANTS - IFD",
+    "number": "25708",
+    "code": "D312",
+    "cents": 128886
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Infrastructure",
+    "fund": "STATE OF INDIANA GRANTS - FFE",
+    "number": "25709",
+    "code": "D502",
+    "cents": 745403837
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "DRUG FREE COMMUNITY",
+    "number": "26001",
+    "code": "D312",
+    "cents": 26636839
+  },
+  {
+    "category": "Supplies",
+    "item": "Office Supplies",
+    "fund": "ARPA- Local Fiscal Recovery",
+    "number": "27003",
+    "code": "D201",
+    "cents": 29495
+  },
+  {
+    "category": "Supplies",
+    "item": "Operating Supplies",
+    "fund": "ARPA- Local Fiscal Recovery",
+    "number": "27003",
+    "code": "D202",
+    "cents": 1383529
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Professional Services",
+    "fund": "ARPA- Local Fiscal Recovery",
+    "number": "27003",
+    "code": "D301",
+    "cents": 2580066519
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Repairs and Maintenance",
+    "fund": "ARPA- Local Fiscal Recovery",
+    "number": "27003",
+    "code": "D306",
+    "cents": 6642880
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "ARPA- Local Fiscal Recovery",
+    "number": "27003",
+    "code": "D312",
+    "cents": 1201039158
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Land",
+    "fund": "ARPA- Local Fiscal Recovery",
+    "number": "27003",
+    "code": "D501",
+    "cents": 77094087
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Infrastructure",
+    "fund": "ARPA- Local Fiscal Recovery",
+    "number": "27003",
+    "code": "D502",
+    "cents": 582255999
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Improvements Other Than Buildings",
+    "fund": "ARPA- Local Fiscal Recovery",
+    "number": "27003",
+    "code": "D504",
+    "cents": 565253445
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Other Capital Outlays",
+    "fund": "ARPA- Local Fiscal Recovery",
+    "number": "27003",
+    "code": "D508",
+    "cents": 28800
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "PILOT REFUNDING BONDS OF 2017",
+    "number": "35002",
+    "code": "D312",
+    "cents": 100000
+  },
+  {
+    "category": "Debt service - principal and interest",
+    "item": "Payments on Bonds and Other Debt Principal",
+    "fund": "PILOT REFUNDING BONDS OF 2017",
+    "number": "35002",
+    "code": "D403",
+    "cents": 593000000
+  },
+  {
+    "category": "Debt service - principal and interest",
+    "item": "Payments on Bonds and Other Debt Interest",
+    "fund": "PILOT REFUNDING BONDS OF 2017",
+    "number": "35002",
+    "code": "D404",
+    "cents": 616225000
+  },
+  {
+    "category": "Other Disbursements",
+    "item": "Transfer Out - Transferred To Another Fund",
+    "fund": "PILOT REFUNDING BONDS OF 2017",
+    "number": "35002",
+    "code": "D704",
+    "cents": 535601067
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "2023A - HOTEL SENIOR REVENUE",
+    "number": "35051",
+    "code": "D312",
+    "cents": 93675216
+  },
+  {
+    "category": "Debt service - principal and interest",
+    "item": "Payments on Bonds and Other Debt Interest",
+    "fund": "2023A - HOTEL SENIOR REVENUE",
+    "number": "35051",
+    "code": "D404",
+    "cents": 615934688
+  },
+  {
+    "category": "Other Disbursements",
+    "item": "Transfer Out - Transferred To Another Fund",
+    "fund": "2023A - HOTEL SENIOR REVENUE",
+    "number": "35051",
+    "code": "D704",
+    "cents": 1231869376
+  },
+  {
+    "category": "Debt service - principal and interest",
+    "item": "Payments on Bonds and Other Debt Interest",
+    "fund": "2023B1(MO) - HOTEL REVENUE",
+    "number": "35052",
+    "code": "D404",
+    "cents": 926616250
+  },
+  {
+    "category": "Other Disbursements",
+    "item": "Transfer Out - Transferred To Another Fund",
+    "fund": "2023B1(MO) - HOTEL REVENUE",
+    "number": "35052",
+    "code": "D704",
+    "cents": 926616250
+  },
+  {
+    "category": "Debt service - principal and interest",
+    "item": "Payments on Bonds and Other Debt Interest",
+    "fund": "2023B2 - HOTEL REVENUE",
+    "number": "35053",
+    "code": "D404",
+    "cents": 267375000
+  },
+  {
+    "category": "Other Disbursements",
+    "item": "Transfer Out - Transferred To Another Fund",
+    "fund": "2023B2 - HOTEL REVENUE",
+    "number": "35053",
+    "code": "D704",
+    "cents": 267375000
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "STORMWATER REV REF 2013A (06A)",
+    "number": "35113",
+    "code": "D312",
+    "cents": 901901
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "STORMWATER REV REF 2015A (11)",
+    "number": "35114",
+    "code": "D312",
+    "cents": 1208402
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "2019 STORMWATER BONDS",
+    "number": "35117",
+    "code": "D312",
+    "cents": 5138070
+  },
+  {
+    "category": "Debt service - principal and interest",
+    "item": "Payments on Bonds and Other Debt Principal",
+    "fund": "2019 STORMWATER BONDS",
+    "number": "35117",
+    "code": "D403",
+    "cents": 55000
+  },
+  {
+    "category": "Debt service - principal and interest",
+    "item": "Payments on Bonds and Other Debt Interest",
+    "fund": "2019 STORMWATER BONDS",
+    "number": "35117",
+    "code": "D404",
+    "cents": 236980000
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "2022 STORMWATER BONDS",
+    "number": "35119",
+    "code": "D312",
+    "cents": 4946879
+  },
+  {
+    "category": "Debt service - principal and interest",
+    "item": "Payments on Bonds and Other Debt Interest",
+    "fund": "2022 STORMWATER BONDS",
+    "number": "35119",
+    "code": "D404",
+    "cents": 222880000
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "2024F STORMWATER BONDS",
+    "number": "35120",
+    "code": "D312",
+    "cents": 6461526
+  },
+  {
+    "category": "Debt service - principal and interest",
+    "item": "Payments on Bonds and Other Debt Principal",
+    "fund": "2024F STORMWATER BONDS",
+    "number": "35120",
+    "code": "D403",
+    "cents": 491499969
+  },
+  {
+    "category": "Debt service - principal and interest",
+    "item": "Payments on Bonds and Other Debt Interest",
+    "fund": "2024F STORMWATER BONDS",
+    "number": "35120",
+    "code": "D404",
+    "cents": 307380000
+  },
+  {
+    "category": "Other Disbursements",
+    "item": "Transfer Out - Transferred To Another Fund",
+    "fund": "2024F STORMWATER BONDS",
+    "number": "35120",
+    "code": "D704",
+    "cents": 1243064
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "2017A GO METRO BDS",
+    "number": "35212",
+    "code": "D312",
+    "cents": 1426503
+  },
+  {
+    "category": "Debt service - principal and interest",
+    "item": "Payments on Bonds and Other Debt Principal",
+    "fund": "2017A GO METRO BDS",
+    "number": "35212",
+    "code": "D403",
+    "cents": 169500000
+  },
+  {
+    "category": "Debt service - principal and interest",
+    "item": "Payments on Bonds and Other Debt Interest",
+    "fund": "2017A GO METRO BDS",
+    "number": "35212",
+    "code": "D404",
+    "cents": 67069376
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "2020A - METRO THROUGHFARE",
+    "number": "35213",
+    "code": "D312",
+    "cents": 4982500
+  },
+  {
+    "category": "Debt service - principal and interest",
+    "item": "Payments on Bonds and Other Debt Principal",
+    "fund": "2020A - METRO THROUGHFARE",
+    "number": "35213",
+    "code": "D403",
+    "cents": 163000000
+  },
+  {
+    "category": "Debt service - principal and interest",
+    "item": "Payments on Bonds and Other Debt Interest",
+    "fund": "2020A - METRO THROUGHFARE",
+    "number": "35213",
+    "code": "D404",
+    "cents": 211755000
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "2020B- METRO THRGHFR REFUNDING",
+    "number": "35214",
+    "code": "D312",
+    "cents": 12688000
+  },
+  {
+    "category": "Debt service - principal and interest",
+    "item": "Payments on Bonds and Other Debt Principal",
+    "fund": "2020B- METRO THRGHFR REFUNDING",
+    "number": "35214",
+    "code": "D403",
+    "cents": 449000000
+  },
+  {
+    "category": "Debt service - principal and interest",
+    "item": "Payments on Bonds and Other Debt Interest",
+    "fund": "2020B- METRO THRGHFR REFUNDING",
+    "number": "35214",
+    "code": "D404",
+    "cents": 242093846
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "2024A - METRO THROUGHFARE",
+    "number": "35215",
+    "code": "D312",
+    "cents": 4918000
+  },
+  {
+    "category": "Debt service - principal and interest",
+    "item": "Payments on Bonds and Other Debt Principal",
+    "fund": "2024A - METRO THROUGHFARE",
+    "number": "35215",
+    "code": "D403",
+    "cents": 82000000
+  },
+  {
+    "category": "Debt service - principal and interest",
+    "item": "Payments on Bonds and Other Debt Interest",
+    "fund": "2024A - METRO THROUGHFARE",
+    "number": "35215",
+    "code": "D404",
+    "cents": 243150000
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "2024B - METRO THRGHFR REFUNDIN",
+    "number": "35216",
+    "code": "D312",
+    "cents": 912500
+  },
+  {
+    "category": "Debt service - principal and interest",
+    "item": "Payments on Bonds and Other Debt Principal",
+    "fund": "2024B - METRO THRGHFR REFUNDIN",
+    "number": "35216",
+    "code": "D403",
+    "cents": 345500000
+  },
+  {
+    "category": "Debt service - principal and interest",
+    "item": "Payments on Bonds and Other Debt Interest",
+    "fund": "2024B - METRO THRGHFR REFUNDIN",
+    "number": "35216",
+    "code": "D404",
+    "cents": 41426552
+  },
+  {
+    "category": "Other Disbursements",
+    "item": "Transfer Out - Transferred To Another Fund",
+    "fund": "2024B - METRO THRGHFR REFUNDIN",
+    "number": "35216",
+    "code": "D704",
+    "cents": 3272440
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "2017A GO PARKS BDS",
+    "number": "35308",
+    "code": "D312",
+    "cents": 173558
+  },
+  {
+    "category": "Debt service - principal and interest",
+    "item": "Payments on Bonds and Other Debt Principal",
+    "fund": "2017A GO PARKS BDS",
+    "number": "35308",
+    "code": "D403",
+    "cents": 52500000
+  },
+  {
+    "category": "Debt service - principal and interest",
+    "item": "Payments on Bonds and Other Debt Interest",
+    "fund": "2017A GO PARKS BDS",
+    "number": "35308",
+    "code": "D404",
+    "cents": 9987500
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "2021A PARK DISTRICT GO BONDS",
+    "number": "35309",
+    "code": "D312",
+    "cents": 2017000
+  },
+  {
+    "category": "Debt service - principal and interest",
+    "item": "Payments on Bonds and Other Debt Principal",
+    "fund": "2021A PARK DISTRICT GO BONDS",
+    "number": "35309",
+    "code": "D403",
+    "cents": 33347466
+  },
+  {
+    "category": "Debt service - principal and interest",
+    "item": "Payments on Bonds and Other Debt Interest",
+    "fund": "2021A PARK DISTRICT GO BONDS",
+    "number": "35309",
+    "code": "D404",
+    "cents": 81820034
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "2023 CCF Lease-Douglass Park",
+    "number": "35310",
+    "code": "D312",
+    "cents": 2854017
+  },
+  {
+    "category": "Debt service - principal and interest",
+    "item": "Payments on Bonds and Other Debt Principal",
+    "fund": "2023 CCF Lease-Douglass Park",
+    "number": "35310",
+    "code": "D403",
+    "cents": 24500000
+  },
+  {
+    "category": "Debt service - principal and interest",
+    "item": "Payments on Bonds and Other Debt Interest",
+    "fund": "2023 CCF Lease-Douglass Park",
+    "number": "35310",
+    "code": "D404",
+    "cents": 89622500
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "2017A GO PSC BDS",
+    "number": "35405",
+    "code": "D312",
+    "cents": 555052
+  },
+  {
+    "category": "Debt service - principal and interest",
+    "item": "Payments on Bonds and Other Debt Principal",
+    "fund": "2017A GO PSC BDS",
+    "number": "35405",
+    "code": "D403",
+    "cents": 218500000
+  },
+  {
+    "category": "Debt service - principal and interest",
+    "item": "Payments on Bonds and Other Debt Interest",
+    "fund": "2017A GO PSC BDS",
+    "number": "35405",
+    "code": "D404",
+    "cents": 33212500
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "2020 PSC REFUND",
+    "number": "35408",
+    "code": "D312",
+    "cents": 1686500
+  },
+  {
+    "category": "Debt service - principal and interest",
+    "item": "Payments on Bonds and Other Debt Principal",
+    "fund": "2020 PSC REFUND",
+    "number": "35408",
+    "code": "D403",
+    "cents": 385500000
+  },
+  {
+    "category": "Debt service - principal and interest",
+    "item": "Payments on Bonds and Other Debt Interest",
+    "fund": "2020 PSC REFUND",
+    "number": "35408",
+    "code": "D404",
+    "cents": 28036306
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "2017A GO City BDS",
+    "number": "35507",
+    "code": "D312",
+    "cents": 1169387
+  },
+  {
+    "category": "Debt service - principal and interest",
+    "item": "Payments on Bonds and Other Debt Principal",
+    "fund": "2017A GO City BDS",
+    "number": "35507",
+    "code": "D403",
+    "cents": 130000000
+  },
+  {
+    "category": "Debt service - principal and interest",
+    "item": "Payments on Bonds and Other Debt Interest",
+    "fund": "2017A GO City BDS",
+    "number": "35507",
+    "code": "D404",
+    "cents": 51493126
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "2019A GO FIRE TRAIN FACILITY",
+    "number": "35509",
+    "code": "D312",
+    "cents": 1271020
+  },
+  {
+    "category": "Debt service - principal and interest",
+    "item": "Payments on Bonds and Other Debt Principal",
+    "fund": "2019A GO FIRE TRAIN FACILITY",
+    "number": "35509",
+    "code": "D403",
+    "cents": 106500000
+  },
+  {
+    "category": "Debt service - principal and interest",
+    "item": "Payments on Bonds and Other Debt Interest",
+    "fund": "2019A GO FIRE TRAIN FACILITY",
+    "number": "35509",
+    "code": "D404",
+    "cents": 19024650
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "2021A CIVIL CITY GO BONDS",
+    "number": "35510",
+    "code": "D312",
+    "cents": 2604152
+  },
+  {
+    "category": "Debt service - principal and interest",
+    "item": "Payments on Bonds and Other Debt Interest",
+    "fund": "2021A CIVIL CITY GO BONDS",
+    "number": "35510",
+    "code": "D404",
+    "cents": 57185000
+  },
+  {
+    "category": "Other Disbursements",
+    "item": "Transfer Out - Transferred To Another Fund",
+    "fund": "2021A CIVIL CITY GO BONDS",
+    "number": "35510",
+    "code": "D704",
+    "cents": 256984
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "2022A CIVIL CITY GO BONDS",
+    "number": "35511",
+    "code": "D312",
+    "cents": 1265652
+  },
+  {
+    "category": "Debt service - principal and interest",
+    "item": "Payments on Bonds and Other Debt Interest",
+    "fund": "2022A CIVIL CITY GO BONDS",
+    "number": "35511",
+    "code": "D404",
+    "cents": 62622500
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "2022B CIVIL CITY GO- TAXABLE",
+    "number": "35512",
+    "code": "D312",
+    "cents": 1338505
+  },
+  {
+    "category": "Debt service - principal and interest",
+    "item": "Payments on Bonds and Other Debt Principal",
+    "fund": "2022B CIVIL CITY GO- TAXABLE",
+    "number": "35512",
+    "code": "D403",
+    "cents": 103500000
+  },
+  {
+    "category": "Debt service - principal and interest",
+    "item": "Payments on Bonds and Other Debt Interest",
+    "fund": "2022B CIVIL CITY GO- TAXABLE",
+    "number": "35512",
+    "code": "D404",
+    "cents": 54800487
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "2024 CCF Lease-Animal Care",
+    "number": "35513",
+    "code": "D312",
+    "cents": 2888547
+  },
+  {
+    "category": "Other Disbursements",
+    "item": "Transfer Out - Transferred To Another Fund",
+    "fund": "REDEV 98 SERIES E-88 SERIES B",
+    "number": "35701",
+    "code": "D704",
+    "cents": 400555000
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "REDEV 1992 DEBT SERVICE",
+    "number": "35703",
+    "code": "D312",
+    "cents": 988273600
+  },
+  {
+    "category": "Other Disbursements",
+    "item": "Transfer Out - Transferred To Another Fund",
+    "fund": "REDEV 1992 DEBT SERVICE",
+    "number": "35703",
+    "code": "D704",
+    "cents": 7646315814
+  },
+  {
+    "category": "Other Disbursements",
+    "item": "Transfer Out - Transferred To Another Fund",
+    "fund": "AMER TIF BOND 2000A REF 2007E",
+    "number": "35704",
+    "code": "D704",
+    "cents": 2930215460
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "REDEV 1999 (CCM BAN TAKEOUT)",
+    "number": "35706",
+    "code": "D312",
+    "cents": 12217500
+  },
+  {
+    "category": "Debt service - principal and interest",
+    "item": "Payments on Bonds and Other Debt Principal",
+    "fund": "REDEV 1999 (CCM BAN TAKEOUT)",
+    "number": "35706",
+    "code": "D403",
+    "cents": 618608040
+  },
+  {
+    "category": "Debt service - principal and interest",
+    "item": "Payments on Bonds and Other Debt Interest",
+    "fund": "REDEV 1999 (CCM BAN TAKEOUT)",
+    "number": "35706",
+    "code": "D404",
+    "cents": 2306891960
+  },
+  {
+    "category": "Other Disbursements",
+    "item": "Transfer Out - Transferred To Another Fund",
+    "fund": "REDEV 1999 (CCM BAN TAKEOUT)",
+    "number": "35706",
+    "code": "D704",
+    "cents": 7576971352
+  },
+  {
+    "category": "Other Disbursements",
+    "item": "Transfer Out - Transferred To Another Fund",
+    "fund": "FALL CREEK TAX INCRE BDS 04",
+    "number": "35712",
+    "code": "D704",
+    "cents": 189864249
+  },
+  {
+    "category": "Other Disbursements",
+    "item": "Transfer Out - Transferred To Another Fund",
+    "fund": "BROKENBURR NOTES 2005 C",
+    "number": "35714",
+    "code": "D704",
+    "cents": 12414240
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "2010 A NEARESIDE 10CSERIES BB",
+    "number": "35721",
+    "code": "D312",
+    "cents": 3884340
+  },
+  {
+    "category": "Debt service - principal and interest",
+    "item": "Payments on Bonds and Other Debt Principal",
+    "fund": "2010 A NEARESIDE 10CSERIES BB",
+    "number": "35721",
+    "code": "D403",
+    "cents": 34386272
+  },
+  {
+    "category": "Other Disbursements",
+    "item": "Transfer Out - Transferred To Another Fund",
+    "fund": "2010 A NEARESIDE 10CSERIES BB",
+    "number": "35721",
+    "code": "D704",
+    "cents": 36940000
+  },
+  {
+    "category": "Other Disbursements",
+    "item": "Transfer Out - Transferred To Another Fund",
+    "fund": "2011 HARDING ST BONDS 11C BB",
+    "number": "35724",
+    "code": "D704",
+    "cents": 793095700
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "2011TIF IU HEALTH 11C BB",
+    "number": "35725",
+    "code": "D312",
+    "cents": 1360000
+  },
+  {
+    "category": "Debt service - principal and interest",
+    "item": "Payments on Bonds and Other Debt Principal",
+    "fund": "2011TIF IU HEALTH 11C BB",
+    "number": "35725",
+    "code": "D403",
+    "cents": 87637500
+  },
+  {
+    "category": "Debt service - principal and interest",
+    "item": "Payments on Bonds and Other Debt Interest",
+    "fund": "2011TIF IU HEALTH 11C BB",
+    "number": "35725",
+    "code": "D404",
+    "cents": 63725000
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "Brokenburr Ref BDS 2015 (2010)",
+    "number": "35726",
+    "code": "D312",
+    "cents": 115140
+  },
+  {
+    "category": "Debt service - principal and interest",
+    "item": "Payments on Bonds and Other Debt Principal",
+    "fund": "Brokenburr Ref BDS 2015 (2010)",
+    "number": "35726",
+    "code": "D403",
+    "cents": 10776078
+  },
+  {
+    "category": "Debt service - principal and interest",
+    "item": "Payments on Bonds and Other Debt Interest",
+    "fund": "Brokenburr Ref BDS 2015 (2010)",
+    "number": "35726",
+    "code": "D404",
+    "cents": 1930951
+  },
+  {
+    "category": "Other Disbursements",
+    "item": "Transfer Out - Transferred To Another Fund",
+    "fund": "Brokenburr Ref BDS 2015 (2010)",
+    "number": "35726",
+    "code": "D704",
+    "cents": 261569
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "2014A Redev TIF Refunding",
+    "number": "35729",
+    "code": "D312",
+    "cents": 1900620
+  },
+  {
+    "category": "Debt service - principal and interest",
+    "item": "Payments on Bonds and Other Debt Principal",
+    "fund": "2014A Redev TIF Refunding",
+    "number": "35729",
+    "code": "D403",
+    "cents": 95880000
+  },
+  {
+    "category": "Debt service - principal and interest",
+    "item": "Payments on Bonds and Other Debt Interest",
+    "fund": "2014A Redev TIF Refunding",
+    "number": "35729",
+    "code": "D404",
+    "cents": 9806250
+  },
+  {
+    "category": "Other Disbursements",
+    "item": "Transfer Out - Transferred To Another Fund",
+    "fund": "2014A Redev TIF Refunding",
+    "number": "35729",
+    "code": "D704",
+    "cents": 3445191
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "2016A Refunding 08 Marriott",
+    "number": "35730",
+    "code": "D312",
+    "cents": 4318500
+  },
+  {
+    "category": "Debt service - principal and interest",
+    "item": "Payments on Bonds and Other Debt Principal",
+    "fund": "2016A Refunding 08 Marriott",
+    "number": "35730",
+    "code": "D403",
+    "cents": 241900000
+  },
+  {
+    "category": "Debt service - principal and interest",
+    "item": "Payments on Bonds and Other Debt Interest",
+    "fund": "2016A Refunding 08 Marriott",
+    "number": "35730",
+    "code": "D404",
+    "cents": 158655000
+  },
+  {
+    "category": "Debt service - principal and interest",
+    "item": "Payments on Bonds and Other Debt Principal",
+    "fund": "2018 Redev Ref (MarketSqGarag)",
+    "number": "35731",
+    "code": "D403",
+    "cents": 75500000
+  },
+  {
+    "category": "Debt service - principal and interest",
+    "item": "Payments on Bonds and Other Debt Interest",
+    "fund": "2018 Redev Ref (MarketSqGarag)",
+    "number": "35731",
+    "code": "D404",
+    "cents": 31583169
+  },
+  {
+    "category": "Other Disbursements",
+    "item": "Transfer Out - Transferred To Another Fund",
+    "fund": "96th STREET/CASTLETON TIF",
+    "number": "35732",
+    "code": "D704",
+    "cents": 578526900
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "2020B TIF REDEV (Infosys)",
+    "number": "35733",
+    "code": "D312",
+    "cents": 27352405
+  },
+  {
+    "category": "Debt service - principal and interest",
+    "item": "Payments on Bonds and Other Debt Principal",
+    "fund": "2020B TIF REDEV (Infosys)",
+    "number": "35733",
+    "code": "D403",
+    "cents": 490000000
+  },
+  {
+    "category": "Debt service - principal and interest",
+    "item": "Payments on Bonds and Other Debt Interest",
+    "fund": "2020B TIF REDEV (Infosys)",
+    "number": "35733",
+    "code": "D404",
+    "cents": 2278500
+  },
+  {
+    "category": "Other Disbursements",
+    "item": "Transfer Out - Transferred To Another Fund",
+    "fund": "2020C TIF (InfosysGarg_Taxble)",
+    "number": "35734",
+    "code": "D704",
+    "cents": 3995822
+  },
+  {
+    "category": "Other Disbursements",
+    "item": "Transfer Out - Transferred To Another Fund",
+    "fund": "WHITE RIVER-INDPLS NORTH FCID",
+    "number": "35735",
+    "code": "D704",
+    "cents": 138480000
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "2022A/B REDEV REFUND (2013)",
+    "number": "35740",
+    "code": "D312",
+    "cents": 150000
+  },
+  {
+    "category": "Debt service - principal and interest",
+    "item": "Payments on Bonds and Other Debt Principal",
+    "fund": "2022A/B REDEV REFUND (2013)",
+    "number": "35740",
+    "code": "D403",
+    "cents": 7114800
+  },
+  {
+    "category": "Debt service - principal and interest",
+    "item": "Payments on Bonds and Other Debt Interest",
+    "fund": "2022A/B REDEV REFUND (2013)",
+    "number": "35740",
+    "code": "D404",
+    "cents": 85230800
+  },
+  {
+    "category": "Other Disbursements",
+    "item": "Transfer Out - Transferred To Another Fund",
+    "fund": "STATE DITCH-MARS HILL FCID",
+    "number": "35741",
+    "code": "D704",
+    "cents": 86520000
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "2023A Convention Center Exp",
+    "number": "35742",
+    "code": "D312",
+    "cents": 40407680
+  },
+  {
+    "category": "Debt service - principal and interest",
+    "item": "Payments on Bonds and Other Debt Interest",
+    "fund": "2023A Convention Center Exp",
+    "number": "35742",
+    "code": "D404",
+    "cents": 930000000
+  },
+  {
+    "category": "Other Disbursements",
+    "item": "Transfer Out - Transferred To Another Fund",
+    "fund": "2023A Convention Center Exp",
+    "number": "35742",
+    "code": "D704",
+    "cents": 20657
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "2023B Broad Ripple FC",
+    "number": "35743",
+    "code": "D312",
+    "cents": 2850266
+  },
+  {
+    "category": "Debt service - principal and interest",
+    "item": "Payments on Bonds and Other Debt Interest",
+    "fund": "2023B Broad Ripple FC",
+    "number": "35743",
+    "code": "D404",
+    "cents": 108801000
+  },
+  {
+    "category": "Other Disbursements",
+    "item": "Transfer Out - Transferred To Another Fund",
+    "fund": "2023B Broad Ripple FC",
+    "number": "35743",
+    "code": "D704",
+    "cents": 2871617
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "2024D Redev Dist Infrastructur",
+    "number": "35745",
+    "code": "D312",
+    "cents": 4112186
+  },
+  {
+    "category": "Debt service - principal and interest",
+    "item": "Payments on Bonds and Other Debt Principal",
+    "fund": "2024D Redev Dist Infrastructur",
+    "number": "35745",
+    "code": "D403",
+    "cents": 299985764
+  },
+  {
+    "category": "Debt service - principal and interest",
+    "item": "Payments on Bonds and Other Debt Interest",
+    "fund": "2024D Redev Dist Infrastructur",
+    "number": "35745",
+    "code": "D404",
+    "cents": 218150000
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "2024E Redev Dist Refund (2014)",
+    "number": "35746",
+    "code": "D312",
+    "cents": 7729000
+  },
+  {
+    "category": "Debt service - principal and interest",
+    "item": "Payments on Bonds and Other Debt Principal",
+    "fund": "2024E Redev Dist Refund (2014)",
+    "number": "35746",
+    "code": "D403",
+    "cents": 105700208
+  },
+  {
+    "category": "Debt service - principal and interest",
+    "item": "Payments on Bonds and Other Debt Interest",
+    "fund": "2024E Redev Dist Refund (2014)",
+    "number": "35746",
+    "code": "D404",
+    "cents": 143850000
+  },
+  {
+    "category": "Other Disbursements",
+    "item": "Transfer Out - Transferred To Another Fund",
+    "fund": "2024E Redev Dist Refund (2014)",
+    "number": "35746",
+    "code": "D704",
+    "cents": 518135764
+  },
+  {
+    "category": "Other Disbursements",
+    "item": "Transfer Out - Transferred To Another Fund",
+    "fund": "South Meridian Allocation Area",
+    "number": "35748",
+    "code": "D704",
+    "cents": 13929153
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "INDYROADS REV BDS 2015A (BB A)",
+    "number": "35813",
+    "code": "D312",
+    "cents": 389220
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "INDYROADS REV BDS 2015B (BB E)",
+    "number": "35814",
+    "code": "D312",
+    "cents": 324111
+  },
+  {
+    "category": "Debt service - principal and interest",
+    "item": "Payments on Bonds and Other Debt Interest",
+    "fund": "108 Loan TWG",
+    "number": "35817",
+    "code": "D404",
+    "cents": 21552592
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "108 Loan Monon 16",
+    "number": "35818",
+    "code": "D312",
+    "cents": 619195
+  },
+  {
+    "category": "Debt service - principal and interest",
+    "item": "Payments on Bonds and Other Debt Principal",
+    "fund": "108 Loan Monon 16",
+    "number": "35818",
+    "code": "D403",
+    "cents": 27300000
+  },
+  {
+    "category": "Debt service - principal and interest",
+    "item": "Payments on Bonds and Other Debt Interest",
+    "fund": "108 Loan Monon 16",
+    "number": "35818",
+    "code": "D404",
+    "cents": 3986620
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "108 Central State",
+    "number": "35819",
+    "code": "D312",
+    "cents": 1387693
+  },
+  {
+    "category": "Debt service - principal and interest",
+    "item": "Payments on Bonds and Other Debt Principal",
+    "fund": "108 Central State",
+    "number": "35819",
+    "code": "D403",
+    "cents": 50000000
+  },
+  {
+    "category": "Debt service - principal and interest",
+    "item": "Payments on Bonds and Other Debt Interest",
+    "fund": "108 Central State",
+    "number": "35819",
+    "code": "D404",
+    "cents": 13764879
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "IndyRoads Rev Bds 2018A",
+    "number": "35820",
+    "code": "D312",
+    "cents": 32703
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "INDYROADS REV BOND 2019",
+    "number": "35821",
+    "code": "D312",
+    "cents": 232271
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "108 Loan South Meridian",
+    "number": "35822",
+    "code": "D312",
+    "cents": 349119
+  },
+  {
+    "category": "Debt service - principal and interest",
+    "item": "Payments on Bonds and Other Debt Interest",
+    "fund": "108 Loan South Meridian",
+    "number": "35822",
+    "code": "D404",
+    "cents": 23131801
+  },
+  {
+    "category": "Debt service - principal and interest",
+    "item": "Payments on Bonds and Other Debt Principal",
+    "fund": "2022-CJC GARAGES BOT (BMO)",
+    "number": "35823",
+    "code": "D403",
+    "cents": 144300000
+  },
+  {
+    "category": "Debt service - principal and interest",
+    "item": "Payments on Bonds and Other Debt Interest",
+    "fund": "2022-CJC GARAGES BOT (BMO)",
+    "number": "35823",
+    "code": "D404",
+    "cents": 73279148
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "2024-Facility Revenue Bonds DS",
+    "number": "35824",
+    "code": "D312",
+    "cents": 2386500
+  },
+  {
+    "category": "Debt service - principal and interest",
+    "item": "Payments on Bonds and Other Debt Principal",
+    "fund": "2024-Facility Revenue Bonds DS",
+    "number": "35824",
+    "code": "D403",
+    "cents": 42999985
+  },
+  {
+    "category": "Debt service - principal and interest",
+    "item": "Payments on Bonds and Other Debt Interest",
+    "fund": "2024-Facility Revenue Bonds DS",
+    "number": "35824",
+    "code": "D404",
+    "cents": 105330015
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "ECONOMIC DEV 2007G GLENDALE",
+    "number": "35903",
+    "code": "D312",
+    "cents": 294500
+  },
+  {
+    "category": "Debt service - principal and interest",
+    "item": "Payments on Bonds and Other Debt Principal",
+    "fund": "ECONOMIC DEV 2007G GLENDALE",
+    "number": "35903",
+    "code": "D403",
+    "cents": 44850675
+  },
+  {
+    "category": "Debt service - principal and interest",
+    "item": "Payments on Bonds and Other Debt Interest",
+    "fund": "ECONOMIC DEV 2007G GLENDALE",
+    "number": "35903",
+    "code": "D404",
+    "cents": 5092200
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "ECONOMIC DEV 2010D DOWAGRO",
+    "number": "35904",
+    "code": "D312",
+    "cents": 8822791
+  },
+  {
+    "category": "Debt service - principal and interest",
+    "item": "Payments on Bonds and Other Debt Principal",
+    "fund": "ECONOMIC DEV 2010D DOWAGRO",
+    "number": "35904",
+    "code": "D403",
+    "cents": 212800313
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "ECONOMIC DEV 2010D AIT",
+    "number": "35905",
+    "code": "D312",
+    "cents": 623500
+  },
+  {
+    "category": "Debt service - principal and interest",
+    "item": "Payments on Bonds and Other Debt Principal",
+    "fund": "ECONOMIC DEV 2010D AIT",
+    "number": "35905",
+    "code": "D403",
+    "cents": 23517500
+  },
+  {
+    "category": "Debt service - principal and interest",
+    "item": "Payments on Bonds and Other Debt Interest",
+    "fund": "ECONOMIC DEV 2010D AIT",
+    "number": "35905",
+    "code": "D404",
+    "cents": 14842750
+  },
+  {
+    "category": "Other Disbursements",
+    "item": "Transfer Out - Transferred To Another Fund",
+    "fund": "ECONOMIC DEV 2010D AIT",
+    "number": "35905",
+    "code": "D704",
+    "cents": 705711013
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "ECONOMIC DEV 2011A NOS",
+    "number": "35906",
+    "code": "D312",
+    "cents": 985290
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "2012I TxblSpecProg Ref BDS CB",
+    "number": "35908",
+    "code": "D312",
+    "cents": 11346
+  },
+  {
+    "category": "Debt service - principal and interest",
+    "item": "Payments on Bonds and Other Debt Principal",
+    "fund": "2012I TxblSpecProg Ref BDS CB",
+    "number": "35908",
+    "code": "D403",
+    "cents": 47000000
+  },
+  {
+    "category": "Debt service - principal and interest",
+    "item": "Payments on Bonds and Other Debt Interest",
+    "fund": "2012I TxblSpecProg Ref BDS CB",
+    "number": "35908",
+    "code": "D404",
+    "cents": 9761000
+  },
+  {
+    "category": "Other Disbursements",
+    "item": "Transfer Out - Transferred To Another Fund",
+    "fund": "2012I TxblSpecProg Ref BDS CB",
+    "number": "35908",
+    "code": "D704",
+    "cents": 2897
+  },
+  {
+    "category": "Debt service - principal and interest",
+    "item": "Payments on Bonds and Other Debt Principal",
+    "fund": "2012J SpecProg Ref BDS CircBlk",
+    "number": "35909",
+    "code": "D403",
+    "cents": 35000000
+  },
+  {
+    "category": "Debt service - principal and interest",
+    "item": "Payments on Bonds and Other Debt Interest",
+    "fund": "2012J SpecProg Ref BDS CircBlk",
+    "number": "35909",
+    "code": "D404",
+    "cents": 66275000
+  },
+  {
+    "category": "Other Disbursements",
+    "item": "Transfer Out - Transferred To Another Fund",
+    "fund": "2012J SpecProg Ref BDS CircBlk",
+    "number": "35909",
+    "code": "D704",
+    "cents": 101280122
+  },
+  {
+    "category": "Other Disbursements",
+    "item": "Transfer Out - Transferred To Another Fund",
+    "fund": "2014A Econ TIF (Mass Ave Proj)",
+    "number": "35911",
+    "code": "D704",
+    "cents": 216376
+  },
+  {
+    "category": "Other Disbursements",
+    "item": "Transfer Out - Transferred To Another Fund",
+    "fund": "2014B Econ TIF (Mass Ave Proj)",
+    "number": "35912",
+    "code": "D704",
+    "cents": 21213
+  },
+  {
+    "category": "Other Disbursements",
+    "item": "Transfer Out - Transferred To Another Fund",
+    "fund": "2014C Econ TIF (MSA Proj)",
+    "number": "35913",
+    "code": "D704",
+    "cents": 156978
+  },
+  {
+    "category": "Other Disbursements",
+    "item": "Transfer Out - Transferred To Another Fund",
+    "fund": "2014D Econ TIF (Pulliam/Milik)",
+    "number": "35914",
+    "code": "D704",
+    "cents": 25456
+  },
+  {
+    "category": "Other Disbursements",
+    "item": "Transfer Out - Transferred To Another Fund",
+    "fund": "2014E Econ TIF (Pulliam Proj)",
+    "number": "35915",
+    "code": "D704",
+    "cents": 4243
+  },
+  {
+    "category": "Other Disbursements",
+    "item": "Transfer Out - Transferred To Another Fund",
+    "fund": "2015A Econ TIF (Midtown)",
+    "number": "35916",
+    "code": "D704",
+    "cents": 61575153
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "Circle Area Comm Dev (CAC)",
+    "number": "35921",
+    "code": "D312",
+    "cents": 4847749
+  },
+  {
+    "category": "Debt service - principal and interest",
+    "item": "Payments on Bonds and Other Debt Principal",
+    "fund": "Circle Area Comm Dev (CAC)",
+    "number": "35921",
+    "code": "D403",
+    "cents": 81632671
+  },
+  {
+    "category": "Debt service - principal and interest",
+    "item": "Payments on Bonds and Other Debt Interest",
+    "fund": "Circle Area Comm Dev (CAC)",
+    "number": "35921",
+    "code": "D404",
+    "cents": 71416314
+  },
+  {
+    "category": "Debt service - principal and interest",
+    "item": "Payments on Bonds and Other Debt Principal",
+    "fund": "2017-DBB BETHEL ECON TIF BONDS",
+    "number": "35923",
+    "code": "D403",
+    "cents": 25173750
+  },
+  {
+    "category": "Debt service - principal and interest",
+    "item": "Payments on Bonds and Other Debt Interest",
+    "fund": "2017-DBB BETHEL ECON TIF BONDS",
+    "number": "35923",
+    "code": "D404",
+    "cents": 38087500
+  },
+  {
+    "category": "Other Disbursements",
+    "item": "Transfer Out - Transferred To Another Fund",
+    "fund": "2017-DBB BETHEL ECON TIF BONDS",
+    "number": "35923",
+    "code": "D704",
+    "cents": 9208847
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "2018-DBB DUKE HDQT",
+    "number": "35924",
+    "code": "D312",
+    "cents": 150000
+  },
+  {
+    "category": "Debt service - principal and interest",
+    "item": "Payments on Bonds and Other Debt Principal",
+    "fund": "2018-DBB DUKE HDQT",
+    "number": "35924",
+    "code": "D403",
+    "cents": 7500000
+  },
+  {
+    "category": "Debt service - principal and interest",
+    "item": "Payments on Bonds and Other Debt Interest",
+    "fund": "2018-DBB DUKE HDQT",
+    "number": "35924",
+    "code": "D404",
+    "cents": 10782000
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "2018-DBB RIVERHOUSE",
+    "number": "35925",
+    "code": "D312",
+    "cents": 5489115
+  },
+  {
+    "category": "Debt service - principal and interest",
+    "item": "Payments on Bonds and Other Debt Principal",
+    "fund": "2018-DBB RIVERHOUSE",
+    "number": "35925",
+    "code": "D403",
+    "cents": 9031500
+  },
+  {
+    "category": "Debt service - principal and interest",
+    "item": "Payments on Bonds and Other Debt Interest",
+    "fund": "2018-DBB RIVERHOUSE",
+    "number": "35925",
+    "code": "D404",
+    "cents": 11345541
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "2018-DBB RIVERVIEW GOODWILL",
+    "number": "35926",
+    "code": "D312",
+    "cents": 150000
+  },
+  {
+    "category": "Debt service - principal and interest",
+    "item": "Payments on Bonds and Other Debt Principal",
+    "fund": "2018-DBB RIVERVIEW GOODWILL",
+    "number": "35926",
+    "code": "D403",
+    "cents": 3687500
+  },
+  {
+    "category": "Debt service - principal and interest",
+    "item": "Payments on Bonds and Other Debt Interest",
+    "fund": "2018-DBB RIVERVIEW GOODWILL",
+    "number": "35926",
+    "code": "D404",
+    "cents": 27975000
+  },
+  {
+    "category": "Debt service - principal and interest",
+    "item": "Payments on Bonds and Other Debt Principal",
+    "fund": "2018-DBB ARDMORE",
+    "number": "35928",
+    "code": "D403",
+    "cents": 14500000
+  },
+  {
+    "category": "Debt service - principal and interest",
+    "item": "Payments on Bonds and Other Debt Interest",
+    "fund": "2018-DBB ARDMORE",
+    "number": "35928",
+    "code": "D404",
+    "cents": 34362500
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "2018-DBB FORD TWG",
+    "number": "35929",
+    "code": "D312",
+    "cents": 150000
+  },
+  {
+    "category": "Debt service - principal and interest",
+    "item": "Payments on Bonds and Other Debt Principal",
+    "fund": "2018-DBB FORD TWG",
+    "number": "35929",
+    "code": "D403",
+    "cents": 11000000
+  },
+  {
+    "category": "Debt service - principal and interest",
+    "item": "Payments on Bonds and Other Debt Interest",
+    "fund": "2018-DBB FORD TWG",
+    "number": "35929",
+    "code": "D404",
+    "cents": 14727518
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "2018-DBB ILMAR/KG 220",
+    "number": "35930",
+    "code": "D312",
+    "cents": 6000644
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "2019 TAXABLE ECONOMIC DEV NOTE",
+    "number": "35931",
+    "code": "D312",
+    "cents": 10725001
+  },
+  {
+    "category": "Debt service - principal and interest",
+    "item": "Payments on Bonds and Other Debt Principal",
+    "fund": "2019 TAXABLE ECONOMIC DEV NOTE",
+    "number": "35931",
+    "code": "D403",
+    "cents": 339330668
+  },
+  {
+    "category": "Debt service - principal and interest",
+    "item": "Payments on Bonds and Other Debt Interest",
+    "fund": "2019 TAXABLE ECONOMIC DEV NOTE",
+    "number": "35931",
+    "code": "D404",
+    "cents": 5636194
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "ECONDEV 2019A (16Tech)",
+    "number": "35932",
+    "code": "D312",
+    "cents": 2645500
+  },
+  {
+    "category": "Debt service - principal and interest",
+    "item": "Payments on Bonds and Other Debt Principal",
+    "fund": "ECONDEV 2019A (16Tech)",
+    "number": "35932",
+    "code": "D403",
+    "cents": 117362500
+  },
+  {
+    "category": "Debt service - principal and interest",
+    "item": "Payments on Bonds and Other Debt Interest",
+    "fund": "ECONDEV 2019A (16Tech)",
+    "number": "35932",
+    "code": "D404",
+    "cents": 102410000
+  },
+  {
+    "category": "Other Disbursements",
+    "item": "Transfer Out - Transferred To Another Fund",
+    "fund": "ECONDEV 2019A (16Tech)",
+    "number": "35932",
+    "code": "D704",
+    "cents": 42371670
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "2019-DBB CarterJackson",
+    "number": "35934",
+    "code": "D312",
+    "cents": 170000
+  },
+  {
+    "category": "Debt service - principal and interest",
+    "item": "Payments on Bonds and Other Debt Principal",
+    "fund": "2019-DBB CarterJackson",
+    "number": "35934",
+    "code": "D403",
+    "cents": 10048198
+  },
+  {
+    "category": "Debt service - principal and interest",
+    "item": "Payments on Bonds and Other Debt Interest",
+    "fund": "2019-DBB CarterJackson",
+    "number": "35934",
+    "code": "D404",
+    "cents": 14116500
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "2020-DBB Block 20",
+    "number": "35935",
+    "code": "D312",
+    "cents": 150000
+  },
+  {
+    "category": "Debt service - principal and interest",
+    "item": "Payments on Bonds and Other Debt Principal",
+    "fund": "2020-DBB Block 20",
+    "number": "35935",
+    "code": "D403",
+    "cents": 9122500
+  },
+  {
+    "category": "Debt service - principal and interest",
+    "item": "Payments on Bonds and Other Debt Interest",
+    "fund": "2020-DBB Block 20",
+    "number": "35935",
+    "code": "D404",
+    "cents": 21587500
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "2020-DBB 421N Penn",
+    "number": "35936",
+    "code": "D312",
+    "cents": 165000
+  },
+  {
+    "category": "Debt service - principal and interest",
+    "item": "Payments on Bonds and Other Debt Interest",
+    "fund": "2020-DBB 421N Penn",
+    "number": "35936",
+    "code": "D404",
+    "cents": 51877388
+  },
+  {
+    "category": "Other Disbursements",
+    "item": "Transfer Out - Transferred To Another Fund",
+    "fund": "ECONDEV REF 2021A/B (CITYWAY)",
+    "number": "35938",
+    "code": "D704",
+    "cents": 7935903
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "2021-DBB MIDTOWN",
+    "number": "35939",
+    "code": "D312",
+    "cents": 1383761
+  },
+  {
+    "category": "Debt service - principal and interest",
+    "item": "Payments on Bonds and Other Debt Principal",
+    "fund": "2021-DBB MIDTOWN",
+    "number": "35939",
+    "code": "D403",
+    "cents": 13300000
+  },
+  {
+    "category": "Debt service - principal and interest",
+    "item": "Payments on Bonds and Other Debt Interest",
+    "fund": "2021-DBB MIDTOWN",
+    "number": "35939",
+    "code": "D404",
+    "cents": 11047070
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "2021-DBB RISE ON MERIDIAN",
+    "number": "35940",
+    "code": "D312",
+    "cents": 250000
+  },
+  {
+    "category": "Debt service - principal and interest",
+    "item": "Payments on Bonds and Other Debt Interest",
+    "fund": "2021-DBB RISE ON MERIDIAN",
+    "number": "35940",
+    "code": "D404",
+    "cents": 69280000
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "2021-DBB ELEVATOR HILL",
+    "number": "35942",
+    "code": "D312",
+    "cents": 165000
+  },
+  {
+    "category": "Debt service - principal and interest",
+    "item": "Payments on Bonds and Other Debt Interest",
+    "fund": "2021-DBB ELEVATOR HILL",
+    "number": "35942",
+    "code": "D404",
+    "cents": 16470443
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "2022A DBB INDYPENN BOND",
+    "number": "35943",
+    "code": "D312",
+    "cents": 1925500
+  },
+  {
+    "category": "Debt service - principal and interest",
+    "item": "Payments on Bonds and Other Debt Principal",
+    "fund": "2022A DBB INDYPENN BOND",
+    "number": "35943",
+    "code": "D403",
+    "cents": 76877800
+  },
+  {
+    "category": "Debt service - principal and interest",
+    "item": "Payments on Bonds and Other Debt Interest",
+    "fund": "2022A DBB INDYPENN BOND",
+    "number": "35943",
+    "code": "D404",
+    "cents": 36948450
+  },
+  {
+    "category": "Other Disbursements",
+    "item": "Transfer Out - Transferred To Another Fund",
+    "fund": "2022A DBB INDYPENN BOND",
+    "number": "35943",
+    "code": "D704",
+    "cents": 11662175
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "2022 MIDTOWN NOTE",
+    "number": "35944",
+    "code": "D312",
+    "cents": 3119008
+  },
+  {
+    "category": "Debt service - principal and interest",
+    "item": "Payments on Bonds and Other Debt Principal",
+    "fund": "2022 MIDTOWN NOTE",
+    "number": "35944",
+    "code": "D403",
+    "cents": 59757820
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "2022B ELANCO PROJECT",
+    "number": "35945",
+    "code": "D312",
+    "cents": 11377500
+  },
+  {
+    "category": "Debt service - principal and interest",
+    "item": "Payments on Bonds and Other Debt Interest",
+    "fund": "2022B ELANCO PROJECT",
+    "number": "35945",
+    "code": "D404",
+    "cents": 503015000
+  },
+  {
+    "category": "Other Disbursements",
+    "item": "Transfer Out - Transferred To Another Fund",
+    "fund": "2022B ELANCO PROJECT",
+    "number": "35945",
+    "code": "D704",
+    "cents": 294401396
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "2022D ECONDEV (16TECH)",
+    "number": "35946",
+    "code": "D312",
+    "cents": 1953000
+  },
+  {
+    "category": "Debt service - principal and interest",
+    "item": "Payments on Bonds and Other Debt Interest",
+    "fund": "2022D ECONDEV (16TECH)",
+    "number": "35946",
+    "code": "D404",
+    "cents": 73628100
+  },
+  {
+    "category": "Debt service - principal and interest",
+    "item": "Payments on Bonds and Other Debt Interest",
+    "fund": "2022-DBB STUTZ",
+    "number": "35947",
+    "code": "D404",
+    "cents": 40661688
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "2022E/F ECONDEV REFFUND (2013)",
+    "number": "35948",
+    "code": "D312",
+    "cents": 4482500
+  },
+  {
+    "category": "Debt service - principal and interest",
+    "item": "Payments on Bonds and Other Debt Principal",
+    "fund": "2022E/F ECONDEV REFFUND (2013)",
+    "number": "35948",
+    "code": "D403",
+    "cents": 4065600
+  },
+  {
+    "category": "Debt service - principal and interest",
+    "item": "Payments on Bonds and Other Debt Interest",
+    "fund": "2022E/F ECONDEV REFFUND (2013)",
+    "number": "35948",
+    "code": "D404",
+    "cents": 53234400
+  },
+  {
+    "category": "Debt service - principal and interest",
+    "item": "Payments on Bonds and Other Debt Interest",
+    "fund": "2023-DBB GUILFORD MIDTOWN",
+    "number": "35949",
+    "code": "D404",
+    "cents": 60077925
+  },
+  {
+    "category": "Debt service - principal and interest",
+    "item": "Payments on Bonds and Other Debt Interest",
+    "fund": "2023-DBB SHORTEE'E REAL ST",
+    "number": "35950",
+    "code": "D404",
+    "cents": 27483190
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "2023A-DBB ILMAR/KG 220",
+    "number": "35953",
+    "code": "D312",
+    "cents": 6084278
+  },
+  {
+    "category": "Debt service - principal and interest",
+    "item": "Payments on Bonds and Other Debt Principal",
+    "fund": "2023A-DBB ILMAR/KG 220",
+    "number": "35953",
+    "code": "D403",
+    "cents": 21190500
+  },
+  {
+    "category": "Debt service - principal and interest",
+    "item": "Payments on Bonds and Other Debt Interest",
+    "fund": "2023A-DBB ILMAR/KG 220",
+    "number": "35953",
+    "code": "D404",
+    "cents": 65886625
+  },
+  {
+    "category": "Other Disbursements",
+    "item": "Transfer Out - Transferred To Another Fund",
+    "fund": "2023A-DBB ILMAR/KG 220",
+    "number": "35953",
+    "code": "D704",
+    "cents": 5758865
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "2023B-DBB ILMAR/KG 220",
+    "number": "35954",
+    "code": "D312",
+    "cents": 2029322
+  },
+  {
+    "category": "Debt service - principal and interest",
+    "item": "Payments on Bonds and Other Debt Interest",
+    "fund": "2023B-DBB ILMAR/KG 220",
+    "number": "35954",
+    "code": "D404",
+    "cents": 72231500
+  },
+  {
+    "category": "Other Disbursements",
+    "item": "Transfer Out - Transferred To Another Fund",
+    "fund": "2023B-DBB ILMAR/KG 220",
+    "number": "35954",
+    "code": "D704",
+    "cents": 317656
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "2024-DBB Domino",
+    "number": "35956",
+    "code": "D312",
+    "cents": 150000
+  },
+  {
+    "category": "Debt service - principal and interest",
+    "item": "Payments on Bonds and Other Debt Interest",
+    "fund": "2024-DBB Domino",
+    "number": "35956",
+    "code": "D404",
+    "cents": 45960800
+  },
+  {
+    "category": "Other Disbursements",
+    "item": "Transfer Out - Transferred To Another Fund",
+    "fund": "COUNTY CUMULATIVE",
+    "number": "45001",
+    "code": "D704",
+    "cents": 44943350
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Professional Services",
+    "fund": "2016 STORM WATER BONDS",
+    "number": "45055",
+    "code": "D301",
+    "cents": 2999475
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Infrastructure",
+    "fund": "2016 STORM WATER BONDS",
+    "number": "45055",
+    "code": "D502",
+    "cents": 6311097
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Infrastructure",
+    "fund": "2019 STORMWATER REV NOTES",
+    "number": "45056",
+    "code": "D502",
+    "cents": 18018950
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Professional Services",
+    "fund": "2019 STORMWATER",
+    "number": "45057",
+    "code": "D301",
+    "cents": 429367
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "2019 STORMWATER",
+    "number": "45057",
+    "code": "D312",
+    "cents": 13577057
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Infrastructure",
+    "fund": "2019 STORMWATER",
+    "number": "45057",
+    "code": "D502",
+    "cents": 21471887
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Professional Services",
+    "fund": "2021 Stormwater Rev",
+    "number": "45058",
+    "code": "D301",
+    "cents": 39428938
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Infrastructure",
+    "fund": "2021 Stormwater Rev",
+    "number": "45058",
+    "code": "D502",
+    "cents": 1036143120
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Professional Services",
+    "fund": "2022 STORMWATER",
+    "number": "45059",
+    "code": "D301",
+    "cents": 16688306
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Infrastructure",
+    "fund": "2022 STORMWATER",
+    "number": "45059",
+    "code": "D502",
+    "cents": 140507354
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Professional Services",
+    "fund": "2017 GO Bond Metro",
+    "number": "45110",
+    "code": "D301",
+    "cents": 53760069
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Land",
+    "fund": "2017 GO Bond Metro",
+    "number": "45110",
+    "code": "D501",
+    "cents": 17104602
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Infrastructure",
+    "fund": "2017 GO Bond Metro",
+    "number": "45110",
+    "code": "D502",
+    "cents": 5044122
+  },
+  {
+    "category": "Other Disbursements",
+    "item": "Transfer Out - Transferred To Another Fund",
+    "fund": "2017 GO Bond Metro",
+    "number": "45110",
+    "code": "D704",
+    "cents": 129059
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "2020A - METRO THRGHFR CAP PROJ",
+    "number": "45113",
+    "code": "D312",
+    "cents": 12203195
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Infrastructure",
+    "fund": "2020A - METRO THRGHFR CAP PROJ",
+    "number": "45113",
+    "code": "D502",
+    "cents": 6255841
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Professional Services",
+    "fund": "2024A - METRO THROUGHFARE CAP",
+    "number": "45114",
+    "code": "D301",
+    "cents": 12189057
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "2024A - METRO THROUGHFARE CAP",
+    "number": "45114",
+    "code": "D312",
+    "cents": 40991002
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Land",
+    "fund": "2024A - METRO THROUGHFARE CAP",
+    "number": "45114",
+    "code": "D501",
+    "cents": 16232500
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Infrastructure",
+    "fund": "2024A - METRO THROUGHFARE CAP",
+    "number": "45114",
+    "code": "D502",
+    "cents": 1214950208
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "2025A-GO BOND-METRO THORO CAP",
+    "number": "45115",
+    "code": "D312",
+    "cents": 9215625
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Improvements Other Than Buildings",
+    "fund": "2021 GO Bonds Parks",
+    "number": "45204",
+    "code": "D504",
+    "cents": 134890912
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "2025A-GO BOND PSCD CAP",
+    "number": "45306",
+    "code": "D312",
+    "cents": 20919961
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "CITY CUMULATIVE",
+    "number": "45602",
+    "code": "D312",
+    "cents": 823930
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Machinery, Equipment, and Vehicles",
+    "fund": "CITY CUMULATIVE",
+    "number": "45602",
+    "code": "D505",
+    "cents": 22862120
+  },
+  {
+    "category": "Other Disbursements",
+    "item": "Transfer Out - Transferred To Another Fund",
+    "fund": "CITY CUMULATIVE",
+    "number": "45602",
+    "code": "D704",
+    "cents": 50000000
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Professional Services",
+    "fund": "CITY CUMULATIVE-DMD",
+    "number": "45603",
+    "code": "D301",
+    "cents": 5484127
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Rentals",
+    "fund": "CITY CUMULATIVE-DMD",
+    "number": "45603",
+    "code": "D307",
+    "cents": 50961751
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "CITY CUMULATIVE-DMD",
+    "number": "45603",
+    "code": "D312",
+    "cents": 4466393
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Professional Services",
+    "fund": "CITY CUMULATIVE-DPW (DCAM)",
+    "number": "45604",
+    "code": "D301",
+    "cents": 88000
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Printing and Advertising",
+    "fund": "CITY CUMULATIVE-DPW (DCAM)",
+    "number": "45604",
+    "code": "D303",
+    "cents": 124862
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "CITY CUMULATIVE-DPW (DCAM)",
+    "number": "45604",
+    "code": "D312",
+    "cents": 1231150
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Infrastructure",
+    "fund": "CITY CUMULATIVE-DPW (DCAM)",
+    "number": "45604",
+    "code": "D502",
+    "cents": 36262903
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Buildings",
+    "fund": "CITY CUMULATIVE-DPW (DCAM)",
+    "number": "45604",
+    "code": "D503",
+    "cents": 9037362
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Improvements Other Than Buildings",
+    "fund": "CITY CUMULATIVE-DPW (DCAM)",
+    "number": "45604",
+    "code": "D504",
+    "cents": 4230165
+  },
+  {
+    "category": "Supplies",
+    "item": "Office Supplies",
+    "fund": "CITY CUMULATIVE- POLICE",
+    "number": "45607",
+    "code": "D201",
+    "cents": 46167
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Professional Services",
+    "fund": "CITY CUMULATIVE- POLICE",
+    "number": "45607",
+    "code": "D301",
+    "cents": 37740000
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "CITY CUMULATIVE- POLICE",
+    "number": "45607",
+    "code": "D312",
+    "cents": 2727203
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Machinery, Equipment, and Vehicles",
+    "fund": "CITY CUMULATIVE- POLICE",
+    "number": "45607",
+    "code": "D505",
+    "cents": 8819800
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Other Capital Outlays",
+    "fund": "CITY CUMULATIVE- POLICE",
+    "number": "45607",
+    "code": "D508",
+    "cents": 18989750
+  },
+  {
+    "category": "Supplies",
+    "item": "Office Supplies",
+    "fund": "CITY CUMULATIVE-PARKS AND REC.",
+    "number": "45608",
+    "code": "D201",
+    "cents": 85725
+  },
+  {
+    "category": "Supplies",
+    "item": "Operating Supplies",
+    "fund": "CITY CUMULATIVE-PARKS AND REC.",
+    "number": "45608",
+    "code": "D202",
+    "cents": 3481674
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Professional Services",
+    "fund": "CITY CUMULATIVE-PARKS AND REC.",
+    "number": "45608",
+    "code": "D301",
+    "cents": 32112221
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Communication and Transportation",
+    "fund": "CITY CUMULATIVE-PARKS AND REC.",
+    "number": "45608",
+    "code": "D302",
+    "cents": 1629907
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Printing and Advertising",
+    "fund": "CITY CUMULATIVE-PARKS AND REC.",
+    "number": "45608",
+    "code": "D303",
+    "cents": 614382
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Utility Services",
+    "fund": "CITY CUMULATIVE-PARKS AND REC.",
+    "number": "45608",
+    "code": "D305",
+    "cents": 866000
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Repairs and Maintenance",
+    "fund": "CITY CUMULATIVE-PARKS AND REC.",
+    "number": "45608",
+    "code": "D306",
+    "cents": 105259848
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "CITY CUMULATIVE-PARKS AND REC.",
+    "number": "45608",
+    "code": "D312",
+    "cents": 3858036
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Infrastructure",
+    "fund": "CITY CUMULATIVE-PARKS AND REC.",
+    "number": "45608",
+    "code": "D502",
+    "cents": 17841676
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Improvements Other Than Buildings",
+    "fund": "CITY CUMULATIVE-PARKS AND REC.",
+    "number": "45608",
+    "code": "D504",
+    "cents": 299846174
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Other Capital Outlays",
+    "fund": "CITY CUMULATIVE-PARKS AND REC.",
+    "number": "45608",
+    "code": "D508",
+    "cents": 80307742
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Professional Services",
+    "fund": "IMPD INFRASTRUCTURE IMPROV.",
+    "number": "45610",
+    "code": "D301",
+    "cents": 3005156
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Repairs and Maintenance",
+    "fund": "IMPD INFRASTRUCTURE IMPROV.",
+    "number": "45610",
+    "code": "D306",
+    "cents": 1284396
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "IMPD INFRASTRUCTURE IMPROV.",
+    "number": "45610",
+    "code": "D312",
+    "cents": 1566257
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Other Capital Outlays",
+    "fund": "IMPD INFRASTRUCTURE IMPROV.",
+    "number": "45610",
+    "code": "D508",
+    "cents": 289613
+  },
+  {
+    "category": "Supplies",
+    "item": "Operating Supplies",
+    "fund": "IMPD CRUISER FUND",
+    "number": "45612",
+    "code": "D202",
+    "cents": 1270
+  },
+  {
+    "category": "Supplies",
+    "item": "Repair and Maintenance Supplies",
+    "fund": "IMPD CRUISER FUND",
+    "number": "45612",
+    "code": "D203",
+    "cents": 2935116
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Repairs and Maintenance",
+    "fund": "IMPD CRUISER FUND",
+    "number": "45612",
+    "code": "D306",
+    "cents": 74700
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "IMPD CRUISER FUND",
+    "number": "45612",
+    "code": "D312",
+    "cents": 12731509
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Machinery, Equipment, and Vehicles",
+    "fund": "IMPD CRUISER FUND",
+    "number": "45612",
+    "code": "D505",
+    "cents": 668535334
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Professional Services",
+    "fund": "CAP ASSET LIFECYCLE & DEV",
+    "number": "45651",
+    "code": "D301",
+    "cents": 72549386
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Insurance",
+    "fund": "CAP ASSET LIFECYCLE & DEV",
+    "number": "45651",
+    "code": "D304",
+    "cents": 150000
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Repairs and Maintenance",
+    "fund": "CAP ASSET LIFECYCLE & DEV",
+    "number": "45651",
+    "code": "D306",
+    "cents": 103834065
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "CAP ASSET LIFECYCLE & DEV",
+    "number": "45651",
+    "code": "D312",
+    "cents": 74882224
+  },
+  {
+    "category": "Other Disbursements",
+    "item": "Transfer Out - Transferred To Another Fund",
+    "fund": "CAP ASSET LIFECYCLE & DEV",
+    "number": "45651",
+    "code": "D704",
+    "cents": 270000000
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Professional Services",
+    "fund": "CAP ASSET LIFECYCLE&DEV - DPW",
+    "number": "45652",
+    "code": "D301",
+    "cents": 52991219
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Utility Services",
+    "fund": "CAP ASSET LIFECYCLE&DEV - DPW",
+    "number": "45652",
+    "code": "D305",
+    "cents": 180000
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Repairs and Maintenance",
+    "fund": "CAP ASSET LIFECYCLE&DEV - DPW",
+    "number": "45652",
+    "code": "D306",
+    "cents": 12551079
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "CAP ASSET LIFECYCLE&DEV - DPW",
+    "number": "45652",
+    "code": "D312",
+    "cents": 6383438
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Land",
+    "fund": "CAP ASSET LIFECYCLE&DEV - DPW",
+    "number": "45652",
+    "code": "D501",
+    "cents": 34383893
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Infrastructure",
+    "fund": "CAP ASSET LIFECYCLE&DEV - DPW",
+    "number": "45652",
+    "code": "D502",
+    "cents": 737232267
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Buildings",
+    "fund": "CAP ASSET LIFECYCLE&DEV - DPW",
+    "number": "45652",
+    "code": "D503",
+    "cents": 362138057
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Improvements Other Than Buildings",
+    "fund": "CAP ASSET LIFECYCLE&DEV - DPW",
+    "number": "45652",
+    "code": "D504",
+    "cents": 41899507
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Machinery, Equipment, and Vehicles",
+    "fund": "CAP ASSET LIFECYCLE&DEV - DPW",
+    "number": "45652",
+    "code": "D505",
+    "cents": 93252600
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Other Capital Outlays",
+    "fund": "CAP ASSET LIFECYCLE&DEV - DPW",
+    "number": "45652",
+    "code": "D508",
+    "cents": 18703837
+  },
+  {
+    "category": "Other Disbursements",
+    "item": "Transfer Out - Transferred To Another Fund",
+    "fund": "CAP ASSET LIFECYCLE&DEV - DPW",
+    "number": "45652",
+    "code": "D704",
+    "cents": 154560302
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Professional Services",
+    "fund": "CAP ASSET L&D DPW CIP",
+    "number": "45653",
+    "code": "D301",
+    "cents": 61520903
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Printing and Advertising",
+    "fund": "CAP ASSET L&D DPW CIP",
+    "number": "45653",
+    "code": "D303",
+    "cents": 236138
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Repairs and Maintenance",
+    "fund": "CAP ASSET L&D DPW CIP",
+    "number": "45653",
+    "code": "D306",
+    "cents": 115362437
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Land",
+    "fund": "CAP ASSET L&D DPW CIP",
+    "number": "45653",
+    "code": "D501",
+    "cents": 90334632
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Infrastructure",
+    "fund": "CAP ASSET L&D DPW CIP",
+    "number": "45653",
+    "code": "D502",
+    "cents": 3999735634
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Improvements Other Than Buildings",
+    "fund": "CAP ASSET L&D DPW CIP",
+    "number": "45653",
+    "code": "D504",
+    "cents": 4673205
+  },
+  {
+    "category": "Other Disbursements",
+    "item": "Transfer Out - Transferred To Another Fund",
+    "fund": "CAP ASSET L&D DPW CIP",
+    "number": "45653",
+    "code": "D704",
+    "cents": 140034208
+  },
+  {
+    "category": "Supplies",
+    "item": "Operating Supplies",
+    "fund": "CAP ASSET L&D DPR (Lilly)",
+    "number": "45654",
+    "code": "D202",
+    "cents": 1423
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Professional Services",
+    "fund": "CAP ASSET L&D DPR (Lilly)",
+    "number": "45654",
+    "code": "D301",
+    "cents": 15985023
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Printing and Advertising",
+    "fund": "CAP ASSET L&D DPR (Lilly)",
+    "number": "45654",
+    "code": "D303",
+    "cents": 31704
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Repairs and Maintenance",
+    "fund": "CAP ASSET L&D DPR (Lilly)",
+    "number": "45654",
+    "code": "D306",
+    "cents": 5149500
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Rentals",
+    "fund": "CAP ASSET L&D DPR (Lilly)",
+    "number": "45654",
+    "code": "D307",
+    "cents": 217960
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "CAP ASSET L&D DPR (Lilly)",
+    "number": "45654",
+    "code": "D312",
+    "cents": 29821298
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Infrastructure",
+    "fund": "CAP ASSET L&D DPR (Lilly)",
+    "number": "45654",
+    "code": "D502",
+    "cents": 316720589
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Improvements Other Than Buildings",
+    "fund": "CAP ASSET L&D DPR (Lilly)",
+    "number": "45654",
+    "code": "D504",
+    "cents": 1809749384
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Other Capital Outlays",
+    "fund": "CAP ASSET L&D DPR (Lilly)",
+    "number": "45654",
+    "code": "D508",
+    "cents": 7130468
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Professional Services",
+    "fund": "CAP ASSET L&D STORM CIP",
+    "number": "45655",
+    "code": "D301",
+    "cents": 79940370
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Repairs and Maintenance",
+    "fund": "CAP ASSET L&D STORM CIP",
+    "number": "45655",
+    "code": "D306",
+    "cents": 79010701
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Land",
+    "fund": "CAP ASSET L&D STORM CIP",
+    "number": "45655",
+    "code": "D501",
+    "cents": 56786000
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Infrastructure",
+    "fund": "CAP ASSET L&D STORM CIP",
+    "number": "45655",
+    "code": "D502",
+    "cents": 1763926548
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Improvements Other Than Buildings",
+    "fund": "CAP ASSET L&D STORM CIP",
+    "number": "45655",
+    "code": "D504",
+    "cents": 150000
+  },
+  {
+    "category": "Other Disbursements",
+    "item": "Transfer Out - Transferred To Another Fund",
+    "fund": "CAP ASSET L&D STORM CIP",
+    "number": "45655",
+    "code": "D704",
+    "cents": 54677014
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Professional Services",
+    "fund": "CAP ASSET L&D - BNS",
+    "number": "45656",
+    "code": "D301",
+    "cents": 21428059
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Repairs and Maintenance",
+    "fund": "CAP ASSET L&D - BNS",
+    "number": "45656",
+    "code": "D306",
+    "cents": 167728304
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "CAP ASSET L&D - BNS",
+    "number": "45656",
+    "code": "D312",
+    "cents": 96699322
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Repairs and Maintenance",
+    "fund": "CAP ASSET L&D - IFD",
+    "number": "45657",
+    "code": "D306",
+    "cents": 12222000
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "CAP ASSET L&D - IFD",
+    "number": "45657",
+    "code": "D312",
+    "cents": 2134914
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Land",
+    "fund": "CAP ASSET L&D - IFD",
+    "number": "45657",
+    "code": "D501",
+    "cents": 655360
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Buildings",
+    "fund": "CAP ASSET L&D - IFD",
+    "number": "45657",
+    "code": "D503",
+    "cents": 31583927
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Machinery, Equipment, and Vehicles",
+    "fund": "CAP ASSET L&D - IFD",
+    "number": "45657",
+    "code": "D505",
+    "cents": 303770299
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Other Capital Outlays",
+    "fund": "CAP ASSET L&D - IFD",
+    "number": "45657",
+    "code": "D508",
+    "cents": 4098688
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Infrastructure",
+    "fund": "CAP ASSET L&D DPR",
+    "number": "45658",
+    "code": "D502",
+    "cents": 40456900
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Improvements Other Than Buildings",
+    "fund": "CAP ASSET L&D DPR",
+    "number": "45658",
+    "code": "D504",
+    "cents": 39146038
+  },
+  {
+    "category": "Other Disbursements",
+    "item": "Transfer Out - Transferred To Another Fund",
+    "fund": "CAP ASSET L&D DPR",
+    "number": "45658",
+    "code": "D704",
+    "cents": 750000000
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Professional Services",
+    "fund": "REDEV CONSOL TIF CAPITAL",
+    "number": "45801",
+    "code": "D301",
+    "cents": 113799947
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Insurance",
+    "fund": "REDEV CONSOL TIF CAPITAL",
+    "number": "45801",
+    "code": "D304",
+    "cents": 9760000
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Repairs and Maintenance",
+    "fund": "REDEV CONSOL TIF CAPITAL",
+    "number": "45801",
+    "code": "D306",
+    "cents": 3514499
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "REDEV CONSOL TIF CAPITAL",
+    "number": "45801",
+    "code": "D312",
+    "cents": 2670353786
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Professional Services",
+    "fund": "2010 TIF REV BDS NE HOTIF",
+    "number": "45813",
+    "code": "D301",
+    "cents": 850000
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Infrastructure",
+    "fund": "2010 TIF REV BDS NE HOTIF",
+    "number": "45813",
+    "code": "D502",
+    "cents": 9096248
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Professional Services",
+    "fund": "REDEV CONSOL TIF DPW CAPITAL",
+    "number": "45815",
+    "code": "D301",
+    "cents": 2866016
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Infrastructure",
+    "fund": "REDEV CONSOL TIF DPW CAPITAL",
+    "number": "45815",
+    "code": "D502",
+    "cents": 380608764
+  },
+  {
+    "category": "Other Disbursements",
+    "item": "Transfer Out - Transferred To Another Fund",
+    "fund": "REDEV CONSOL TIF DPW CAPITAL",
+    "number": "45815",
+    "code": "D704",
+    "cents": 1548115
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "DEVELOPER BACKED BONDS",
+    "number": "45820",
+    "code": "D312",
+    "cents": 345370669
+  },
+  {
+    "category": "Other Disbursements",
+    "item": "Transfer Out - Transferred To Another Fund",
+    "fund": "DEVELOPER BACKED BONDS",
+    "number": "45820",
+    "code": "D704",
+    "cents": 44653539
+  },
+  {
+    "category": "Supplies",
+    "item": "Operating Supplies",
+    "fund": "REDEV NONCONSL TIF CAPITAL",
+    "number": "45821",
+    "code": "D202",
+    "cents": 3000000
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "REDEV NONCONSL TIF CAPITAL",
+    "number": "45821",
+    "code": "D312",
+    "cents": 115345001
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Infrastructure",
+    "fund": "REDEV NONCONSL TIF CAPITAL",
+    "number": "45821",
+    "code": "D502",
+    "cents": 29238585
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Improvements Other Than Buildings",
+    "fund": "REDEV NONCONSL TIF CAPITAL",
+    "number": "45821",
+    "code": "D504",
+    "cents": 4321800
+  },
+  {
+    "category": "Other Disbursements",
+    "item": "Transfer Out - Transferred To Another Fund",
+    "fund": "2023B Broad Ripple FC CP",
+    "number": "45823",
+    "code": "D704",
+    "cents": 2846530
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Professional Services",
+    "fund": "REDEV NONCONSL TIF CAPITAL DPW",
+    "number": "45825",
+    "code": "D301",
+    "cents": 2127500
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Land",
+    "fund": "REDEV NONCONSL TIF CAPITAL DPW",
+    "number": "45825",
+    "code": "D501",
+    "cents": 69920140
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Infrastructure",
+    "fund": "REDEV NONCONSL TIF CAPITAL DPW",
+    "number": "45825",
+    "code": "D502",
+    "cents": 166073891
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Improvements Other Than Buildings",
+    "fund": "REDEV NONCONSL TIF CAPITAL DPW",
+    "number": "45825",
+    "code": "D504",
+    "cents": 128643346
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "MDC GRANTS AND DONATIONS-DMD",
+    "number": "45829",
+    "code": "D312",
+    "cents": 6737644
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Professional Services",
+    "fund": "MDC GRANTS AND DONATIONS-DPW",
+    "number": "45830",
+    "code": "D301",
+    "cents": 936273878
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Repairs and Maintenance",
+    "fund": "MDC GRANTS AND DONATIONS-DPW",
+    "number": "45830",
+    "code": "D306",
+    "cents": 698000
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Infrastructure",
+    "fund": "MDC GRANTS AND DONATIONS-DPW",
+    "number": "45830",
+    "code": "D502",
+    "cents": 152216411
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Improvements Other Than Buildings",
+    "fund": "MDC GRANTS AND DONATIONS-DPW",
+    "number": "45830",
+    "code": "D504",
+    "cents": 123898034
+  },
+  {
+    "category": "Other Disbursements",
+    "item": "Transfer Out - Transferred To Another Fund",
+    "fund": "2022B ELANCO CONSTRUCTION",
+    "number": "45831",
+    "code": "D704",
+    "cents": 654377500
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Professional Services",
+    "fund": "2022B ELANCO(CITY) CONST",
+    "number": "45832",
+    "code": "D301",
+    "cents": 1601478000
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "2022B ELANCO(CITY) CONST",
+    "number": "45832",
+    "code": "D312",
+    "cents": 736166222
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Infrastructure",
+    "fund": "2022B ELANCO(CITY) CONST",
+    "number": "45832",
+    "code": "D502",
+    "cents": 709150707
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "2024D Redev Dist Infrastructur CP",
+    "number": "45834",
+    "code": "D312",
+    "cents": 5050000
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Infrastructure",
+    "fund": "2024D Redev Dist Infrastructur CP",
+    "number": "45834",
+    "code": "D502",
+    "cents": 399325028
+  },
+  {
+    "category": "Other Disbursements",
+    "item": "Transfer Out - Transferred To Another Fund",
+    "fund": "ECONDEV 2019A (16Tech) CP",
+    "number": "46119",
+    "code": "D704",
+    "cents": 219782500
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Professional Services",
+    "fund": "2024-Facility Revenue Bonds",
+    "number": "46202",
+    "code": "D301",
+    "cents": 1175968286
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "2024-Facility Revenue Bonds",
+    "number": "46202",
+    "code": "D312",
+    "cents": 97949020
+  },
+  {
+    "category": "Other Disbursements",
+    "item": "Transfer Out - Transferred To Another Fund",
+    "fund": "2024-Facility Revenue Bonds",
+    "number": "46202",
+    "code": "D704",
+    "cents": 4836081
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "2023 - CONVENTION CENTER HOTEL",
+    "number": "46351",
+    "code": "D312",
+    "cents": 19808786443
+  },
+  {
+    "category": "Other Disbursements",
+    "item": "Transfer Out - Transferred To Another Fund",
+    "fund": "2023 - CONVENTION CENTER HOTEL",
+    "number": "46351",
+    "code": "D704",
+    "cents": 390000000
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Professional Services",
+    "fund": "FIRE CUMULATIVE FUND",
+    "number": "46501",
+    "code": "D301",
+    "cents": 5225539
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Printing and Advertising",
+    "fund": "FIRE CUMULATIVE FUND",
+    "number": "46501",
+    "code": "D303",
+    "cents": 26307
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Repairs and Maintenance",
+    "fund": "FIRE CUMULATIVE FUND",
+    "number": "46501",
+    "code": "D306",
+    "cents": 27723057
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "FIRE CUMULATIVE FUND",
+    "number": "46501",
+    "code": "D312",
+    "cents": 2553636
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Improvements Other Than Buildings",
+    "fund": "FIRE CUMULATIVE FUND",
+    "number": "46501",
+    "code": "D504",
+    "cents": 149600883
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Machinery, Equipment, and Vehicles",
+    "fund": "FIRE CUMULATIVE FUND",
+    "number": "46501",
+    "code": "D505",
+    "cents": 68660344
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Other Capital Outlays",
+    "fund": "FIRE CUMULATIVE FUND",
+    "number": "46501",
+    "code": "D508",
+    "cents": 321892832
+  },
+  {
+    "category": "Other Disbursements",
+    "item": "Transfer Out - Transferred To Another Fund",
+    "fund": "FIRE CUMULATIVE FUND",
+    "number": "46501",
+    "code": "D704",
+    "cents": 11250000
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Professional Services",
+    "fund": "2021 GO Bonds Civil City-Fire",
+    "number": "46609",
+    "code": "D301",
+    "cents": 379117
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "2021 GO Bonds Civil City-Fire",
+    "number": "46609",
+    "code": "D312",
+    "cents": 1377830
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Buildings",
+    "fund": "2021 GO Bonds Civil City-Fire",
+    "number": "46609",
+    "code": "D503",
+    "cents": 368685847
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Buildings",
+    "fund": "2021 GO Civil City-DPW",
+    "number": "46610",
+    "code": "D503",
+    "cents": 1003373019
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Professional Services",
+    "fund": "2022 GO CIVIL CITY-FIRE",
+    "number": "46611",
+    "code": "D301",
+    "cents": 7018038
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Repairs and Maintenance",
+    "fund": "2022 GO CIVIL CITY-FIRE",
+    "number": "46611",
+    "code": "D306",
+    "cents": 4137802
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "2022 GO CIVIL CITY-FIRE",
+    "number": "46611",
+    "code": "D312",
+    "cents": 120000
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Buildings",
+    "fund": "2022 GO CIVIL CITY-FIRE",
+    "number": "46611",
+    "code": "D503",
+    "cents": 137585473
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Other Capital Outlays",
+    "fund": "2022 GO CIVIL CITY-FIRE",
+    "number": "46611",
+    "code": "D508",
+    "cents": 14296710
+  },
+  {
+    "category": "Other Disbursements",
+    "item": "Transfer Out - Transferred To Another Fund",
+    "fund": "2022 GO CIVIL CITY-FIRE",
+    "number": "46611",
+    "code": "D704",
+    "cents": 191
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Infrastructure",
+    "fund": "2022 GO CIVIL CITY-PARKS",
+    "number": "46612",
+    "code": "D502",
+    "cents": 47021838
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Improvements Other Than Buildings",
+    "fund": "2022 GO CIVIL CITY-PARKS",
+    "number": "46612",
+    "code": "D504",
+    "cents": 194818240
+  },
+  {
+    "category": "Other Disbursements",
+    "item": "Transfer Out - Transferred To Another Fund",
+    "fund": "2022 GO CIVIL CITY-PARKS",
+    "number": "46612",
+    "code": "D704",
+    "cents": 71
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "2025A-GO CIVIL CITY CAP (IFD)",
+    "number": "46614",
+    "code": "D312",
+    "cents": 19795330
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Infrastructure",
+    "fund": "Monon 16-108  HUD Loan",
+    "number": "46701",
+    "code": "D502",
+    "cents": 855610
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Improvements Other Than Buildings",
+    "fund": "Monon 16-108  HUD Loan",
+    "number": "46701",
+    "code": "D504",
+    "cents": 9834113
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Professional Services",
+    "fund": "Central State-108 HUD Loan",
+    "number": "46702",
+    "code": "D301",
+    "cents": 21014026
+  },
+  {
+    "category": "Capital Outlays",
+    "item": "Infrastructure",
+    "fund": "South Meridian-108 HUD Loan",
+    "number": "46703",
+    "code": "D502",
+    "cents": 51769411
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Insurance",
+    "fund": "AUTO-EXECUTIVE AND LEGISLATIVE",
+    "number": "75001",
+    "code": "D304",
+    "cents": 11266602
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "AUTO-EXECUTIVE AND LEGISLATIVE",
+    "number": "75001",
+    "code": "D312",
+    "cents": 595000
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "AUTO-DEPT OF PUBLIC WORKS",
+    "number": "75004",
+    "code": "D312",
+    "cents": 14063388
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "AUTO-MARION COUNTY",
+    "number": "75008",
+    "code": "D312",
+    "cents": 663030
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "AUTO-IMPD",
+    "number": "75009",
+    "code": "D312",
+    "cents": 93044522
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "AUTO-IFD",
+    "number": "75010",
+    "code": "D312",
+    "cents": 10936218
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "AUTO-BNS",
+    "number": "75011",
+    "code": "D312",
+    "cents": 1132841
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "AUTO-ACS",
+    "number": "75012",
+    "code": "D312",
+    "cents": 12103
+  },
+  {
+    "category": "Personal Services",
+    "item": "Salaries and Wages",
+    "fund": "WC-EXECUTIVE AND LEGISLATIVE",
+    "number": "75101",
+    "code": "D101",
+    "cents": 1102946957
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Professional Services",
+    "fund": "WC-EXECUTIVE AND LEGISLATIVE",
+    "number": "75101",
+    "code": "D301",
+    "cents": 1100000
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "WC-EXECUTIVE AND LEGISLATIVE",
+    "number": "75101",
+    "code": "D312",
+    "cents": 17774253
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "PUB-DEPT OF PUBLIC WORKS",
+    "number": "75204",
+    "code": "D312",
+    "cents": 96666633
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "PUB-DEPT OF PARKS AND REC",
+    "number": "75206",
+    "code": "D312",
+    "cents": 7500000
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "PUB-NON DEPARTMENTAL",
+    "number": "75207",
+    "code": "D312",
+    "cents": 303192
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "PUB-IMPD",
+    "number": "75209",
+    "code": "D312",
+    "cents": 96301015
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "PUB-IFD",
+    "number": "75210",
+    "code": "D312",
+    "cents": 830000
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "PUB-BNS",
+    "number": "75211",
+    "code": "D312",
+    "cents": 4707840
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "PUB-ACS",
+    "number": "75212",
+    "code": "D312",
+    "cents": 436068
+  },
+  {
+    "category": "Personal Services",
+    "item": "Salaries and Wages",
+    "fund": "CITY-COUNTY EMP HEALTH INSUR",
+    "number": "75401",
+    "code": "D101",
+    "cents": 411079698
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "CITY-COUNTY EMP HEALTH INSUR",
+    "number": "75401",
+    "code": "D312",
+    "cents": 8168664534
+  },
+  {
+    "category": "Other Disbursements",
+    "item": "Transfer Out - Transferred To Another Fund",
+    "fund": "IHA EMP HEALTH INSURANCE",
+    "number": "75403",
+    "code": "D704",
+    "cents": 90937694
+  },
+  {
+    "category": "Other Disbursements",
+    "item": "Transfer Out - Transferred To Another Fund",
+    "fund": "BOND BANK EMP HEALTH INSURANCE",
+    "number": "75404",
+    "code": "D704",
+    "cents": 12932232
+  },
+  {
+    "category": "Other Disbursements",
+    "item": "Transfer Out - Transferred To Another Fund",
+    "fund": "GIPC EMP HEALTH INSURANCE",
+    "number": "75405",
+    "code": "D704",
+    "cents": 3251365
+  },
+  {
+    "category": "Other Disbursements",
+    "item": "Transfer Out - Transferred To Another Fund",
+    "fund": "MPO EMP HEALTH INSURANCE",
+    "number": "75407",
+    "code": "D704",
+    "cents": 21129878
+  },
+  {
+    "category": "Personal Services",
+    "item": "Salaries and Wages",
+    "fund": "POLICE RETIREMENT HEALTH INS",
+    "number": "85101",
+    "code": "D101",
+    "cents": 37130014
+  },
+  {
+    "category": "Personal Services",
+    "item": "Salaries and Wages",
+    "fund": "FIRE RETIREMENT HEALTH INS",
+    "number": "85102",
+    "code": "D101",
+    "cents": 41759852
+  },
+  {
+    "category": "Personal Services",
+    "item": "Salaries and Wages",
+    "fund": "POLICE PENSION OLD PLAN",
+    "number": "86101",
+    "code": "D101",
+    "cents": 2748078257
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "POLICE PENSION OLD PLAN",
+    "number": "86101",
+    "code": "D312",
+    "cents": 14918750
+  },
+  {
+    "category": "Personal Services",
+    "item": "Salaries and Wages",
+    "fund": "FIRE PENSION",
+    "number": "86201",
+    "code": "D101",
+    "cents": 2612792400
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "FIRE PENSION",
+    "number": "86201",
+    "code": "D312",
+    "cents": 11765998
+  },
+  {
+    "category": "Services and Charges",
+    "item": "Other Services and Charges",
+    "fund": "TREASURY FUND",
+    "number": "95001",
+    "code": "D312",
+    "cents": 775390
+  }
+]
