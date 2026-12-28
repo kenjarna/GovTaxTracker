@@ -1,0 +1,5 @@
+.venv/
+
+# Local PR review media
+/docs/demos/
+/demos/

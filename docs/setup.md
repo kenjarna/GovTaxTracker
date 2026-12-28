@@ -1,0 +1,43 @@
+# Installation and checks
+
+Use Git, Python 3.10+ and a modern browser. Clone the repository and switch to the PR branch when reviewing unmerged work.
+
+```sh
+git clone https://github.com/kenjarna/GovTaxTracker.git
+cd GovTaxTracker
+python3 -m http.server 8000 --directory site
+```
+
+Open http://localhost:8000 in the browser. Opening index.html directly prevents local JSON loading. Stop with Ctrl+C. There is no build step or service other than the file server.
+
+## Verification
+
+From the repository root in a second terminal, use GNU sha256sum on Linux or shasum -a 256 on macOS.
+
+```sh
+(cd site/data && sha256sum -c SHA256SUMS)
+python3 scripts/prepare.py
+git diff --exit-code -- site/data/indy.json
+```
+
+The optional browser tests need Playwright and Chromium. Use the system Chromium at /usr/bin/chromium if present. Otherwise install Playwright's browser.
+
+```sh
+python3 -m venv .venv
+. .venv/bin/activate
+python -m pip install playwright
+python -m playwright install chromium
+python scripts/smoke.py
+```
+
+The test expects the server on port 8000 and writes temporary screenshots to /tmp. It checks both viewport sizes, exact transfer totals, paging, search, an amendment and the bytes of all seven downloads.
+
+## PDF reader
+
+The static site serves Mozilla PDF.js 5.4.624 locally under site/vendor/pdfjs. The two minified modules come from the build directory of the pdfjs-dist npm package. Keep both modules, the complete wasm directory (including OpenJPEG and its fallback), and their licenses together when updating. No npm install is needed to run the site. Rendering targets the two scanned PDFs. For accessible document tools or unsupported browsers, choose New tab or Download.
+
+To test, search Contracts for Schmidt and click the document icon. Check page navigation, zoom, expanded desktop layout and Escape. The same two results should remain. The phone layout fills the viewport automatically.
+
+## Review screenshots
+
+For pull requests, download the pr-review artifact from the Website checks run. It contains desktop and mobile screenshots for 14 days. Attach walkthroughs directly to the PR or link the artifact. Keep demo files out of Git.
