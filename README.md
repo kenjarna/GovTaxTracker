@@ -7,6 +7,8 @@ Click or tap a column heading to sort. Select it again to reverse direction.
 
 [Project status](docs/status.md) · [Install and test](docs/setup.md) · [Changelog](CHANGELOG.md) · [Milestones](https://github.com/kenjarna/GovTaxTracker/milestones) · [Open issues](https://github.com/kenjarna/GovTaxTracker/issues)
 
+Start on the US map and select Indiana to zoom into its counties, then select Indianapolis for city records. Use `#overview` to skip the map.
+
 ## Quick start
 
 Use Node.js 24 and npm from the repository root.

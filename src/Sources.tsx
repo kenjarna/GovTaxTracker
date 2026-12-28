@@ -66,6 +66,13 @@ export function Sources() {
           </a>
         </section>
       ))}
+      <h2>Map boundaries</h2>
+      <p>
+        State and county outlines come from the{" "}
+        <a href="https://github.com/topojson/us-atlas">US Atlas</a> Albers map
+        based on US Census Bureau boundaries.{" "}
+        <a href="map-licenses.txt">Map licenses</a>
+      </p>
       <h2>How we count</h2>
       <p>
         The overview groups 2025 disbursements by accounting category and

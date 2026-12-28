@@ -17,3 +17,7 @@ Select Indianapolis Consolidated City (2425). The snapshot captured 14 filings f
 Schmidt Associates records 87761 and 88225 supplied 22751.pdf and 22751-A1.pdf (original filename 22751 A1.pdf). Amendment 1 page 1 explains the $7,500 scan increase. The 22.4% change uses $33,500 as the denominator. Other amendment labels rely on filename suffixes. No spending rows are attributed to these contracts.
 
 The two local JPEG previews are page one of their matching archived PDFs, generated with pdftoppm -singlefile -scale-to 1080 -jpeg.
+
+## Map geometry
+
+The US Atlas 3 Albers state boundaries are distributed with the app via npm. The map uses Census state FIPS 18 for Indiana. The marker identifies the state and does not indicate project locations. See site/map-licenses.txt for attribution.

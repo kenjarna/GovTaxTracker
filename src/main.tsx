@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { lazy, Suspense, useEffect, useState } from "react";
 import { createRoot } from "react-dom/client";
 import { HashRouter, Routes, Route, useLocation } from "react-router-dom";
 import { Overview } from "./Overview";
@@ -7,6 +7,7 @@ import { Explorer } from "./Explorer";
 import type { Spending, Filing } from "./model";
 import "./style.css";
 
+const Coverage = lazy(() => import("./Coverage"));
 async function load<T>(filename: string): Promise<T[]> {
   const response = await fetch("data/" + filename + ".json");
   if (!response.ok) throw Error(filename);
@@ -14,7 +15,7 @@ async function load<T>(filename: string): Promise<T[]> {
 }
 function App() {
   const { pathname } = useLocation();
-  const section = pathname.split("/")[1] || "overview";
+  const section = pathname.split("/")[1] || "map";
   const [transfers, setTransfers] = useState(false);
   const [data, setData] = useState<{
     spending: Spending[];
@@ -34,7 +35,7 @@ function App() {
     <>
       <header>
         <div className="wrap line">
-          <a href="#overview" className="brand">
+          <a href="#map" className="brand">
             <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true">
               <rect width="34" height="34" rx="9" fill="#194bb0" />
               <path
@@ -45,24 +46,42 @@ function App() {
             GovTaxTracker
           </a>
           <nav>
-            {["Overview", "Spending", "Contracts", "Sources"].map((label) => {
-              const key = label.toLowerCase();
-              return (
-                <a
-                  key={key}
-                  className={section === key ? "active" : ""}
-                  aria-current={section === key ? "page" : undefined}
-                  href={"#" + key}
-                >
-                  {label}
-                </a>
-              );
-            })}
+            {["Map", "Overview", "Spending", "Contracts", "Sources"].map(
+              (label) => {
+                const key = label.toLowerCase();
+                return (
+                  <a
+                    key={key}
+                    className={section === key ? "active" : ""}
+                    aria-current={section === key ? "page" : undefined}
+                    href={"#" + key}
+                  >
+                    {label}
+                  </a>
+                );
+              },
+            )}
           </nav>
         </div>
       </header>
       <main id="main">
         <Routes>
+          <Route
+            path="/"
+            element={
+              <Suspense fallback="Loading map…">
+                <Coverage />
+              </Suspense>
+            }
+          />
+          <Route
+            path="/map"
+            element={
+              <Suspense fallback="Loading map…">
+                <Coverage />
+              </Suspense>
+            }
+          />
           <Route path="/sources" element={<Sources />} />
           {data && (
             <Route

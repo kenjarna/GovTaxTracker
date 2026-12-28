@@ -23,6 +23,22 @@ with sync_playwright() as pw:
             assert not errors, errors
 
         page.goto(base)
+        page.wait_for_selector('.geography a')
+        assert page.locator('.geography a').count() == 1
+        assert page.locator('.unavailable').count() == 50
+        page.screenshot(path=f'/tmp/map{width}.png')
+        check()
+        page.click('.geography a' if width > 810 else '.locality a')
+        page.get_by_role('heading', name='Explore Indiana').wait_for()
+        assert page.locator('.unavailable').count() == 92
+        assert page.locator('.geography a').count() == 1
+        page.screenshot(path=f'/tmp/state{width}.png')
+        check()
+        page.get_by_role('button', name='← All states').click()
+        page.get_by_role('heading', name='Explore by state').wait_for()
+        page.go_back()
+        page.get_by_role('heading', name='Explore Indiana').wait_for()
+        page.click('.geography a' if width > 810 else '.locality a')
         page.wait_for_selector('.ring')
         page.screenshot(path=f'/tmp/overview{width}.png')
         assert page.inner_text('.ring strong') == '$1.795B'

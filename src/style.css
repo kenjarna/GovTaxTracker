@@ -146,3 +146,24 @@ html:has(.reader[open]){overflow:hidden}
   .head b:nth-child(n){width:auto;flex:none;padding:0}
   .head .sort-heading{min-height:44px;font-size:13px}
 }
+
+.coverage{padding-top:5vw}
+.atlas{display:grid;grid-template-columns:2fr 1fr;gap:4%;align-items:center;margin:30px 0 18px}
+.geography svg{display:block;width:100%;height:auto;max-height:520px;aspect-ratio: 1.4}
+.geography path{fill:#c7cfda;stroke:white;stroke-width:1.8;vector-effect:non-scaling-stroke}
+.geography a path{fill:#087f79;transition:fill .18s}
+.geography a:hover path,.geography a:focus-visible path{fill:#075b57;stroke:#102646;stroke-width:3}
+.map-key{display:flex;justify-content:center;gap:22px;color:#415875;font-size:14px;margin:18px 0}
+.map-key span:before{content:"";display:inline-block;background:#087f79;width:12px;height:12px;border-radius:3px;margin-right:7px}
+.map-key span+span:before{background:#c7cfda}
+.locality{background:#eff6ff url(/skyline.svg) center bottom / 100% auto no-repeat;padding:26px 24px 40%;border-radius:14px}
+.locality h2{margin-top:8px;font-size:28px}
+.locality a{display:inline-block;background:#214fb6;color:white;padding:12px 16px;border-radius:9px;font-size:15px}
+@media(max-width:810px){
+  .atlas{grid-template-columns:1fr;gap:10px}
+  .locality{padding:18px;background-image:none}
+  nav a{font-size:clamp(11px,3.25vw,14px)}
+}
+
+.geography .city-marker{fill:#087f79;stroke:white;stroke-width:2;vector-effect:non-scaling-stroke}
+.geography a:hover .city-marker,.geography a:focus-visible .city-marker{fill:#075b57;stroke:#102646}
