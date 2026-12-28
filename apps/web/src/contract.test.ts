@@ -1,7 +1,7 @@
 import { expect, it } from "vitest";
-import manifest from "../packages/contracts/v1/manifest.json";
-import spending from "../site/data/indy.json";
-import contracts from "../site/data/contracts.json";
+import manifest from "../../../packages/contracts/v1/manifest.json";
+import spending from "../../../site/data/indy.json";
+import contracts from "../../../site/data/contracts.json";
 import { type Filing, type Spending, amount, included, sum } from "./model";
 
 // Keep this consumer test independent of the publisher and its validator.

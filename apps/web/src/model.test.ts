@@ -1,6 +1,6 @@
 import { describe, it, expect } from "vitest";
-import spending from "../site/data/indy.json";
-import filings from "../site/data/contracts.json";
+import spending from "../../../site/data/indy.json";
+import filings from "../../../site/data/contracts.json";
 import { amount, documents, groups, included, isAmendment, sum } from "./model";
 
 describe("Indianapolis snapshot", () => {

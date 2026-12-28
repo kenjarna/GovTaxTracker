@@ -77,7 +77,7 @@ The ignored .publication directory only contains staged data. Existing static JS
 After npm ci, run these from the repository root in a Git checkout.
 
 ```sh
-npm run discover -- src/model.ts
+npm run discover -- apps/web/src/model.ts
 npm run discover -- indianapolis --depth 2
 npm run discover -- '#35'
 npm run --silent discover -- site/data/indy.json --json
@@ -85,4 +85,4 @@ npm run --silent discover -- site/data/indy.json --json
 
 The first query lists importers including tests and applicable instructions. The second follows Indianapolis reports to the JSON files. The third finds mentions in docs/status.md, including possible PR references. It does not check GitHub status. The last emits machine-readable edges and guide paths to stdout.
 
-The index reads working copies of tracked files, including newly staged paths. It follows literal relative imports and re-exports in src, scripts and tooling, plus v1 manifest entries. Each edge cites a line or JSON pointer. Depth counts hops in either direction from 1 through 5. Computed fetch paths, Python dependencies and test coverage require manual verification. No graph is saved.
+The index reads working copies of tracked files, including newly staged paths. It follows literal relative imports and re-exports in apps/web, scripts and tooling, plus v1 manifest entries. Each edge cites a line or JSON pointer. Depth counts hops in either direction from 1 through 5. Computed fetch paths, Python dependencies and test coverage require manual verification. No graph is saved.
