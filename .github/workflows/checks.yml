@@ -2,6 +2,7 @@ name: Website checks
 on:
   push:
     branches: [main]
+  workflow_dispatch:
   pull_request:
 permissions:
   contents: read
@@ -27,7 +28,10 @@ jobs:
         shell: bash
         run: |
           export BROWSER_PATH="$(command -v google-chrome)"
-          python3 -m http.server 4173 --directory dist &
+          mkdir -p "$RUNNER_TEMP/web"
+          ln -s "$PWD/dist" "$RUNNER_TEMP/web/GovTaxTracker"
+          python3 -m http.server 4173 --directory "$RUNNER_TEMP/web" &
+          export SITE_URL=http://localhost:4173/GovTaxTracker/
           python3 scripts/smoke.py > smoke.log 2>&1 || {
             tail -40 smoke.log | while read -r line; do echo "::error::$line"; done
             exit 1
@@ -50,3 +54,67 @@ jobs:
             /tmp/quick375.png
             /tmp/reader1366.png
             /tmp/reader375.png
+      - name: Save verified production build
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        uses: actions/upload-artifact@v7
+        with:
+          name: web-build
+          path: dist/
+          retention-days: 1
+          if-no-files-found: error
+
+  publish:
+    needs: verify
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    concurrency: github-pages
+    permissions:
+      contents: write
+      pages: write
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: gh-pages
+          path: published
+      - uses: actions/download-artifact@v8
+        with:
+          name: web-build
+          path: build
+      - name: Publish the latest verified main commit
+        id: publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [[ "$(gh api "repos/$GITHUB_REPOSITORY/commits/main" --jq .sha)" != "$GITHUB_SHA" ]]; then
+            echo "Skipping superseded build"
+            exit 0
+          fi
+          test -s build/index.html
+          touch build/.nojekyll
+          echo "$GITHUB_SHA" > build/revision.txt
+          rsync -a --delete --exclude=.git build/ published/
+          cd published
+          git config user.name github-actions[bot]
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A
+          if ! git diff --cached --quiet; then
+            git commit -m "Publish $GITHUB_SHA"
+            git push origin HEAD:gh-pages
+          fi
+          # Token-authenticated pushes do not trigger a Pages build automatically.
+          gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds"
+          echo "deployed=true" >> "$GITHUB_OUTPUT"
+      - name: Verify public revision and homepage
+        if: steps.publish.outputs.deployed == 'true'
+        run: |
+          url=https://kenjarna.github.io/GovTaxTracker
+          for attempt in {1..30}; do
+            if [[ "$(curl -fsSL --max-time 10 "$url/revision.txt?v=$GITHUB_SHA")" == "$GITHUB_SHA" ]] &&
+              curl -fsSL --max-time 10 "$url/?v=$GITHUB_SHA" | cmp - build/index.html; then
+              echo "Published $url/" >> "$GITHUB_STEP_SUMMARY"
+              exit 0
+            fi
+            sleep 10
+          done
+          echo "::error::Could not verify the new version on GitHub Pages"
+          exit 1

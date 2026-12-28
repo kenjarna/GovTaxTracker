@@ -1,5 +1,7 @@
 # GovTaxTracker
 
+[Open the public site](https://kenjarna.github.io/GovTaxTracker/) · [Explore contracts](https://kenjarna.github.io/GovTaxTracker/#contracts)
+
 Explore Indianapolis public spending and vendor filings in a free, responsive website. Use the chart to open a category, search a fund or vendor, and inspect the underlying documents under **Sources**.
 Click or tap a column heading to sort. Select it again to reverse direction.
 
