@@ -2,7 +2,7 @@
 
 ## Unreleased
 - Removed the retired iOS project and expanded ignore rules for local settings, caches and review media.
-- Added a US coverage map with Indiana as the only available state and a direct link to Indianapolis.
+- Added a US coverage map with Indiana as the only available state and a state-level zoom with county boundaries and an Indianapolis city marker. Coverage labels and teal highlights describe data availability.
 
 ## React migration (PR #14)
 - Toggle ascending and descending order from spending and contract headings. The headings replace the sort dropdown on desktop and mobile.
