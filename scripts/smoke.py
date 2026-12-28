@@ -1,13 +1,18 @@
 """Run against a local static server on port 8000."""
+import os
 from pathlib import Path
 from playwright.sync_api import sync_playwright
 
 base = 'http://127.0.0.1:8000/'
 with sync_playwright() as pw:
-    browser = pw.chromium.launch(executable_path='/usr/bin/chromium' if Path('/usr/bin/chromium').exists() else None, args=['--no-sandbox'])
+    browser = pw.chromium.launch(executable_path=os.getenv('BROWSER_PATH') or (
+        '/usr/bin/chromium' if Path('/usr/bin/chromium').exists() else None
+    ), args=['--no-sandbox'])
     for width in (1366, 375):
+        print('Testing width',width,flush=True)
         page = browser.new_page(viewport=dict(width=width, height=920))
         requests, errors = [], []
+        page.set_default_timeout(8000)
         page.on('request', lambda req: requests.append(req.url))
         page.on('pageerror', lambda err: errors.append(err))
 

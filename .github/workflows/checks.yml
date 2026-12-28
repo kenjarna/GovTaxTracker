@@ -1,5 +1,8 @@
 name: Website checks
-on: [push, pull_request]
+on:
+  push:
+    branches: [main]
+  pull_request:
 permissions:
   contents: read
 jobs:
@@ -11,8 +14,11 @@ jobs:
           (cd site/data && sha256sum -c SHA256SUMS)
           python3 scripts/prepare.py
           git diff --exit-code -- site/data/indy.json
-      - run: |
-          python3 -m pip install playwright
-          python3 -m playwright install --with-deps chromium
+      - name: Install browser test driver
+        run: python3 -m pip install playwright
+      - name: Test in runner Chrome
+        shell: bash
+        run: |
+          export BROWSER_PATH="$(command -v google-chrome)"
           python3 -m http.server 8000 --directory site &
-          python3 scripts/smoke.py
+          python3 scripts/smoke.py 2>&1 | tee -a "$GITHUB_STEP_SUMMARY"
