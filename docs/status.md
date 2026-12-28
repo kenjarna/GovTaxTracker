@@ -4,6 +4,8 @@ Last reviewed 2026-12-28 · Indianapolis prototype merged in [#6](https://github
 
 ## Developer tooling
 
+Offline processing runs in the `services/data` workspace (#43). The scripts directory keeps the existing command entry points and independent browser checks.
+
 The React app is an npm workspace under `apps/web` (#42). Root commands still build to `dist/` and use the shared `site/` assets.
 
 Offline discovery and scoped agent instructions (#35) cover the current checkout. Local publication and rollback (#40) use the versioned manifest. The live app still consumes committed data.

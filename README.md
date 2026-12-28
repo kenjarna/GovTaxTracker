@@ -11,6 +11,8 @@ Start on the US map and select Indiana to zoom into its counties, then select In
 
 [Repository discovery](docs/setup.md#repository-discovery) · [Manual publication](docs/setup.md#manual-publication-and-recovery)
 
+The `services/data` workspace prepares saved reports and validates local releases. Run `npm run test:producer` to check it independently.
+
 ## Quick start
 
 Use Node.js 24 and npm from the repository root.

@@ -1,0 +1,15 @@
+{
+  "name": "@govtaxtracker/data",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "ajv": "^8.21.0",
+    "ajv-formats": "^3.0.1"
+  },
+  "devDependencies": {
+    "vitest": "^4.1.12"
+  },
+  "scripts": {
+    "test": "vitest run"
+  }
+}
