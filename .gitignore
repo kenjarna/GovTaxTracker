@@ -1,8 +1,39 @@
-.venv/
+# npm, Vite and TypeScript outputs
+node_modules/
+/dist/
+.vite/
+.vite-temp/
+*.tsbuildinfo
+*.log
 
-# Local PR review media
+# Local configuration (keep shareable templates)
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Python tooling
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+
+# Test results and local PR media
+/coverage/
+/test-results/
+/playwright-report/
+/blob-report/
+/screenshots/
 /docs/demos/
 /demos/
 
-node_modules/
-dist/
+# Editor and operating system metadata
+.idea/
+.vscode/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+xcuserdata/
+DerivedData/
