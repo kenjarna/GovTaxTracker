@@ -15,3 +15,5 @@ From the repository root run `python3 -m http.server 8000 --directory site` and 
 ## Contributing
 
 Pick a milestone issue, create a branch, run the checks and open a pull request linking the issue. Update the status report, changelog and affected instructions in the same PR. See [working conventions](AGENTS.md).
+
+In Contracts, click the eye to inspect a filing. Search for Schmidt to try the first-page previews and PDF downloads. Gray download icons mark unavailable documents.

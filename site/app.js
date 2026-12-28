@@ -48,9 +48,29 @@ function overview(){
 function page(title,desc,content){
   main.innerHTML = `<div class="wrap body"><small>INDIANAPOLIS CONSOLIDATED CITY</small><h1>${title}</h1><p>${desc}</p>${content}</div>`
 }
+const documents = new Map([['87761','22751'], ['88225','22751-A1']])
+const eye = '<path d="M2 12Q12 -4 22 12Q12 28 2 12Z"/><circle cx="12" cy="12" r="3"/>'
+const download = '<path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/>'
+function icon(path){
+  return `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${path}</svg>`
+}
+function contractRow(r, amendment){
+  const file = documents.get(r.id)
+  const number = r.file.replace('.pdf','')
+  const label = escapeText(r.vendor)+' '+number
+  const action = file
+    ? `<a class="action" href="data/${file}.pdf" download title="Download PDF" aria-label="Download PDF for ${label}">${icon(download)}</a>`
+    : `<button class="action" disabled title="PDF unavailable" aria-label="PDF unavailable for ${label}">${icon(download)}</button>`
+  return `<div class="filing">
+    <button class="summary" aria-haspopup="dialog" aria-label="Quick view for ${label}, signed ${r.signed}, estimated cost ${r.estimate}">
+      <b>${escapeText(r.vendor)}<sub>${number}${amendment(r)?' · Amendment':''}</sub></b>
+      <span>${r.signed}</span><strong>${r.estimate}</strong>
+      <span class="action" title="Quick view">${icon(eye)}</span>
+    </button>${action}</div>`
+}
 function explorer(isContract,category){
   const options = isContract ? ['All filings','Agreements','Amendments'] : ['All categories',...groups.map(g=>g[1])]
-  const headings = isContract ? ['Vendor','Signed','Estimated cost'] : ['Expense','Fund','Amount']
+  const headings = isContract ? ['Vendor','Signed','Estimated cost','Actions'] : ['Expense','Fund','Amount']
   const data = isContract ? contracts : spending
   page(isContract?'Vendor contracts':'Spending by fund', isContract?
     '14 selected 2026 filings. Estimates may include earlier agreement amounts. Actual payments are unknown.':
@@ -58,7 +78,7 @@ function explorer(isContract,category){
     `<section><div class="filters"><input aria-label="Search records" type="search" placeholder="Search ${isContract?'vendor or contract number':'fund, expense or code'}">
     <select aria-label="Filter">${options.map(o=>`<option>${o}</option>`).join('')}</select>
     <select aria-label="Sort"><option>Highest amount</option><option>Lowest amount</option><option>${isContract?'Vendor':'Expense'} A–Z</option></select></div>
-    <p id="count" aria-live="polite"></p><div class="row head">${headings.map(h=>'<b>'+h+'</b>').join('')}</div>
+    <p id="count" aria-live="polite"></p><div class="${isContract?'filingHead':'row'} head">${headings.map(h=>'<b>'+h+'</b>').join('')}</div>
     <div id="results"></div><div class="line"><button id="prev">← Previous</button><span id="pages"></span><button id="next">Next →</button></div></section>
     <a href="#sources">Sources and downloads ↗</a>`)
   const [filter,sort] = document.querySelectorAll('select')
@@ -75,10 +95,12 @@ function explorer(isContract,category){
     rows.sort((a,b)=>sort.selectedIndex===2 ? name(a).localeCompare(name(b)) :
       (amount(b)-amount(a))*(sort.selectedIndex===1?-1:1))
     $('#count').textContent = rows.length+' records'+(isContract?'':' · '+money(sum(rows)))
+    if (isContract) $('#count').textContent += ' · Gray downloads indicate unavailable PDFs.'
     const slice = rows.slice(index,index+10)
-    $('#results').innerHTML = slice.map(r=>`<button class="row"><b>${escapeText(name(r))}<sub>${isContract? r.file.replace('.pdf','')+(amendment(r)?' · Amendment':''):r.code}</sub></b>
-      <span>${escapeText(isContract?r.signed:r.fund)}</span><strong>${isContract?r.estimate:money(r.cents)} ›</strong></button>`).join('') || '<p>No matches. Try another search or filter.</p>'
-    document.querySelectorAll('#results button').forEach((el,i)=>el.onclick=()=>details(slice[i]))
+    $('#results').innerHTML = slice.map(r=>isContract ? contractRow(r, amendment) :
+      `<button class="row"><b>${escapeText(r.item)}<sub>${r.code}</sub></b>
+      <span>${escapeText(r.fund)}</span><strong>${money(r.cents)} ›</strong></button>`).join('') || '<p>No matches. Try another search or filter.</p>'
+    document.querySelectorAll('#results button:enabled').forEach((el,i)=>el.onclick=()=>details(slice[i]))
     $('#prev').disabled=index===0
     $('#next').disabled=index+10>=rows.length
     $('#pages').textContent=rows.length ? 'Page '+(index/10+1)+' of '+Math.ceil(rows.length/10):''
@@ -96,7 +118,17 @@ function details(r){
     ${r.file?.startsWith('22751')?`<h3>FYI Center building assessment</h3><p>Marion Superior Court put Schmidt in charge of the 3D scan. Amendment 1 raised the scan allowance from $2,500 to $10,000. The agreement estimate rose from $33,500 to $41,000 (+22.4%).</p>
     <p><a download href="data/22751.pdf">Agreement ↓</a> · <a download href="data/22751-A1.pdf">Amendment ↓</a></p>`:''}
     <a href="#sources" onclick="this.closest('dialog').close()">View sources ↗</a>`
+  const file = documents.get(r.id)
+  dialog.classList.toggle('preview', Boolean(file))
+  if(file){
+    $('article h2').insertAdjacentHTML('afterend',`
+      <div class="line"><b>${file}.pdf · Page 1</b><a href="data/${file}.pdf" download>Download PDF ↓</a></div>
+      <a href="data/${file}.pdf" target="_blank" rel="noopener"><img src="data/${file}.jpg" alt="First page of ${file}. Open full PDF in a new tab"></a>`)
+  } else if(r.vendor){
+    $('article h2').insertAdjacentHTML('afterend','<p>This PDF is unavailable in the local archive.</p>')
+  }
   dialog.showModal()
+  dialog.scrollTop = 0
 }
 function sources(){
   const gateway='https://gateway.ifionline.org/'

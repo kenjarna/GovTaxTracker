@@ -37,9 +37,22 @@ with sync_playwright() as pw:
         check()
         page.click('a[href="#contracts"]')
         page.wait_for_selector('input[placeholder*="vendor"]')
+        page.wait_for_selector('.filing button:disabled')
+        page.click('.summary')
+        assert 'unavailable' in page.inner_text('article')
+        page.keyboard.press('Escape')
         page.fill('input','Schmidt')
         assert '2 records' in page.inner_text('#count')
-        page.click('#results button:first-child')
+        for link in page.locator('.filing a[download]').all():
+            with page.expect_download() as event:
+                link.click()
+            assert event.value.path().read_bytes() == (Path('site')/link.get_attribute('href')).read_bytes()
+        assert page.locator('.filing a[download]').count() == 2
+        page.screenshot(path=f'/tmp/contracts{width}.png')
+        page.locator('.summary .action').first.click()
+        page.wait_for_function("document.querySelector('dialog img')?.naturalWidth > 0")
+        assert page.locator('dialog img').get_attribute('src') == 'data/22751-A1.jpg'
+        page.screenshot(path=f'/tmp/quick{width}.png')
         assert '22.4%' in page.inner_text('article')
         page.keyboard.press('Escape')
         check()

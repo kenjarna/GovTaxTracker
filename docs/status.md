@@ -9,6 +9,7 @@ Last reviewed 2026-12-28 · Indianapolis web prototype · Initial implementation
 3. Review phone and desktop layouts before expanding coverage.
 
 ## Implemented in the first branch
+- [#7](https://github.com/kenjarna/GovTaxTracker/issues/7) [Contract actions demo](demos/contracts.gif). All 14 filings have quick views. Two have archived PDFs.
 
 - [#1](https://github.com/kenjarna/GovTaxTracker/issues/1) Local files and verified 861-row city extract.
 - [#2](https://github.com/kenjarna/GovTaxTracker/issues/2) Overview, spending, filings, record details and source library.

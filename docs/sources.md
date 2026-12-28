@@ -15,3 +15,5 @@ The pipe-delimited financial report has 861 selected rows totaling $2,542,862,00
 Select Indianapolis Consolidated City (2425). The snapshot captured 14 filings from the last page (126) of 6,264 results. contracts.json retains the public listing fields and attachment filenames. Browser form state and temporary request files are excluded. Page numbers may change. Match by vendor, signature date and filename.
 
 Schmidt Associates records 87761 and 88225 supplied 22751.pdf and 22751-A1.pdf (original filename 22751 A1.pdf). Amendment 1 page 1 explains the $7,500 scan increase. The 22.4% change uses $33,500 as the denominator. Other amendment labels rely on filename suffixes. No spending rows are attributed to these contracts.
+
+The two local JPEG previews are page one of their matching archived PDFs, generated with pdftoppm -singlefile -scale-to 1080 -jpeg.
