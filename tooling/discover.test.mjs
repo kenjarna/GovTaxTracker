@@ -39,3 +39,17 @@ it("connects reports to their files with manifest evidence", () => {
     }),
   );
 });
+
+it("finds workspace guidance and model consumers after relocation", () => {
+  const { guides, edges } = JSON.parse(
+    execFileSync(
+      process.execPath,
+      ["tooling/discover.mjs", "apps/web/src/model.ts", "--json"],
+      { encoding: "utf8" },
+    ),
+  );
+  expect(guides).toContain("apps/web/AGENTS.md");
+  expect(edges).toContainEqual(
+    expect.objectContaining({ from: "apps/web/src/model.test.ts" }),
+  );
+});
