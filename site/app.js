@@ -50,6 +50,7 @@ function page(title,desc,content){
 }
 const documents = new Map([['87761','22751'], ['88225','22751-A1']])
 const eye = '<path d="M2 12Q12 -4 22 12Q12 28 2 12Z"/><circle cx="12" cy="12" r="3"/>'
+const documentIcon = '<path d="M5 2h9l5 5v15H5zM14 2v6h5M9 12h6M9 16h6"/>'
 const download = '<path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/>'
 function icon(path){
   return `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${path}</svg>`
@@ -58,6 +59,9 @@ function contractRow(r, amendment){
   const file = documents.get(r.id)
   const number = r.file.replace('.pdf','')
   const label = escapeText(r.vendor)+' '+number
+  const reader = file
+    ? `<a class="action" href="data/${file}.pdf" target="_blank" rel="noopener" title="Read PDF in a new tab" aria-label="Read PDF for ${label} in a new tab">${icon(documentIcon)}</a>`
+    : `<button class="action" disabled title="PDF unavailable" aria-label="No PDF to read for ${label}">${icon(documentIcon)}</button>`
   const action = file
     ? `<a class="action" href="data/${file}.pdf" download title="Download PDF" aria-label="Download PDF for ${label}">${icon(download)}</a>`
     : `<button class="action" disabled title="PDF unavailable" aria-label="PDF unavailable for ${label}">${icon(download)}</button>`
@@ -66,7 +70,7 @@ function contractRow(r, amendment){
       <b>${escapeText(r.vendor)}<sub>${number}${amendment(r)?' · Amendment':''}</sub></b>
       <span>${r.signed}</span><strong>${r.estimate}</strong>
       <span class="action" title="Quick view">${icon(eye)}</span>
-    </button>${action}</div>`
+    </button>${reader}${action}</div>`
 }
 function explorer(isContract,category){
   const options = isContract ? ['All filings','Agreements','Amendments'] : ['All categories',...groups.map(g=>g[1])]
@@ -95,7 +99,7 @@ function explorer(isContract,category){
     rows.sort((a,b)=>sort.selectedIndex===2 ? name(a).localeCompare(name(b)) :
       (amount(b)-amount(a))*(sort.selectedIndex===1?-1:1))
     $('#count').textContent = rows.length+' records'+(isContract?'':' · '+money(sum(rows)))
-    if (isContract) $('#count').textContent += ' · Gray downloads indicate unavailable PDFs.'
+    if (isContract) $('#count').textContent += ' · Select the document icon to read a PDF in a new tab. Gray icons mean the PDF is unavailable.'
     const slice = rows.slice(index,index+10)
     $('#results').innerHTML = slice.map(r=>isContract ? contractRow(r, amendment) :
       `<button class="row"><b>${escapeText(r.item)}<sub>${r.code}</sub></b>

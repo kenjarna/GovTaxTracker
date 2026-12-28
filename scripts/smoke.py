@@ -43,6 +43,16 @@ with sync_playwright() as pw:
         page.keyboard.press('Escape')
         page.fill('input','Schmidt')
         assert '2 records' in page.inner_text('#count')
+        readers = page.locator('.filing a[target="_blank"]')
+        assert readers.count() == 2
+        for link, filename in zip(readers.all(), ['22751-A1.pdf', '22751.pdf']):
+            with page.expect_popup() as popup:
+                link.click()
+            tab = popup.value
+            tab.wait_for_url(base + 'data/' + filename)
+            assert tab.evaluate('document.contentType') == 'application/pdf'
+            tab.close()
+        check()
         for link in page.locator('.filing a[download]').all():
             with page.expect_download() as event:
                 link.click()
