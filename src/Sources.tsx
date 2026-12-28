@@ -68,7 +68,7 @@ export function Sources() {
       ))}
       <h2>Map boundaries</h2>
       <p>
-        State outlines come from the{" "}
+        State and county outlines come from the{" "}
         <a href="https://github.com/topojson/us-atlas">US Atlas</a> Albers map
         based on US Census Bureau boundaries.{" "}
         <a href="map-licenses.txt">Map licenses</a>
