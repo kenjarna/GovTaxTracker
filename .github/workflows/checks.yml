@@ -40,6 +40,8 @@ jobs:
           retention-days: 14
           if-no-files-found: error
           path: |
+            /tmp/map1366.png
+            /tmp/map375.png
             /tmp/overview1366.png
             /tmp/sorting1366.png
             /tmp/sorting375.png

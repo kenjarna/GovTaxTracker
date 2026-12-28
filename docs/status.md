@@ -10,6 +10,7 @@ Last reviewed 2026-12-28 · Indianapolis prototype merged in [#6](https://github
 - [#13](https://github.com/kenjarna/GovTaxTracker/issues/13) Verify exact financial totals with Vitest and run browser checks against dist. CI retains PR screenshots for 14 days.
 
 ## Resume here
+- [#20](https://github.com/kenjarna/GovTaxTracker/issues/20) Select Indiana from the landing map or use Overview for Indianapolis. Gray states have no records.
 
 1. Check [open pull requests](https://github.com/kenjarna/GovTaxTracker/pulls) and [milestone progress](https://github.com/kenjarna/GovTaxTracker/milestones). GitHub tracks merge and issue closure.
 2. Follow [setup](setup.md). Open Overview, toggle transfers and select a category. Search Contracts for Schmidt and compare the PDFs.

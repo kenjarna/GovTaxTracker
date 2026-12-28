@@ -2,6 +2,7 @@
 
 ## Unreleased
 - Removed the retired iOS project and expanded ignore rules for local settings, caches and review media.
+- Added a US coverage map with Indiana as the only available state and a direct link to Indianapolis.
 
 ## React migration (PR #14)
 - Toggle ascending and descending order from spending and contract headings. The headings replace the sort dropdown on desktop and mobile.

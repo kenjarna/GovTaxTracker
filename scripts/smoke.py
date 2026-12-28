@@ -23,6 +23,12 @@ with sync_playwright() as pw:
             assert not errors, errors
 
         page.goto(base)
+        page.wait_for_selector('.geography a')
+        assert page.locator('.geography a').count() == 1
+        assert page.locator('.unavailable').count() == 50
+        page.screenshot(path=f'/tmp/map{width}.png')
+        check()
+        page.click('.geography circle' if width > 810 else '.locality a')
         page.wait_for_selector('.ring')
         page.screenshot(path=f'/tmp/overview{width}.png')
         assert page.inner_text('.ring strong') == '$1.795B'
