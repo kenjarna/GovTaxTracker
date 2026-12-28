@@ -1,9 +1,9 @@
-"""Run against a local static server on port 8000."""
+"""Run against a local static server on port 4173."""
 import os
 from pathlib import Path
 from playwright.sync_api import sync_playwright
 
-base = 'http://127.0.0.1:8000/'
+base = os.getenv('SITE_URL', 'http://localhost:4173/')
 with sync_playwright() as pw:
     browser = pw.chromium.launch(executable_path=os.getenv('BROWSER_PATH') or (
         '/usr/bin/chromium' if Path('/usr/bin/chromium').exists() else None
@@ -35,15 +35,36 @@ with sync_playwright() as pw:
         page.select_option('select:first-of-type', index=0)
         assert '861 records' in page.inner_text('#count')
         page.click('#next')
+        page.get_by_text('Page 2 of 87',exact=True).wait_for()
+        assert page.locator('.filters select').count() == 1
+        page.locator('.sort-heading').last.click()
+        page.get_by_text('Page 1 of 87',exact=True).wait_for()
+        assert '$0.71' in page.locator('#results strong').first.inner_text()
         check()
+        for heading in page.locator('.sort-heading').all():
+            heading.click()
+            assert 'sorted ascending' in heading.get_attribute('aria-label')
+            heading.press('Enter')
+            assert 'sorted descending' in heading.get_attribute('aria-label')
         page.click('a[href="#contracts"]')
         page.wait_for_selector('input[placeholder*="vendor"]')
         page.wait_for_selector('.filing button:disabled')
+        assert page.locator('.filters select').count() == 1
+        for date in ['09/15/2026', '12/16/2026']:
+            page.locator('.sort-heading').nth(1).click()
+            assert date in page.locator('.summary').first.inner_text()
+        page.screenshot(path=f'/tmp/sorting{width}.png')
+        page.locator('.sort-heading').last.click()
+        page.locator('.sort-heading').last.click()
         page.click('.summary')
         assert 'unavailable' in page.inner_text('article')
         page.keyboard.press('Escape')
         page.fill('input','Schmidt')
         assert '2 records' in page.inner_text('#count')
+        page.select_option('select:first-of-type',label='Amendments')
+        assert '1 record ' in page.inner_text('#count')
+        assert '$41,000.00' in page.inner_text('#results')
+        page.select_option('select:first-of-type', index=0)
         readers = page.locator('.filing a[target="_blank"]')
         assert readers.count() == 2
         for link, filename in zip(readers.all(), ['22751-A1.pdf', '22751.pdf']):

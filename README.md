@@ -1,12 +1,22 @@
 # GovTaxTracker
 
 Explore Indianapolis public spending and vendor filings in a free, responsive website. Use the chart to open a category, search a fund or vendor, and inspect the underlying documents under **Sources**.
+Click or tap a column heading to sort. Select it again to reverse direction.
 
 [Project status](docs/status.md) · [Install and test](docs/setup.md) · [Changelog](CHANGELOG.md) · [Milestones](https://github.com/kenjarna/GovTaxTracker/milestones) · [Open issues](https://github.com/kenjarna/GovTaxTracker/issues)
 
 ## Quick start
 
-From the repository root run `python3 -m http.server 8000 --directory site` and open http://localhost:8000. No database, API key, package installation or Gateway requests are needed. Serve only the site directory. The original SwiftUI scaffold is inactive and excluded from the site.
+Use Node.js 24 and npm from the repository root.
+
+```sh
+npm ci
+npm run dev
+```
+
+Open the local URL Vite prints. Run `npm test` for Vitest and `npm run build` for TypeScript checks and a static production build in `dist/`. No database, API keys or Gateway calls are required.
+
+React Router preserves hash links like `#contracts`. React components and typed financial calculations live in `src/`. TanStack Table handles filtering, sorting and pagination. The PDF reader loads its local decoder assets on demand. Vite copies the public files in `site/` into the build. The original SwiftUI scaffold remains inactive.
 
 ## Data
 

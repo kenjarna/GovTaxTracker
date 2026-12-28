@@ -1,14 +1,20 @@
 # Project status
 
-Last reviewed 2026-12-28 · Indianapolis web prototype · Initial implementation prepared for review. No production deployment.
+Last reviewed 2026-12-28 · Indianapolis prototype merged in [#6](https://github.com/kenjarna/GovTaxTracker/pull/6). React migration under review. No production deployment.
+
+## React and TypeScript migration
+- [#15](https://github.com/kenjarna/GovTaxTracker/issues/15) Use column headings on desktop and mobile to sort records by name, fund, signing date or amount in both directions.
+
+- [#12](https://github.com/kenjarna/GovTaxTracker/issues/12) Vite, React Router, TanStack Table and strict TypeScript for the app. The existing PDF.js canvas controller stays in JavaScript.
+- [#13](https://github.com/kenjarna/GovTaxTracker/issues/13) Verify exact financial totals with Vitest and run browser checks against dist. CI retains PR screenshots for 14 days.
 
 ## Resume here
 
 1. Check [open pull requests](https://github.com/kenjarna/GovTaxTracker/pulls) and [milestone progress](https://github.com/kenjarna/GovTaxTracker/milestones). GitHub tracks merge and issue closure.
-2. [Review PR #6](https://github.com/kenjarna/GovTaxTracker/pull/6) or follow [setup](setup.md). Open Overview, toggle transfers and select a category. Search Contracts for Schmidt and compare the PDFs.
+2. Follow [setup](setup.md). Open Overview, toggle transfers and select a category. Search Contracts for Schmidt and compare the PDFs.
 3. Review phone and desktop layouts before expanding coverage.
 
-## Implemented in the first branch
+## Merged prototype
 - [#11](https://github.com/kenjarna/GovTaxTracker/issues/11) Keep review media on PRs. Screenshot artifacts expire after 14 days.
 - [#10](https://github.com/kenjarna/GovTaxTracker/issues/10) Restored scanned contract images and added outside-click dismissal for the reader and quick view.
 - [#9](https://github.com/kenjarna/GovTaxTracker/issues/9) In-page contract reader. New tab from #8 remains available in the toolbar.

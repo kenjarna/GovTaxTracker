@@ -1,6 +1,11 @@
 # Changelog
 
 ## Unreleased
+- Toggle ascending and descending order from spending and contract headings. The headings replace the sort dropdown on desktop and mobile.
+- Migrated the web interface to React and TypeScript with Vite. Use npm ci and npm run dev for local development.
+- Added Vitest coverage and browser checks against the production build.
+
+## Indianapolis prototype (PR #6)
 - Moved review screenshots out of the source tree and into temporary PR artifacts.
 - Fixed blank JPEG 2000 scans and enabled outside-click dismissal for the top dialog.
 - Read archived contracts in a scrollable PDF dialog with zoom, page controls, fullscreen layout and optional new-tab access.
