@@ -14,6 +14,7 @@ with sync_playwright() as pw:
         requests, errors = [], []
         page.set_default_timeout(8000)
         page.on('request', lambda req: requests.append(req.url))
+        page.on('console', lambda msg: errors.append(msg.text) if 'Unable to decode image' in msg.text else None)
         page.on('pageerror', lambda err: errors.append(err))
 
         def check():
@@ -49,7 +50,11 @@ with sync_playwright() as pw:
             link.scroll_into_view_if_needed()
             scroll = page.evaluate('scrollY')
             link.click()
-            page.wait_for_selector('.sheets canvas[width]')
+            first = page.wait_for_selector('.sheets [data-page="1"] canvas[data-rendered]')
+            assert first.evaluate("""canvas => {
+                const pixels = canvas.getContext('2d').getImageData(0,0,canvas.width,canvas.height).data
+                return pixels.some((v,i) => i%4===0 && v<128 && pixels[i+3]>0)
+            }""")
             total = 7 if 'A1' in filename else 20
             assert page.inner_text('#position') == f'Page 1 of {total}'
             page.click('#forward')
@@ -85,7 +90,16 @@ with sync_playwright() as pw:
         assert page.locator('dialog img').get_attribute('src') == 'data/22751-A1.jpg'
         page.screenshot(path=f'/tmp/quick{width}.png')
         assert '22.4%' in page.inner_text('article')
-        page.keyboard.press('Escape')
+        if width > 720:
+            page.click('article img')
+            page.wait_for_selector('.reader canvas[data-rendered]')
+            page.click('#reader-title')
+            assert page.is_visible('.reader')
+            page.mouse.click(5, 5)
+            page.wait_for_selector('.reader', state='detached')
+            assert page.is_visible('article')
+        page.mouse.click(5, 5)
+        page.wait_for_selector('dialog[open]', state='detached')
         check()
         page.click('nav a[href="#sources"]')
         page.wait_for_selector('.source')

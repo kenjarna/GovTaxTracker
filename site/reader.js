@@ -1,3 +1,24 @@
+export function enableDismissal(dialog) {
+  if ('closedBy' in dialog) {
+    dialog.closedBy = 'any'
+    return
+  }
+  // Older browsers retarget backdrop events to the dialog itself.
+  function outside(event) {
+    const box = dialog.getBoundingClientRect()
+    return event.target === dialog && (event.clientX < box.left || event.clientX >= box.right ||
+      event.clientY < box.top || event.clientY >= box.bottom)
+  }
+  let startedOutside = false
+  dialog.addEventListener('pointerdown', event => {
+    startedOutside = event.button === 0 && outside(event)
+  })
+  dialog.addEventListener('click', event => {
+    if (startedOutside && outside(event)) dialog.close()
+    startedOutside = false
+  })
+}
+
 // Keep the original PDF links usable even if the rendering engine cannot load.
 export function readPDF(link) {
   const reader = document.createElement('dialog')
@@ -34,6 +55,7 @@ export function readPDF(link) {
   find('#reader-identity').textContent = 'CONTRACT  /  ' + filename
   reader.querySelectorAll('a').forEach(a => a.href = link.href)
   document.body.append(reader)
+  enableDismissal(reader)
   reader.showModal()
 
   let task, observer, current = 0, zoom = 100
@@ -88,7 +110,11 @@ export function readPDF(link) {
     const pdfjs = await import('./vendor/pdfjs/pdf.min.mjs')
     if (!reader.open) return
     pdfjs.GlobalWorkerOptions.workerSrc = new URL('./vendor/pdfjs/pdf.worker.min.mjs',import.meta.url).href
-    task = pdfjs.getDocument({url:link.href, isEvalSupported:false})
+    task = pdfjs.getDocument({
+      url: link.href,
+      wasmUrl: new URL('./vendor/pdfjs/wasm/', import.meta.url).href,
+      isEvalSupported: false
+    })
     const pdf = await task.promise
     if (!reader.open) return
     const first = await pdf.getPage(1)
@@ -113,7 +139,9 @@ export function readPDF(link) {
           canvas.height = viewport.height
           target.style.aspectRatio = viewport.width+'/'+viewport.height
           target.renderTask = page.render({canvasContext:canvas.getContext('2d'),viewport})
-          return target.renderTask.promise
+          return target.renderTask.promise.then(() => {
+            canvas.dataset.rendered = 'true'
+          })
         }).catch(() => {
           if (canvas.isConnected) target.textContent = 'Page unavailable. Open the original in a new tab.'
         })

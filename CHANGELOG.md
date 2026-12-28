@@ -1,6 +1,7 @@
 # Changelog
 
 ## Unreleased
+- Fixed blank JPEG 2000 scans and enabled outside-click dismissal for the top dialog.
 - Read archived contracts in a scrollable PDF dialog with zoom, page controls, fullscreen layout and optional new-tab access.
 - Added contract quick views and direct PDF downloads for archived filings.
 

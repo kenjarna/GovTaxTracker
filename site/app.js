@@ -1,7 +1,8 @@
-import {readPDF} from './reader.js'
+import {readPDF, enableDismissal} from './reader.js'
 const $ = selector => document.querySelector(selector)
 const main = $('#main')
 const dialog = $('dialog')
+enableDismissal(dialog)
 dialog.onclose = () => { document.querySelector("article").replaceChildren() }
 $('#close').onclick = () => dialog.close()
 const money = cents => (cents / 100).toLocaleString('en-US', {style:'currency', currency:'USD'})
