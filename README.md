@@ -9,6 +9,8 @@ Click or tap a column heading to sort. Select it again to reverse direction.
 
 Start on the US map and select Indiana to zoom into its counties, then select Indianapolis for city records. Use `#overview` to skip the map.
 
+[Repository discovery](docs/setup.md#repository-discovery) · [Manual publication](docs/setup.md#manual-publication-and-recovery)
+
 ## Quick start
 
 Use Node.js 24 and npm from the repository root.

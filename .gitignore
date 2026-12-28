@@ -37,3 +37,13 @@ __pycache__/
 Thumbs.db
 xcuserdata/
 DerivedData/
+
+# Locally staged publication releases
+/.publication/
+
+# Local investigation and planning
+/.scratch/
+/.agent-cache/
+/plans/
+/docs/plans/
+/tmp/

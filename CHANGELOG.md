@@ -1,6 +1,7 @@
 # Changelog
 
 ## Unreleased
+- Added offline repository discovery, scoped agent instructions, a versioned Indianapolis data contract, and local validation, publication and rollback commands.
 - Published a public GitHub Pages preview and added automatic publication of verified main builds.
 - Removed the retired iOS project and expanded ignore rules for local settings, caches and review media.
 - Added a US coverage map with Indiana as the only available state and a state-level zoom with county boundaries and an Indianapolis city marker. Coverage labels and teal highlights describe data availability.

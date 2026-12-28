@@ -2,6 +2,10 @@
 
 Last reviewed 2026-12-28 · Indianapolis prototype merged in [#6](https://github.com/kenjarna/GovTaxTracker/pull/6). React migration merged in [#14](https://github.com/kenjarna/GovTaxTracker/pull/14). [Public preview](https://kenjarna.github.io/GovTaxTracker/) published from dd294c1. **Issue [#18](https://github.com/kenjarna/GovTaxTracker/issues/18)** adds automatic publication after checks pass on main.
 
+## Developer tooling
+
+Offline discovery and scoped agent instructions (#35) cover the current checkout. Local publication and rollback (#40) use the versioned manifest. The live app still consumes committed data.
+
 ## React and TypeScript migration
 - [#16](https://github.com/kenjarna/GovTaxTracker/issues/16) Retire the iOS scaffold and exclude local development artifacts.
 - [#15](https://github.com/kenjarna/GovTaxTracker/issues/15) Use column headings on desktop and mobile to sort records by name, fund, signing date or amount in both directions.
@@ -10,7 +14,7 @@ Last reviewed 2026-12-28 · Indianapolis prototype merged in [#6](https://github
 - [#13](https://github.com/kenjarna/GovTaxTracker/issues/13) Verify exact financial totals with Vitest and run browser checks against dist. CI retains PR screenshots for 14 days.
 
 ## Resume here
-- [#20](https://github.com/kenjarna/GovTaxTracker/issues/20) Select Indiana from the landing map, then select the Indianapolis marker or city link. Teal denotes available records; county boundaries do not imply county-level coverage. Overview remains a shortcut. Drill-down changes await CI and visual review.
+- [#20](https://github.com/kenjarna/GovTaxTracker/issues/20) Select Indiana from the landing map, then select the Indianapolis marker or city link. Teal denotes available records; county boundaries do not imply county-level coverage. Overview remains a shortcut. Drill-down merged in PR #21.
 
 1. Check [open pull requests](https://github.com/kenjarna/GovTaxTracker/pulls) and [milestone progress](https://github.com/kenjarna/GovTaxTracker/milestones). GitHub tracks merge and issue closure.
 2. Follow [setup](setup.md). Open Overview, toggle transfers and select a category. Search Contracts for Schmidt and compare the PDFs.

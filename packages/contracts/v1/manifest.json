@@ -1,0 +1,54 @@
+{
+  "version": "1.0.0",
+  "jurisdictions": [
+    {
+      "id": "indianapolis",
+      "name": "Indianapolis Consolidated City",
+      "type": "city",
+      "stateFips": "18",
+      "countyFips": [
+        "18097"
+      ]
+    }
+  ],
+  "reports": [
+    {
+      "jurisdictionId": "indianapolis",
+      "kind": "spending",
+      "year": 2025,
+      "coverage": "unknown",
+      "file": "indy.json",
+      "sha256": "ead5a4e36c943030ab4551b8a30154b295a3f8aea96dca7f8a2ee78ad0d9c5ef",
+      "count": 861,
+      "provenance": {
+        "publisher": "Indiana Gateway",
+        "url": "https://gateway.ifionline.org/public/download.aspx",
+        "selection": "Disbursements by Fund, SBOA 49-029.00"
+      },
+      "freshness": {
+        "asOf": "2026-12-28",
+        "lastRefresh": null,
+        "status": "unknown"
+      }
+    },
+    {
+      "jurisdictionId": "indianapolis",
+      "kind": "contracts",
+      "year": 2026,
+      "coverage": "partial",
+      "file": "contracts.json",
+      "sha256": "a24016413941f1f714969b743df825a6c070d55e4a60709161fe6941d376d6c6",
+      "count": 14,
+      "provenance": {
+        "publisher": "Indiana Gateway",
+        "url": "https://gateway.ifionline.org/public/contract-search/",
+        "selection": "Unit 2425, page 126, September–December sample"
+      },
+      "freshness": {
+        "asOf": "2026-12-28",
+        "lastRefresh": null,
+        "status": "unknown"
+      }
+    }
+  ]
+}
