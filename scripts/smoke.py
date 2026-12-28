@@ -55,6 +55,8 @@ with sync_playwright() as pw:
                 const pixels = canvas.getContext('2d').getImageData(0,0,canvas.width,canvas.height).data
                 return pixels.some((v,i) => i%4===0 && v<128 && pixels[i+3]>0)
             }""")
+            if filename == "22751-A1.pdf":
+                page.screenshot(path=f"/tmp/reader{width}.png")
             total = 7 if 'A1' in filename else 20
             assert page.inner_text('#position') == f'Page 1 of {total}'
             page.click('#forward')

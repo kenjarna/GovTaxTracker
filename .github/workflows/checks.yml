@@ -25,3 +25,19 @@ jobs:
             tail -40 smoke.log | while read -r line; do echo "::error::$line"; done
             exit 1
           }
+      - name: Save desktop and mobile screenshots for PR review
+        if: github.event_name == 'pull_request'
+        uses: actions/upload-artifact@v4
+        with:
+          name: pr-review
+          retention-days: 14
+          if-no-files-found: error
+          path: |
+            /tmp/overview1366.png
+            /tmp/overview375.png
+            /tmp/contracts1366.png
+            /tmp/contracts375.png
+            /tmp/quick1366.png
+            /tmp/quick375.png
+            /tmp/reader1366.png
+            /tmp/reader375.png

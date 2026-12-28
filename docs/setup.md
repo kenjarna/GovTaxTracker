@@ -37,3 +37,7 @@ The test expects the server on port 8000 and writes temporary screenshots to /tm
 The static site serves Mozilla PDF.js 5.4.624 locally under site/vendor/pdfjs. The two minified modules come from the build directory of the pdfjs-dist npm package. Keep both modules, the complete wasm directory (including OpenJPEG and its fallback), and their licenses together when updating. No npm install is needed to run the site. Rendering targets the two scanned PDFs. For accessible document tools or unsupported browsers, choose New tab or Download.
 
 To test, search Contracts for Schmidt and click the document icon. Check page navigation, zoom, expanded desktop layout and Escape. The same two results should remain. The phone layout fills the viewport automatically.
+
+## Review screenshots
+
+For pull requests, download the pr-review artifact from the Website checks run. It contains desktop and mobile screenshots for 14 days. Attach walkthroughs directly to the PR or link the artifact. Keep demo files out of Git.

@@ -5,13 +5,14 @@ Last reviewed 2026-12-28 · Indianapolis web prototype · Initial implementation
 ## Resume here
 
 1. Check [open pull requests](https://github.com/kenjarna/GovTaxTracker/pulls) and [milestone progress](https://github.com/kenjarna/GovTaxTracker/milestones). GitHub tracks merge and issue closure.
-2. [Watch the quick demo](demos/pr-6.gif) or follow [setup](setup.md). Open Overview, toggle transfers and select a category. Search Contracts for Schmidt and compare the PDFs.
+2. [Review PR #6](https://github.com/kenjarna/GovTaxTracker/pull/6) or follow [setup](setup.md). Open Overview, toggle transfers and select a category. Search Contracts for Schmidt and compare the PDFs.
 3. Review phone and desktop layouts before expanding coverage.
 
 ## Implemented in the first branch
+- [#11](https://github.com/kenjarna/GovTaxTracker/issues/11) Keep review media on PRs. Screenshot artifacts expire after 14 days.
 - [#10](https://github.com/kenjarna/GovTaxTracker/issues/10) Restored scanned contract images and added outside-click dismissal for the reader and quick view.
-- [#9](https://github.com/kenjarna/GovTaxTracker/issues/9) [In-page contract reader](demos/reader.gif). New tab from #8 remains available in the toolbar.
-- [#7](https://github.com/kenjarna/GovTaxTracker/issues/7) [Contract actions demo](demos/contracts.gif). All 14 filings have quick views. Two have archived PDFs.
+- [#9](https://github.com/kenjarna/GovTaxTracker/issues/9) In-page contract reader. New tab from #8 remains available in the toolbar.
+- [#7](https://github.com/kenjarna/GovTaxTracker/issues/7) Contract actions. All 14 filings have quick views. Two have archived PDFs.
 
 - [#1](https://github.com/kenjarna/GovTaxTracker/issues/1) Local files and verified 861-row city extract.
 - [#2](https://github.com/kenjarna/GovTaxTracker/issues/2) Overview, spending, filings, record details and source library.

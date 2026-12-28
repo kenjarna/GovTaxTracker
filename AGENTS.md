@@ -4,4 +4,4 @@ Read README.md and docs/status.md before starting. Use a GitHub milestone and is
 
 Run docs/setup.md checks. Use saved reports for development and testing. Never query Gateway from the app or CI. For approved refreshes, review public files for sensitive content, preserve originals under versioned paths, record provenance and checksums, and commit sources alongside derived data. Keep estimates, payments and transfers distinct.
 
-For visual changes, embed a quick demo in the PR description showing the changed flow (short GIF, recording or captioned screenshots). For nonvisual changes, include prerequisites, working directory, local commands and expected results. Verify the demo or instructions before review.
+For visual changes, attach a quick demo directly to GitHub or link the temporary PR artifact in the PR description showing the changed flow (short GIF, recording or captioned screenshots). For nonvisual changes, include prerequisites, working directory, local commands and expected results. Never commit demo media. Verify the demo or instructions before review.
