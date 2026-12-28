@@ -20,7 +20,7 @@ export function enableDismissal(dialog) {
 }
 
 // Keep the original PDF links usable even if the rendering engine cannot load.
-export function readPDF(link) {
+export function readPDF(link, vendor) {
   const reader = document.createElement('dialog')
   reader.className = 'reader'
   reader.setAttribute('aria-labelledby', 'reader-title')
@@ -50,8 +50,7 @@ export function readPDF(link) {
   const find = selector => reader.querySelector(selector)
   const sheets = find('.sheets')
   const filename = link.pathname.split('/').pop()
-  find('#reader-title').textContent = link.closest('.filing')?.querySelector('b').firstChild.textContent ||
-    link.closest('article').querySelector('h2').textContent
+  find('#reader-title').textContent = vendor
   find('#reader-identity').textContent = 'CONTRACT  /  ' + filename
   reader.querySelectorAll('a').forEach(a => a.href = link.href)
   document.body.append(reader)
@@ -107,12 +106,13 @@ export function readPDF(link) {
   }
   update()
   async function load(){
-    const pdfjs = await import('./vendor/pdfjs/pdf.min.mjs')
+    const moduleURL = new URL('vendor/pdfjs/pdf.min.mjs',document.baseURI).href
+    const pdfjs = await import(/* @vite-ignore */ moduleURL)
     if (!reader.open) return
-    pdfjs.GlobalWorkerOptions.workerSrc = new URL('./vendor/pdfjs/pdf.worker.min.mjs',import.meta.url).href
+    pdfjs.GlobalWorkerOptions.workerSrc = new URL('./vendor/pdfjs/pdf.worker.min.mjs',document.baseURI).href
     task = pdfjs.getDocument({
       url: link.href,
-      wasmUrl: new URL('./vendor/pdfjs/wasm/', import.meta.url).href,
+      wasmUrl: new URL('./vendor/pdfjs/wasm/', document.baseURI).href,
       isEvalSupported: false
     })
     const pdf = await task.promise

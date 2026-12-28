@@ -3,3 +3,6 @@
 # Local PR review media
 /docs/demos/
 /demos/
+
+node_modules/
+dist/
