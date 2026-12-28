@@ -14,13 +14,20 @@ jobs:
           (cd site/data && sha256sum -c SHA256SUMS)
           python3 scripts/prepare.py
           git diff --exit-code -- site/data/indy.json
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm test
+      - run: npm run build
       - name: Install browser test driver
         run: python3 -m pip install playwright
       - name: Test in runner Chrome
         shell: bash
         run: |
           export BROWSER_PATH="$(command -v google-chrome)"
-          python3 -m http.server 8000 --directory site &
+          python3 -m http.server 4173 --directory dist &
           python3 scripts/smoke.py > smoke.log 2>&1 || {
             tail -40 smoke.log | while read -r line; do echo "::error::$line"; done
             exit 1

@@ -1,14 +1,15 @@
 # Installation and checks
 
-Use Git, Python 3.10+ and a modern browser. Clone the repository and switch to the PR branch when reviewing unmerged work.
+Use Git, Node.js 24 with npm, Python 3.10+ for checks and a modern browser. Clone the repository and switch to the PR branch when reviewing unmerged work.
 
 ```sh
 git clone https://github.com/kenjarna/GovTaxTracker.git
 cd GovTaxTracker
-python3 -m http.server 8000 --directory site
+npm ci
+npm run dev
 ```
 
-Open http://localhost:8000 in the browser. Opening index.html directly prevents local JSON loading. Stop with Ctrl+C. There is no build step or service other than the file server.
+Open the URL printed by Vite (normally http://localhost:5173). Stop with Ctrl+C. The development server reloads component changes. Serve only the generated dist directory for production.
 
 ## Verification
 
@@ -18,9 +19,12 @@ From the repository root in a second terminal, use GNU sha256sum on Linux or sha
 (cd site/data && sha256sum -c SHA256SUMS)
 python3 scripts/prepare.py
 git diff --exit-code -- site/data/indy.json
+npm test
+npm run build
+npm run preview -- --strictPort
 ```
 
-The optional browser tests need Playwright and Chromium. Use the system Chromium at /usr/bin/chromium if present. Otherwise install Playwright's browser.
+Leave preview running and use another terminal at the repository root. The optional browser tests need Playwright and Chromium. Use the system Chromium at /usr/bin/chromium if present. Otherwise install Playwright's browser.
 
 ```sh
 python3 -m venv .venv
@@ -30,11 +34,11 @@ python -m playwright install chromium
 python scripts/smoke.py
 ```
 
-The test expects the server on port 8000 and writes temporary screenshots to /tmp. It checks both viewport sizes, exact transfer totals, paging, search, an amendment and the bytes of all seven downloads.
+The test expects the server on port 4173 (override with SITE_URL including a trailing slash) and writes temporary screenshots to /tmp. It checks both viewport sizes, exact transfer totals, paging, search, an amendment and the bytes of all seven downloads.
 
 ## PDF reader
 
-The static site serves Mozilla PDF.js 5.4.624 locally under site/vendor/pdfjs. The two minified modules come from the build directory of the pdfjs-dist npm package. Keep both modules, the complete wasm directory (including OpenJPEG and its fallback), and their licenses together when updating. No npm install is needed to run the site. Rendering targets the two scanned PDFs. For accessible document tools or unsupported browsers, choose New tab or Download.
+The static site serves Mozilla PDF.js 5.4.624 locally under site/vendor/pdfjs. The two minified modules come from the build directory of the pdfjs-dist npm package. Keep both modules, the complete wasm directory (including OpenJPEG and its fallback), and their licenses together when updating. PDF.js needs no additional install. Rendering targets the two scanned PDFs. For accessible document tools or unsupported browsers, choose New tab or Download.
 
 To test, search Contracts for Schmidt and click the document icon. Check page navigation, zoom, expanded desktop layout and Escape. The same two results should remain. The phone layout fills the viewport automatically.
 

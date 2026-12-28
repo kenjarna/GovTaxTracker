@@ -1,9 +1,9 @@
-"""Run against a local static server on port 8000."""
+"""Run against a local static server on port 4173."""
 import os
 from pathlib import Path
 from playwright.sync_api import sync_playwright
 
-base = 'http://127.0.0.1:8000/'
+base = os.getenv('SITE_URL', 'http://localhost:4173/')
 with sync_playwright() as pw:
     browser = pw.chromium.launch(executable_path=os.getenv('BROWSER_PATH') or (
         '/usr/bin/chromium' if Path('/usr/bin/chromium').exists() else None
@@ -35,6 +35,10 @@ with sync_playwright() as pw:
         page.select_option('select:first-of-type', index=0)
         assert '861 records' in page.inner_text('#count')
         page.click('#next')
+        page.get_by_text('Page 2 of 87',exact=True).wait_for()
+        page.select_option('select:last-of-type', index=1)
+        page.get_by_text('Page 1 of 87',exact=True).wait_for()
+        assert '$0.71' in page.locator('#results strong').first.inner_text()
         check()
         page.click('a[href="#contracts"]')
         page.wait_for_selector('input[placeholder*="vendor"]')
@@ -44,6 +48,10 @@ with sync_playwright() as pw:
         page.keyboard.press('Escape')
         page.fill('input','Schmidt')
         assert '2 records' in page.inner_text('#count')
+        page.select_option('select:first-of-type',label='Amendments')
+        assert '1 record ' in page.inner_text('#count')
+        assert '$41,000.00' in page.inner_text('#results')
+        page.select_option('select:first-of-type', index=0)
         readers = page.locator('.filing a[target="_blank"]')
         assert readers.count() == 2
         for link, filename in zip(readers.all(), ['22751-A1.pdf', '22751.pdf']):
