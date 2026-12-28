@@ -41,6 +41,8 @@ jobs:
           if-no-files-found: error
           path: |
             /tmp/overview1366.png
+            /tmp/sorting1366.png
+            /tmp/sorting375.png
             /tmp/overview375.png
             /tmp/contracts1366.png
             /tmp/contracts375.png

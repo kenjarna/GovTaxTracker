@@ -20,6 +20,20 @@ import {
 import { RecordRow, Details } from "./Records";
 
 const columns: ColumnDef<Entry>[] = [
+  {
+    id: "fund",
+    accessorFn: (r) => (isFiling(r) ? undefined : r.fund),
+    sortingFn: "text",
+  },
+  {
+    id: "signed",
+    accessorFn: (r) => {
+      if (!isFiling(r)) return undefined;
+      const [month, day, year] = r.signed.split("/").map(Number);
+      return Date.UTC(year, month - 1, day);
+    },
+    sortingFn: "basic",
+  },
   { id: "name", accessorFn: name, sortingFn: "text" },
   { id: "amount", accessorFn: amount, sortingFn: "basic" },
   {
@@ -45,19 +59,18 @@ export function Explorer({
   const { category } = useParams();
   const [filter, setFilter] = useState(groups[Number(category)]?.[0] ?? "");
   const [query, setQuery] = useState("");
-  const [sort, setSort] = useState("highest");
+  const [sort, setSort] = useState("amount:desc");
+  const [column, direction] = sort.split(":");
   const [selected, select] = useState<Entry>();
   const state = useMemo(
     () => ({
-      sorting: [
-        { id: sort === "alpha" ? "name" : "amount", desc: sort === "highest" },
-      ],
+      sorting: [{ id: column, desc: direction === "desc" }],
       columnFilters: [
         { id: "category", value: filter },
         { id: "search", value: query.trim() },
       ].filter((f) => f.value),
     }),
-    [sort, filter, query],
+    [column, direction, filter, query],
   );
   const table = useReactTable({
     data: rows,
@@ -69,9 +82,13 @@ export function Explorer({
     getPaginationRowModel: getPaginationRowModel(),
   });
   const matches = table.getFilteredRowModel().rows;
-  const headings = contracts
-    ? ["Vendor", "Signed", "Estimated cost", "Actions"]
-    : ["Expense", "Fund", "Amount"];
+  const headings = [
+    { id: "name", label: contracts ? "Vendor" : "Expense" },
+    contracts
+      ? { id: "signed", label: "Signed" }
+      : { id: "fund", label: "Fund" },
+    { id: "amount", label: contracts ? "Estimated cost" : "Amount" },
+  ];
   return (
     <div className="wrap body">
       <small>INDIANAPOLIS CONSOLIDATED CITY</small>
@@ -120,9 +137,18 @@ export function Explorer({
             value={sort}
             onChange={(e) => setSort(e.target.value)}
           >
-            <option value="highest">Highest amount</option>
-            <option value="lowest">Lowest amount</option>
-            <option value="alpha">{headings[0]} A–Z</option>
+            <option value="amount:desc">Highest amount</option>
+            <option value="amount:asc">Lowest amount</option>
+            {headings.slice(0, 2).map(({ id, label }) => (
+              <optgroup key={id} label={label}>
+                <option value={id + ":asc"}>
+                  {id === "signed" ? "Oldest first" : label + " A–Z"}
+                </option>
+                <option value={id + ":desc"}>
+                  {id === "signed" ? "Newest first" : label + " Z–A"}
+                </option>
+              </optgroup>
+            ))}
           </select>
         </div>
         <p id="count" aria-live="polite">
@@ -132,9 +158,37 @@ export function Explorer({
             : money(matches.reduce((n, r) => n + amount(r.original), 0))}
         </p>
         <div className={contracts ? "filingHead head" : "row head"}>
-          {headings.map((h) => (
-            <b key={h}>{h}</b>
-          ))}
+          {headings.map(({ id, label }) => {
+            const active = column === id;
+            const ascending = direction === "asc";
+            const next = active && ascending ? "desc" : "asc";
+            return (
+              <b key={id}>
+                <button
+                  type="button"
+                  className="sort-heading"
+                  data-active={active}
+                  aria-label={
+                    label +
+                    (active
+                      ? ascending
+                        ? ", sorted ascending"
+                        : ", sorted descending"
+                      : "") +
+                    ". Sort " +
+                    (next === "asc" ? "ascending" : "descending")
+                  }
+                  onClick={() => setSort(id + ":" + next)}
+                >
+                  {label}{" "}
+                  <span aria-hidden="true">
+                    {active ? (ascending ? "↑" : "↓") : "↕"}
+                  </span>
+                </button>
+              </b>
+            );
+          })}
+          {contracts && <b>Actions</b>}
         </div>
         <div id="results">
           {matches.length ? (

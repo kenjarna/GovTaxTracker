@@ -134,3 +134,9 @@ html:has(.reader[open]){overflow:hidden}
 /* Allow the last sheet to align with the top even when zoomed out. */
 .sheets{container-type:size}
 .sheets>div:last-child{min-height:calc(100cqh - 16px)}
+
+.head .sort-heading{padding:6px 0;width:100%;text-align:inherit;font-weight:inherit;border:0;white-space:nowrap}
+.head .sort-heading:hover,.sort-heading[data-active=true]{color:#214fb6}
+.head .sort-heading:hover{text-decoration:underline}
+.head .sort-heading:focus-visible{outline:2px solid #2759cc}
+.sort-heading span{margin-left:3px}

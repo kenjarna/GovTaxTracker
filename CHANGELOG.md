@@ -1,6 +1,7 @@
 # Changelog
 
 ## Unreleased
+- Toggle ascending and descending order from spending and contract headings. The sort menu offers the same options on mobile.
 - Migrated the web interface to React and TypeScript with Vite. Use npm ci and npm run dev for local development.
 - Added Vitest coverage and browser checks against the production build.
 

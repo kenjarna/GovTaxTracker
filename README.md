@@ -1,6 +1,7 @@
 # GovTaxTracker
 
 Explore Indianapolis public spending and vendor filings in a free, responsive website. Use the chart to open a category, search a fund or vendor, and inspect the underlying documents under **Sources**.
+Click a column heading to sort, then click again to reverse direction. The Sort menu offers the same choices on smaller screens.
 
 [Project status](docs/status.md) · [Install and test](docs/setup.md) · [Changelog](CHANGELOG.md) · [Milestones](https://github.com/kenjarna/GovTaxTracker/milestones) · [Open issues](https://github.com/kenjarna/GovTaxTracker/issues)
 
