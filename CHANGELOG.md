@@ -1,6 +1,9 @@
 # Changelog
 
 ## Unreleased
+- Removed the retired iOS project and expanded ignore rules for local settings, caches and review media.
+
+## React migration (PR #14)
 - Toggle ascending and descending order from spending and contract headings. The headings replace the sort dropdown on desktop and mobile.
 - Migrated the web interface to React and TypeScript with Vite. Use npm ci and npm run dev for local development.
 - Added Vitest coverage and browser checks against the production build.

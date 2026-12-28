@@ -1,8 +1,9 @@
 # Project status
 
-Last reviewed 2026-12-28 · Indianapolis prototype merged in [#6](https://github.com/kenjarna/GovTaxTracker/pull/6). React migration under review. No production deployment.
+Last reviewed 2026-12-28 · Indianapolis prototype merged in [#6](https://github.com/kenjarna/GovTaxTracker/pull/6). React migration merged in [#14](https://github.com/kenjarna/GovTaxTracker/pull/14). No production deployment.
 
 ## React and TypeScript migration
+- [#16](https://github.com/kenjarna/GovTaxTracker/issues/16) Retire the iOS scaffold and exclude local development artifacts.
 - [#15](https://github.com/kenjarna/GovTaxTracker/issues/15) Use column headings on desktop and mobile to sort records by name, fund, signing date or amount in both directions.
 
 - [#12](https://github.com/kenjarna/GovTaxTracker/issues/12) Vite, React Router, TanStack Table and strict TypeScript for the app. The existing PDF.js canvas controller stays in JavaScript.
